@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chương 2: Khai thác dữ liệu, thông tin và giao tiếp, hợp tác trong môi trường số</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#1b2133;--mu:#6a7390;--bd:#e3e7f1;--tip:#fff7e0;--tipb:#f2b705;--warn:#fdecec;--warnb:#e5484d;--ok:#e8f8f0;--okb:#12a36b;--fixb:#7c4dff;--fixbg:#f1ecff;
+--code:#0f1530;--codefg:#e6eaff;--c-com:#7f8bb3;--c-str:#9be3a5;--c-kw:#ff9ecb;--c-bi:#7fd4ff;--c-num:#ffd479;
+--a:#2f6bff;--a2:#7c4dff;--sh:0 8px 30px rgba(30,50,110,.08);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1220;--card:#171d31;--fg:#e9ecf6;--mu:#97a0bd;--bd:#252d47;--tip:#2a2615;--tipb:#e0b020;--warn:#2d1719;--warnb:#ff6b70;--ok:#10281f;--okb:#3ddc97;--fixbg:#221a3d;--fixb:#a98bff;--code:#0a0e1f;--sh:0 8px 30px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0e1220;--card:#171d31;--fg:#e9ecf6;--mu:#97a0bd;--bd:#252d47;--tip:#2a2615;--tipb:#e0b020;--warn:#2d1719;--warnb:#ff6b70;--ok:#10281f;--okb:#3ddc97;--fixbg:#221a3d;--fixb:#a98bff;--code:#0a0e1f;--sh:0 8px 30px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:clamp(14px,1.7vw,19px)/1.6 "Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+[data-s="1"]{--a:#2f6bff;--a2:#00b8d9}[data-s="2"]{--a:#00a67e;--a2:#7bd88f}[data-s="3"]{--a:#7c4dff;--a2:#e056fd}[data-s="4"]{--a:#f26b1d;--a2:#ffb300}[data-s="0"]{--a:#2f6bff;--a2:#7c4dff}
+#bar{height:4px;background:var(--bd)}#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--a2));transition:width .35s,background .35s}
+#st{flex:1;overflow:auto;padding:3.5vh 5vw 2vh;width:100%;max-width:1120px;margin:0 auto}
+.sl[hidden]{display:none}
+.sl{animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.sl{animation:none}#bar i{transition:none}}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-weight:700;font-size:.8em;padding:.15em .85em;border-radius:99px;margin-bottom:.5em;letter-spacing:.03em}
+h1{font-size:1.65em;line-height:1.25;margin:.1em 0 .6em;font-weight:800}
+h2{font-size:1.02em;margin:.1em 0 .4em;color:var(--a);font-weight:700}
+.card{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--a);border-radius:14px;padding:.8em 1.1em;margin:.8em 0;box-shadow:var(--sh)}
+.card>:first-child{margin-top:0}.card>:last-child{margin-bottom:0}
+p{margin:.5em 0}b{color:var(--a)}ul{margin:.4em 0;padding-left:1.25em}li{margin:.2em 0}
+.tip,.warn,.ok,.fix{border-left:4px solid var(--tipb);background:var(--tip);border-radius:10px;padding:.45em .9em;margin:.65em 0;font-size:.95em}
+.tip:before{content:"💡 "}
+.warn{background:var(--warn);border-color:var(--warnb)}.warn:before{content:"⚠️ "}
+.ok{background:var(--ok);border-color:var(--okb)}.ok:before{content:"✅ "}
+.fix{background:var(--fixbg);border-color:var(--fixb)}.fix:before{content:"📝 Đính chính: ";font-weight:700;color:var(--fixb)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid2>.card{margin:.4em 0}
+.tw{overflow-x:auto;margin:.6em 0;border-radius:14px;border:1px solid var(--bd);box-shadow:var(--sh);background:var(--card)}
+table.t{border-collapse:collapse;width:100%;font-size:.93em}
+.t th{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;text-align:left;padding:.55em .9em;font-weight:700;white-space:nowrap}
+.t td{padding:.5em .9em;border-top:1px solid var(--bd);vertical-align:top}
+.t tr:nth-child(even) td{background:color-mix(in srgb,var(--a) 4%,transparent)}
+.t td:first-child{font-weight:600}
+code,.m{font-family:"JetBrains Mono",ui-monospace,Consolas,Menlo,monospace,"Segoe UI",system-ui,sans-serif}
+.t code,p code,li code,.card code{background:color-mix(in srgb,var(--a) 12%,transparent);color:var(--fg);padding:.08em .4em;border-radius:6px;font-size:.88em;white-space:nowrap}
+kbd{font:600 .82em "JetBrains Mono",ui-monospace,Consolas,monospace;border:1px solid var(--bd);border-bottom-width:3px;border-radius:6px;padding:.05em .45em;background:var(--card);color:var(--fg);white-space:nowrap}
+/* cửa sổ lệnh AutoCAD */
+.cap{margin:.7em 0 .2em;font-weight:700;color:var(--a);font-size:.92em}
+pre.cmd{margin:.4em 0 .7em;border-radius:12px;overflow-x:auto;font-family:"JetBrains Mono",ui-monospace,Consolas,Menlo,monospace;font-size:.82em;line-height:1.65;background:var(--code);color:var(--codefg);padding:2.1em 1.1em .85em;border:1px solid #232b52;position:relative;white-space:pre}
+pre.cmd:before{content:"Command line";position:absolute;top:0;left:0;right:0;padding:.25em 1.1em;font:700 .78em "Be Vietnam Pro",sans-serif;color:#9aa6d4;background:#1a2147;border-bottom:1px solid #232b52;letter-spacing:.06em}
+pre.cmd .k{color:var(--c-kw);font-weight:700}pre.cmd .o{color:var(--c-bi)}pre.cmd .d{color:var(--c-num)}pre.cmd .u{color:var(--c-str);font-weight:700}pre.cmd .c{color:var(--c-com);font-style:italic}
+/* hình minh hoạ */
+.fig{margin:.6em 0;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.7em .8em .5em;box-shadow:var(--sh);text-align:center}
+.fig svg{max-width:100%;height:auto;max-height:46vh}
+.fig figcaption{font-size:.84em;color:var(--mu);margin-top:.3em}
+.fig .ln{stroke:var(--fg);fill:none;stroke-width:2}.fig .ac{stroke:var(--a);fill:none;stroke-width:2.6}
+.fig .thin{stroke:var(--mu);fill:none;stroke-width:1.2}.fig .dash{stroke-dasharray:7 5}.fig .ctr{stroke-dasharray:16 4 3 4}
+.fig .fa{fill:var(--a);stroke:none}.fig .ff{fill:var(--fg);stroke:none}.fig .sel{fill:color-mix(in srgb,var(--a) 12%,transparent);stroke:var(--a);stroke-width:1.6}
+.fig .sel2{fill:color-mix(in srgb,var(--okb) 14%,transparent);stroke:var(--okb);stroke-width:1.6;stroke-dasharray:7 5}
+.fig .gr{stroke:var(--okb);fill:none;stroke-width:2.6}
+.fig text{fill:var(--fg);font:600 13px "Be Vietnam Pro",system-ui,sans-serif}.fig text.s{font-size:11px;fill:var(--mu);font-weight:500}.fig text.a{fill:var(--a)}
+.fig .bg{fill:color-mix(in srgb,var(--a) 6%,var(--card));stroke:var(--bd)}
+.cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;align-items:start}
+@media (max-width:820px){.cols{grid-template-columns:1fr}}
+.cols>*{min-width:0}
+/* bìa & tổng kết */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:1em 0}.chips span{background:var(--card);border:1px solid var(--bd);padding:.3em .9em;border-radius:99px;box-shadow:var(--sh);font-weight:500}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:1em}
+.sum>div{background:var(--card);border:1px solid var(--bd);border-top:5px solid var(--a);border-radius:14px;padding:.9em 1.1em;box-shadow:var(--sh)}
+.sum p{margin:.3em 0 0}
+.mu{color:var(--mu)}
+.eq{font-size:1.15em;text-align:center;margin:.4em 0}
+.ladder{display:flex;flex-direction:column;gap:6px;margin:.6em 0}
+.ladder div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:.35em .9em;box-shadow:var(--sh)}
+.ladder em{font-style:normal;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2));border-radius:8px;min-width:2em;text-align:center;padding:.05em .4em;font-size:.85em}
+.ladder span{flex:1}
+nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 5vw;font-size:14px;color:var(--mu)}
+nav span{display:flex;gap:6px;align-items:center}
+button,select{font:600 14px "Be Vietnam Pro",system-ui,sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:10px;padding:8px 16px;cursor:pointer;box-shadow:var(--sh)}
+select{max-width:34vw;padding:8px 10px}
+button.p{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border:0}
+button:focus-visible,select:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media (max-width:560px){#n{display:none}select{max-width:42vw}}
+@media print{
+ body{display:block;overflow:visible;height:auto;background:#fff}html{height:auto}
+ #st{overflow:visible;max-width:none;padding:0}.sl[hidden]{display:block}.sl{page-break-after:always;animation:none}
+ nav,#bar{display:none}.card,.tw,.sum>div,.fig{box-shadow:none}
+}
+/* COVER DESIGN v3 */
+#st:has(> .sl:not([hidden]) > .cover){max-width:1480px;padding:2.5vh 3vw 2vh}
+.cover{--cover-ink:color-mix(in srgb,var(--cover-accent) 72%,var(--fg));position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100vh - 115px);min-height:calc(100svh - 115px);gap:30px;padding:clamp(28px,4vw,60px);border:1px solid var(--bd);border-radius:28px;background:var(--card);box-shadow:var(--sh);overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 100% 10%,color-mix(in srgb,var(--cover-accent) 13%,transparent),transparent 65%)}
+.cover:after{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--cover-accent),transparent);pointer-events:none}
+.cover-top{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:1}
+.cover-brand{display:flex;align-items:center;gap:12px;font-size:clamp(15px,1.3vw,19px);font-weight:800;letter-spacing:.15em;color:var(--fg)}
+.cover-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:color-mix(in srgb,var(--cover-accent) 10%,var(--card));color:var(--cover-ink)}
+.cover-chapter{font-size:clamp(14px,1.3vw,18px);font-weight:700;letter-spacing:.08em;color:var(--mu);white-space:nowrap}
+.cover-main{position:relative;z-index:1;padding:clamp(12px,3vh,36px) 0}
+.cover h1{margin:0;font-size:clamp(44px,6.2vw,92px);line-height:1.12;letter-spacing:-.045em;font-weight:800;color:var(--fg);overflow-wrap:break-word}
+.cover h1 span{display:block;color:var(--cover-ink);margin-top:8px}
+.cover-number{position:absolute;right:clamp(20px,3vw,50px);bottom:22%;z-index:0;color:color-mix(in srgb,var(--cover-accent) 7%,transparent);font:800 clamp(160px,24vw,320px)/1 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:-.09em;pointer-events:none;user-select:none}
+.cover .chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin:0;padding-top:22px;border-top:1px solid var(--bd)}
+.cover .chips span{border:0;border-radius:8px;box-shadow:none;background:color-mix(in srgb,var(--cover-accent) 6%,var(--card));color:var(--fg);padding:8px 15px;font-size:clamp(15px,1.4vw,19px);font-weight:500}
+@media(max-width:650px){#st:has(> .sl:not([hidden]) > .cover){padding:14px 14px 10px}.cover{min-height:calc(100svh - 100px);padding:28px 23px;gap:24px;border-radius:20px}.cover h1{font-size:clamp(36px,9vw,58px)}.cover-top{gap:10px}.cover-brand{font-size:13px;gap:8px;letter-spacing:.08em}.cover-mark{width:34px;height:34px}.cover-chapter{font-size:12px;letter-spacing:.02em}.cover .chips{gap:8px;padding-top:18px}.cover .chips span{font-size:14px;padding:7px 10px}.cover-number{font-size:190px;bottom:27%;right:18px}}
+@media(max-width:380px){.cover{padding:24px 18px}.cover h1{font-size:32px}.cover-brand{font-size:12px}.cover-chapter{font-size:11px}.cover .chips span{font-size:13px}}
+@media(max-height:600px) and (min-width:651px){.cover{min-height:calc(100svh - 95px);padding:24px 38px;gap:12px}.cover-main{padding:10px 0}.cover h1{font-size:clamp(40px,5.4vw,70px)}.cover .chips{padding-top:14px}.cover .chips span{font-size:15px;padding:6px 12px}.cover-mark{width:34px;height:34px}}
+@media print{#st:has(> .sl:not([hidden]) > .cover){max-width:none;padding:0}.cover{min-height:75vh;box-shadow:none;background:#fff;break-inside:avoid;padding:40px}.cover h1{font-size:60px;color:#182238}.cover h1 span{color:var(--cover-accent)}.cover-number{display:none}.cover .chips span{color:#182238}}
+/* Liên kết mục lục */
+nav .nav-label{display:inline}
+@media(max-width:560px){nav .nav-label{display:none}}
+nav .home-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0;padding:8px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--fg);font:600 13px "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;box-shadow:var(--sh)}
+nav .home-link svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav .home-link:hover{color:var(--a);border-color:var(--a)}nav .home-link:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media(max-width:650px){nav{gap:5px;padding-left:3vw;padding-right:3vw}nav .home-link{padding:8px}nav .home-link span{display:none}nav button{padding:8px 10px}nav select{max-width:35vw}}
+
+@media (min-width:1100px){#st{max-width:min(1560px,94vw);padding-left:3vw;padding-right:3vw}body{font-size:clamp(19px,1.15vw,23px)}}
+.cover-mark svg{width:24px;height:24px}
+/* xuất hiện lần lượt */
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.goals>div,.stats>div,.tiles>div,.tl>li,.cmp-row,.sum>div,.flow .st{animation:up .5s ease both;animation-delay:calc(var(--k,0)*.09s)}
+@media (prefers-reduced-motion:reduce){.goals>div,.stats>div,.tiles>div,.tl>li,.cmp-row,.sum>div,.flow .st{animation:none!important}}
+/* mục tiêu */
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;margin:.6em 0}
+.goals>div{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.75em 1em;box-shadow:var(--sh)}
+.goals em{font-style:normal;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2));border-radius:10px;min-width:2.1em;height:2.1em;display:grid;place-items:center}
+/* hình */
+.photo{margin:.5em 0;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px;box-shadow:var(--sh)}
+.photo img{display:block;width:100%;height:auto;max-height:58vh;object-fit:contain;border-radius:10px;cursor:zoom-in;background:var(--card)}
+.photo figcaption{font-size:.82em;color:var(--mu);text-align:center;margin:.4em .3em .1em}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:center}
+@media (max-width:900px){.side{grid-template-columns:1fr}}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(5,10,25,.88);display:grid;place-items:center;padding:3vh 3vw;cursor:zoom-out}
+#lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px #000a}
+#lb[hidden]{display:none}
+/* chuỗi xử lý */
+.flow{display:flex;flex-wrap:wrap;gap:14px;margin:.8em 0;--dur:calc(var(--n)*1s)}
+.flow .st{flex:1 1 140px;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border:2px solid var(--bd);border-radius:16px;padding:.7em .6em;box-shadow:var(--sh);
+ animation:up .5s ease both,glow var(--dur) ease-in-out infinite;animation-delay:calc(var(--k)*.09s),calc(var(--k)*1s + .6s)}
+.flow .st i{font-style:normal;font-size:1.8em;line-height:1.2}
+.flow .st b{font-size:.95em}.flow .st small{color:var(--mu);font-size:.78em;line-height:1.35}
+.flow .st:not(:last-child)::after{content:"";position:absolute;right:-13px;top:50%;width:12px;height:12px;border-top:3px solid var(--a);border-right:3px solid var(--a);transform:translateY(-50%) rotate(45deg);opacity:.75}
+@keyframes glow{0%,100%{border-color:var(--bd);transform:none}4%,14%{border-color:var(--a);transform:translateY(-4px);box-shadow:0 10px 28px color-mix(in srgb,var(--a) 35%,transparent)}22%{border-color:var(--bd);transform:none}}
+@media (prefers-reduced-motion:reduce){.flow .st{animation:none}}
+/* số liệu */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:.7em 0}
+.stats>div{background:linear-gradient(160deg,color-mix(in srgb,var(--a) 10%,var(--card)),var(--card));border:1px solid var(--bd);border-radius:16px;padding:.9em 1em;box-shadow:var(--sh);text-align:center}
+.stats b{display:inline;font-size:2.1em;font-weight:800;line-height:1.1;color:var(--a);font-variant-numeric:tabular-nums}
+.stats span{font-weight:700;margin-left:.25em;color:var(--a)}.stats small{display:block;color:var(--mu);margin-top:.2em}
+/* dòng thời gian */
+.tl{list-style:none;margin:.6em 0;padding:0 0 0 1.4em;border-left:3px solid color-mix(in srgb,var(--a) 40%,var(--bd));display:grid;gap:8px}
+.tl li{position:relative;display:grid;grid-template-columns:minmax(150px,auto) 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:.45em .9em;box-shadow:var(--sh)}
+.tl li::before{content:"";position:absolute;left:calc(-1.4em - 9px);top:.9em;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--a)}
+.tl li.pccc::before{background:#ef4444;border-color:#ef4444}.tl li.pccc{border-left:4px solid #ef4444}
+.tl time{font-weight:800;color:var(--a);font-size:.88em}.tl b{display:block;color:var(--fg)}.tl span{color:var(--mu);font-size:.9em}
+@media (max-width:640px){.tl li{grid-template-columns:1fr;gap:2px}}
+/* so sánh */
+.cmp{display:grid;gap:8px;margin:.7em 0}
+.cmp-h,.cmp-row{display:grid;grid-template-columns:1fr minmax(110px,.45fr) 1fr;gap:10px;align-items:stretch}
+.cmp-h>div{font-weight:800;text-align:center;padding:.4em;border-radius:12px;color:#fff}
+.cmp-h .l{background:#64748b}.cmp-h .r{background:linear-gradient(135deg,var(--a),var(--a2))}
+.cmp-row>div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:.5em .8em;box-shadow:var(--sh);font-size:.93em}
+.cmp-row .m{display:grid;place-items:center;text-align:center;font-weight:800;color:var(--a);background:color-mix(in srgb,var(--a) 8%,var(--card))}
+.cmp-row .l{color:var(--mu)}.cmp-row .r{border-color:color-mix(in srgb,var(--a) 45%,var(--bd))}
+@media (max-width:700px){.cmp-h,.cmp-row{grid-template-columns:1fr}.cmp-h .m{display:none}}
+/* thẻ biểu tượng */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:.7em 0}
+.tiles>div{background:var(--card);border:1px solid var(--bd);border-top:4px solid var(--a);border-radius:14px;padding:.8em 1em;box-shadow:var(--sh);transition:transform .2s}
+.tiles>div:hover{transform:translateY(-4px)}
+.tiles i{font-style:normal;font-size:1.7em;display:block;line-height:1.3}.tiles b{display:block;margin:.15em 0 .2em}.tiles p{margin:0;font-size:.92em;color:var(--mu)}
+/* câu hỏi nhanh */
+.quizzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px}
+.quiz{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.8em 1em;box-shadow:var(--sh)}
+.quiz .q{font-weight:700;margin:0 0 .4em}
+.quiz .opts{margin:0;padding:0;list-style:none;display:grid;gap:6px;counter-reset:o}
+.quiz .opts li{counter-increment:o;border:1px solid var(--bd);border-radius:10px;padding:.35em .8em;cursor:pointer;transition:background .15s,border-color .15s}
+.quiz .opts li::before{content:counter(o,upper-alpha) ". ";font-weight:800;color:var(--a)}
+.quiz .opts li:hover{border-color:var(--a)}
+.quiz .opts li.right{background:var(--ok);border-color:var(--okb)}.quiz .opts li.wrong{background:var(--warn);border-color:var(--warnb)}
+.quiz .qz-exp{margin:.5em 0 0;font-size:.9em;color:var(--mu);border-left:3px solid var(--okb);padding-left:.6em}
+.js .quiz:not(.done) .qz-exp{display:none}
+/* mã nguồn */
+pre.code{position:relative;margin:.5em 0;border-radius:12px;overflow-x:auto;background:var(--code);color:var(--codefg);padding:2.1em 1.1em .9em;border:1px solid #232b52;font:.8em/1.6 "JetBrains Mono",ui-monospace,Consolas,monospace;white-space:pre}
+pre.code::before{content:attr(data-label);position:absolute;top:0;left:0;right:0;padding:.25em 1.1em;font:700 .8em "Be Vietnam Pro",sans-serif;color:#9aa6d4;background:#1a2147;border-bottom:1px solid #232b52;letter-spacing:.06em}
+/* ghi chú pháp lý */
+.note{border:1px dashed var(--a);background:color-mix(in srgb,var(--a) 6%,var(--card));border-radius:12px;padding:.55em .9em;margin:.7em 0;font-size:.92em}
+.note>b{display:block;color:var(--a);margin-bottom:.15em}
+/* ma trận nhầm lẫn + máy tính */
+.cm{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;max-width:640px;margin:.6em auto;text-align:center;font-size:.92em}
+.cm>div{border-radius:10px;padding:.55em .5em;background:var(--card);border:1px solid var(--bd)}
+.cm .h{background:transparent;border:0;font-weight:700;color:var(--mu)}
+.cm .tp,.cm .tn{background:var(--ok);border-color:var(--okb)}.cm .fp{background:var(--tip);border-color:var(--tipb)}.cm .fn{background:var(--warn);border-color:var(--warnb)}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:.6em 0}
+.calc label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.88em}
+.calc input{font:inherit;padding:.35em .6em;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--fg)}
+.calc output{display:block;font-size:1.6em;font-weight:800;color:var(--a);font-variant-numeric:tabular-nums}
+.sum>div{border-top-width:5px}
+/* slide lấp đầy màn hình, ảnh co giãn theo phần còn trống */
+.sl:not([hidden]){display:flex;flex-direction:column;min-height:100%}
+.sl>.badge{align-self:flex-start}
+.photo.grow{flex:1 1 0;min-height:200px;display:flex;flex-direction:column}
+.photo.grow img{flex:1 1 0;min-height:0;max-height:none;height:auto;width:100%;object-fit:contain}
+@media print{.sl:not([hidden]){display:block}.photo.grow img{flex:none;max-height:60vh}}
+/* hình minh hoạ vẽ bằng SVG */
+.ill{flex:1 1 0;min-height:200px;display:flex;margin:.7em 0;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px 18px;box-shadow:var(--sh)}
+.ill svg{flex:1 1 0;min-width:0;width:100%;height:auto;max-height:100%}
+.ill text{font-family:"Be Vietnam Pro",system-ui,sans-serif;fill:var(--fg)}
+.ill .h{font-size:30px;font-weight:700}.ill .s{font-size:24px;fill:var(--mu);font-weight:500}.ill .k{font-size:30px;font-weight:800;fill:var(--a)}
+.ill .t{font-size:26px}.ill .e{font-size:54px}.ill .e2{font-size:40px}.ill .e3{font-size:130px}
+.ill .bx{fill:var(--card);stroke:var(--bd);stroke-width:2.5}
+.ill .hi{fill:color-mix(in srgb,var(--a) 13%,var(--card));stroke:var(--a);stroke-width:3.5}
+.ill .ok{fill:var(--ok);stroke:var(--okb);stroke-width:2.5}.ill .wr{fill:var(--warn);stroke:var(--warnb);stroke-width:2.5}.ill .tp{fill:var(--tip);stroke:var(--tipb);stroke-width:2.5}
+.ill .ln{stroke:var(--a);stroke-width:4;fill:none}.ill .hd{fill:var(--a)}
+.ill .lnr{stroke:var(--warnb);stroke-width:4;fill:none;stroke-dasharray:10 7}.ill .hdr{fill:var(--warnb)}
+.ill .cn{stroke:var(--mu);stroke-width:3;fill:none;stroke-dasharray:8 6}
+.ill .br{stroke:var(--a);stroke-width:3;fill:none}.ill .tl{stroke:var(--a);stroke-width:6}.ill .dot{fill:var(--card);stroke:var(--a);stroke-width:5}
+.quizzes{grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr))}
+.sum.big{grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:16px}
+.sum.big>div{padding:1.1em 1.4em}.sum.big b{font-size:1.2em}.sum.big p{font-size:1.05em}
+@media print{.ill{flex:none;height:auto}}
+
+/* bổ sung cho môn Tin học trung cấp */
+code,kbd,pre,.code,.cmd,.kq{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+pre.code,pre.cmd,pre.code *,pre.cmd *{font-variant-ligatures:none!important;font-feature-settings:"liga" 0,"calt" 0!important}
+/* màn chiếu: chữ và vùng nội dung lớn dần theo khung hình (giữ tỉ lệ giữa 1366x768 và 1920x1080) */
+body{font-size:clamp(14px,min(1.5vw,2.6vh),28px)}
+#st{max-width:min(94vw,170vh)}
+@media (min-width:901px){.quizzes{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.quiz{padding:.6em .9em}.quiz .q{margin:0 0 .3em}.quiz .opts{gap:5px}.quiz .opts li{padding:.22em .8em}
+.ph{border:2px dashed var(--mu);border-radius:14px;padding:.8em 1em;margin:.6em 0;color:var(--mu);text-align:center;background:color-mix(in srgb,var(--a) 4%,var(--card))}
+.ph:before{content:"📷 ẢNH: ";font-weight:700}
+.hr{display:inline-block;font-size:.78em;font-weight:700;color:var(--a);border:1px solid var(--a);border-radius:99px;padding:.05em .7em;margin-left:.4em;vertical-align:middle}
+.gd{font-weight:800;color:var(--warnb)}
+.small{font-size:.86em}
+.cmp-row .m{font-family:inherit}
+.card.bad{border-left-color:var(--warnb)}.card.bad h2{color:var(--warnb)}.card.good{border-left-color:var(--okb)}.card.good h2{color:var(--okb)}
+.kq{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;background:var(--code);color:var(--codefg);border-radius:10px;padding:.5em .9em;white-space:pre;overflow-x:auto;font-size:.8em;margin:.4em 0}
+</style></head><body>
+<div id="bar"><i></i></div>
+<div id="st">
+<section class="sl" data-s="0" data-t="Bìa">
+<div class="cover" style="--cover-accent:#0284c7"><div class="cover-top"><div class="cover-brand"><span class="cover-mark"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span>TIN HỌC · TRUNG CẤP PCCC &amp; CNCH</span></div><span class="cover-chapter">CHƯƠNG 2</span></div><span class="cover-number" aria-hidden="true">02</span><div class="cover-main"><h1>Khai thác dữ liệu, thông tin<span>và giao tiếp, hợp tác trên môi trường số</span></h1></div><div class="chips"><span>Tìm kiếm, lọc</span><span>Đánh giá CRAAP</span><span>Lưu trữ, sao lưu 3-2-1</span><span>Chọn kênh giao tiếp</span><span>Chia sẻ đúng quyền</span><span>Quy tắc ứng xử</span><span>Danh tính số</span></div></div>
+</section>
+<section class="sl" data-s="0" data-t="Chương này học gì?" hidden>
+<h1>Chương này học gì?</h1><div class="goals"><div style="--k:0"><em>1</em><span><b>Tìm, lọc</b> thông tin có chiến lược; <b>đánh giá</b> nguồn bằng mô hình <b>CRAAP</b>; nhận diện tin giả.</span></div><div style="--k:1"><em>2</em><span><b>Tổ chức, lưu trữ, sao lưu</b> dữ liệu trên máy và trên đám mây.</span></div><div style="--k:2"><em>3</em><span><b>Chọn kênh giao tiếp</b> phù hợp; <b>chia sẻ đúng người, đúng quyền</b>; hợp tác, họp trực tuyến.</span></div><div style="--k:3"><em>4</em><span>Thực hiện <b>quy tắc ứng xử trên mạng</b>; <b>quản lý danh tính số</b>, phòng chống mạo danh.</span></div></div><div class="stats"><div style="--k:0"><b>2</b><span>giờ</span><small>lý thuyết</small></div><div style="--k:1"><b>4</b><span>giờ</span><small>TH 2.1, TH 2.2</small></div><div style="--k:2"><b>2</b><span>giờ</span><small>BTL 2: kho tài liệu nhóm</small></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.1" data-t="Duyệt dữ liệu, thông tin và nội dung số" hidden>
+<h1>Duyệt dữ liệu, thông tin và nội dung số</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">🔓</i><b>Khả năng truy cập</b><p>Hạ tầng, quyền truy cập được cấp, thiết kế hệ thống dễ dùng.</p></div><div style="--k:1"><i aria-hidden="true">🧭</i><b>Phương thức duyệt</b><p>Theo thư mục, danh mục; theo liên kết; theo đề xuất của thuật toán.</p></div><div style="--k:2"><i aria-hidden="true">🎚️</i><b>Tiêu chí duyệt</b><p>Định dạng, ngôn ngữ, thời gian cập nhật, độ tin cậy, mức liên quan.</p></div><div style="--k:3"><i aria-hidden="true">🧰</i><b>Kỹ năng cần có</b><p>Quản lý tab, đọc cấu trúc trang, <b>nhận ra trang giả mạo, liên kết độc hại</b>.</p></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.1" data-t="Ba nhóm công cụ tìm kiếm" hidden>
+<h1>Ba nhóm công cụ tìm kiếm</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">🌐</i><b>Tìm kiếm tổng hợp</b><p>Google, Bing: lập chỉ mục, xếp hạng theo mức liên quan.</p></div><div style="--k:1"><i aria-hidden="true">🎓</i><b>Tìm kiếm chuyên ngành</b><p>Google Scholar, Scopus: bài báo, sách, luận văn có độ tin cậy cao.</p></div><div style="--k:2"><i aria-hidden="true">🤖</i><b>Tìm kiếm thế hệ mới (AI)</b><p>ChatGPT, Copilot: hỏi bằng câu tự nhiên, trả lời đã tổng hợp – <b>phải kiểm chứng</b>.</p></div></div><div class="tip">Tìm <b>văn bản pháp luật</b> → dùng Cơ sở dữ liệu quốc gia về văn bản pháp luật, không dừng ở trang tổng hợp.</div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.1" data-t="Kỹ thuật tìm kiếm" hidden>
+<h1>Kỹ thuật tìm kiếm</h1><div class="tw"><table class="t"><thead><tr><th>Kỹ thuật</th><th>Tác dụng</th><th>Ví dụ</th></tr></thead><tbody><tr><td><code>AND</code></td><td>Có đồng thời các từ</td><td><code>bình chữa cháy AND CO2</code></td></tr><tr><td><code>OR</code></td><td>Có một trong các từ</td><td><code>thoát nạn OR sơ tán</code></td></tr><tr><td><code>NOT</code> hoặc <code>-từ</code></td><td>Loại bỏ từ</td><td><code>chữa cháy -game</code></td></tr><tr><td><code>&quot;cụm từ&quot;</code></td><td>Tìm đúng cụm từ</td><td><code>&quot;thoát nạn khi cháy&quot;</code></td></tr><tr><td><code>site:</code></td><td>Chỉ tìm trong một trang, tên miền</td><td><code>phòng cháy site:gov.vn</code></td></tr><tr><td><code>filetype:</code></td><td>Chỉ tìm một loại tệp</td><td><code>hướng dẫn thoát nạn filetype:pdf</code></td></tr></tbody></table></div><div class="tip">Dùng <b>từ khóa ngữ nghĩa</b>: đúng thuật ngữ chuyên ngành (“đường thoát nạn”, “lối ra thoát nạn”) thay vì từ chung chung (“cửa chạy”).</div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.1" data-t="Lọc dữ liệu, thông tin" hidden>
+<h1>Lọc dữ liệu, thông tin</h1><div class="side"><div><div class="card "><h2>Tiêu chí lọc</h2><ul><li><b>Thời gian</b>: ví dụ 5 năm gần đây.</li><li><b>Định dạng</b>: DOCX, PDF, XLSX, hình ảnh, video.</li><li><b>Khu vực, ngôn ngữ, giấy phép</b>: ví dụ Creative Commons.</li><li><b>Độ tin cậy</b>: cơ quan nhà nước, viện, trường, tạp chí.</li></ul></div></div><div><div class="card "><h2>Công cụ hỗ trợ lọc</h2><ul><li><b>Bộ lọc tích hợp</b> trên công cụ tìm kiếm (Công cụ → Thời gian).</li><li><b>Công cụ xử lý dữ liệu</b>: Filter của Excel (Chương 5).</li><li><b>Lọc tự động</b>: bộ lọc thư rác, tường lửa.</li></ul></div></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.2" data-t="Đánh giá nguồn tin: mô hình CRAAP" hidden>
+<h1>Đánh giá nguồn tin: mô hình CRAAP</h1><div class="ladder"><div><em>C</em><span><b>Tính cập nhật</b> (Currency) – công bố, cập nhật khi nào? Pháp luật, công nghệ thay đổi nhanh.</span></div><div><em>R</em><span><b>Tính phù hợp</b> (Relevance) – có đúng chủ đề, đúng đối tượng, đủ chi tiết?</span></div><div><em>A</em><span><b>Thẩm quyền</b> (Authority) – ai đăng? Cơ quan, chuyên gia có uy tín?</span></div><div><em>A</em><span><b>Tính chính xác</b> (Accuracy) – có dẫn chứng, số liệu, nguồn độc lập xác nhận?</span></div><div><em>P</em><span><b>Mục đích</b> (Purpose) – cung cấp kiến thức hay quảng cáo, định hướng dư luận?</span></div></div><div class="ok">Thang dùng ở TH 2.1: mỗi tiêu chí <b>0–2 điểm</b>. Tổng <b>≥ 7: Dùng</b> · <b>5–6: Dùng khi có nguồn khác xác nhận</b> · <b>< 5: Loại</b>.</div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.2" data-t="Áp dụng: chấm một nguồn (giả định)" hidden>
+<h1>Áp dụng: chấm một nguồn (giả định)</h1><div class="side"><div><div class="card "><h2>Nguồn mẫu (giả định)</h2><p>Bài đăng trên một trang mạng xã hội không rõ chủ, không ghi ngày: <i>“Chảo dầu bốc cháy? Dội ngay một ca nước là tắt! Chia sẻ để cứu người!”</i></p></div><div class="warn">Thông tin <b>sai nguy hiểm</b>: dội nước vào dầu đang cháy làm dầu bắn ra, cháy lan.</div></div><div><div class="tw"><table class="t"><thead><tr><th>Tiêu chí</th><th>Điểm</th></tr></thead><tbody><tr><td>Cập nhật</td><td>0 – không có ngày</td></tr><tr><td>Phù hợp</td><td>1 – đúng chủ đề</td></tr><tr><td>Thẩm quyền</td><td>0 – không rõ chủ</td></tr><tr><td>Chính xác</td><td>0 – trái khuyến cáo chính thức</td></tr><tr><td>Mục đích</td><td>0 – kêu gọi chia sẻ, câu tương tác</td></tr><tr><td><b>Tổng</b></td><td><b>1/10 → LOẠI</b></td></tr></tbody></table></div></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.2" data-t="Nhận diện tin giả, nội dung độc hại" hidden>
+<h1>Nhận diện tin giả, nội dung độc hại</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">🔗</i><b>Dấu hiệu kỹ thuật</b><p>Tên miền lạ, gần giống trang chính thức; ảnh, video chỉnh sửa, <b>deepfake</b>; tệp không rõ nguồn.</p></div><div style="--k:1"><i aria-hidden="true">📣</i><b>Dấu hiệu nội dung</b><p>Tiêu đề gây sốc, kích động, đánh vào sợ hãi; không dẫn nguồn.</p></div><div style="--k:2"><i aria-hidden="true">✅</i><b>Cách kiểm chứng</b><p>Đối chiếu nhiều nguồn chính thống; trang kiểm chứng tin; <b>tìm kiếm ngược hình ảnh</b>.</p></div></div><div class="warn">Mỗi người có <b>trách nhiệm kiểm chứng</b> trước khi chia sẻ. Phát tán tin sai có thể <b>vi phạm pháp luật</b> về an ninh mạng.</div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.3" data-t="Tổ chức và lưu trữ dữ liệu khoa học" hidden>
+<h1>Tổ chức và lưu trữ dữ liệu khoa học</h1><div class="side"><div><div class="card "><h2>Đặt tên tệp thống nhất</h2><p><code>YYYY-MM-DD_NoiDung_NguoiLam_vSo</code></p><p>Ví dụ: <code>2026-03-05_KeHoach_TuyenTruyen_To2_v02.docx</code></p><p>Văn bản pháp luật (theo giáo trình): <code>[Loại]_[Cơ quan]_[Số]_[Ngày]_[Mô tả]</code> → <code>TT_BCA_86_01092021_Dambao_ATTTso_trongCAND</code></p></div></div><div><div class="card "><h2>Ba loại dữ liệu</h2><ul><li><b>Có cấu trúc</b>: bảng tính, cơ sở dữ liệu.</li><li><b>Bán cấu trúc</b>: XML, JSON.</li><li><b>Phi cấu trúc</b>: văn bản, ảnh, âm thanh, video.</li></ul><div class="tip">Thư mục theo việc: <code>01_KeHoach</code>, <code>02_BaoCao</code>, <code>03_DuLieu</code>, <code>04_HinhAnh</code>, <code>99_LuuTru</code>.</div></div></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.3" data-t="Quản lý thông tin trên điện toán đám mây" hidden>
+<h1>Quản lý thông tin trên điện toán đám mây</h1><div class="tw"><table class="t"><thead><tr><th>Mô hình</th><th>Phù hợp khi</th></tr></thead><tbody><tr><td><b>Đám mây công cộng</b></td><td>Lưu trữ, chia sẻ thông tin thông thường</td></tr><tr><td><b>Đám mây dùng riêng</b></td><td>Tổ chức cần bảo mật cao</td></tr><tr><td><b>Đám mây lai</b></td><td>Kết hợp linh hoạt và bảo mật</td></tr></tbody></table></div><ul><li><b>Quản lý quyền truy cập</b>: mật khẩu mạnh, xác thực đa yếu tố, rà soát quyền định kỳ.</li><li><b>Đồng bộ</b> giữa máy tính, điện thoại: làm việc mọi lúc, giảm mất dữ liệu.</li></ul><div class="warn">Tài liệu công tác, tài liệu mật <b>không</b> đưa lên dịch vụ đám mây công cộng.</div>
+</section>
+<section class="sl" data-s="1" data-sec="2.1.3" data-t="Sao lưu và phục hồi: quy tắc 3-2-1" hidden>
+<h1>Sao lưu và phục hồi: quy tắc 3-2-1</h1><figure class="ill" role="img" aria-label="Quy tắc 3-2-1: 3 bản sao, 2 loại phương tiện, 1 bản ở nơi khác"><svg viewBox="0 0 900 260" role="img">
+<g font-size="22" text-anchor="middle">
+<rect x="30" y="40" width="230" height="150" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+<text x="145" y="95" font-size="44">💻</text><text x="145" y="140" font-weight="700">Bản 1 – máy tính</text><text x="145" y="168" font-size="18">bản đang làm việc</text>
+<rect x="335" y="40" width="230" height="150" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+<text x="450" y="95" font-size="44">💾</text><text x="450" y="140" font-weight="700">Bản 2 – ổ cứng ngoài</text><text x="450" y="168" font-size="18">loại phương tiện thứ 2</text>
+<rect x="640" y="40" width="230" height="150" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="755" y="95" font-size="44">☁️</text><text x="755" y="140" font-weight="700">Bản 3 – đám mây</text><text x="755" y="168" font-size="18">ở nơi khác</text>
+<text x="300" y="235" fill="#0284c7" font-weight="800" font-size="26">3 bản sao · 2 loại phương tiện</text>
+<text x="755" y="235" fill="#16a34a" font-weight="800" font-size="26">1 bản ở nơi khác</text></g></svg></figure><div class="tw"><table class="t"><thead><tr><th>Hình thức</th><th>Sao lưu những gì</th></tr></thead><tbody><tr><td><b>Toàn bộ</b> (Full)</td><td>Tất cả dữ liệu</td></tr><tr><td><b>Gia tăng</b> (Incremental)</td><td>Phần thay đổi từ lần sao lưu <b>gần nhất</b></td></tr><tr><td><b>Khác biệt</b> (Differential)</td><td>Phần thay đổi từ lần sao lưu <b>toàn bộ</b> gần nhất</td></tr></tbody></table></div><div class="tip">Có kế hoạch <b>phục hồi</b>: thỉnh thoảng thử khôi phục một tệp từ bản sao lưu.</div>
+</section>
+<section class="sl" data-s="0" data-t="Kiểm tra nhanh giữa giờ" hidden>
+<h1>Kiểm tra nhanh giữa giờ</h1><div class="quizzes"><div class="quiz"><p class="q">Câu lệnh nào tìm đúng cụm từ “thoát nạn khi cháy”?</p><ol class="opts"><li data-ok="0">thoát nạn khi cháy</li><li data-ok="1">"thoát nạn khi cháy"</li><li data-ok="0">thoát nạn OR cháy</li></ol><p class="qz-exp">Dấu ngoặc kép tìm đúng cụm từ.</p></div><div class="quiz"><p class="q">Chữ P trong CRAAP là gì?</p><ol class="opts"><li data-ok="0">Phù hợp</li><li data-ok="1">Mục đích</li><li data-ok="0">Phổ biến</li></ol><p class="qz-exp">Purpose – mục đích của thông tin.</p></div><div class="quiz"><p class="q">Tên tệp nào đúng quy tắc?</p><ol class="opts"><li data-ok="0"><code>Bao cao moi.docx</code></li><li data-ok="1"><code>2026-03-05_BaoCao_To2_v01.docx</code></li><li data-ok="0"><code>báo_cáo.docx</code></li></ol><p class="qz-exp">Có ngày, không dấu, không khoảng trắng, có phiên bản.</p></div><div class="quiz"><p class="q">Sao lưu chỉ phần thay đổi từ lần sao lưu gần nhất là?</p><ol class="opts"><li data-ok="0">Toàn bộ</li><li data-ok="1">Gia tăng</li><li data-ok="0">Khác biệt</li></ol><p class="qz-exp">Incremental – gia tăng.</p></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.1" data-t="Các kênh giao tiếp số" hidden>
+<h1>Các kênh giao tiếp số</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">📧</i><b>Thư điện tử</b><p>Chính thức, đính kèm, lưu vết: Gmail, Outlook.</p></div><div style="--k:1"><i aria-hidden="true">💬</i><b>Nhắn tin</b><p>Nhanh, theo thời gian thực: Zalo, Messenger, Telegram.</p></div><div style="--k:2"><i aria-hidden="true">🎥</i><b>Hội nghị trực tuyến</b><p>Họp, học từ xa: Teams, Zoom, Google Meet.</p></div><div style="--k:3"><i aria-hidden="true">📱</i><b>Mạng xã hội</b><p>Kết nối, tuyên truyền: Facebook, TikTok, YouTube.</p></div><div style="--k:4"><i aria-hidden="true">🗣️</i><b>Diễn đàn, cộng đồng</b><p>Hỏi đáp, chia sẻ chuyên môn.</p></div><div style="--k:5"><i aria-hidden="true">🧑‍🤝‍🧑</i><b>Nền tảng cộng tác</b><p>Cùng làm tài liệu: Google Workspace, Microsoft 365.</p></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.1" data-t="Chọn kênh phù hợp với tình huống" hidden>
+<h1>Chọn kênh phù hợp với tình huống</h1><div class="tw"><table class="t"><thead><tr><th>Tình huống</th><th>Kênh phù hợp</th><th>Vì sao</th></tr></thead><tbody><tr><td>Gửi báo cáo thu hoạch cho giáo viên</td><td><b>Email</b> (hoặc hệ thống học tập)</td><td>Chính thức, lưu vết, đính kèm</td></tr><tr><td>Hẹn giờ họp nhóm chiều nay</td><td><b>Nhắn tin</b> nhóm</td><td>Cần phản hồi nhanh</td></tr><tr><td>Nhóm 5 người thảo luận đề cương</td><td><b>Họp trực tuyến</b> + tài liệu cộng tác</td><td>Trao đổi nhiều chiều</td></tr><tr><td>Gửi tài liệu có thông tin cá nhân</td><td>Kênh <b>có bảo mật</b>, phân quyền</td><td>Tránh lộ lọt dữ liệu</td></tr></tbody></table></div><div class="tip">Căn cứ chọn kênh: <b>mục đích · đối tượng · tính bảo mật · mức khẩn cấp · nhu cầu lưu trữ · quy tắc ứng xử</b>.</div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.2" data-t="Chia sẻ thông tin và nội dung" hidden>
+<h1>Chia sẻ thông tin và nội dung</h1><div class="side"><div><div class="card "><h2>Hình thức chia sẻ</h2><ul><li>Email (tệp đính kèm hoặc liên kết)</li><li>Lưu trữ đám mây (liên kết, phân quyền)</li><li>Nhắn tin, mạng xã hội</li><li>Nền tảng cộng tác</li><li>Cổng thông tin, hệ thống quản lý tài liệu</li></ul></div></div><div><div class="card "><h2>Tôn trọng sở hữu trí tuệ</h2><ul><li>Ghi rõ <b>nguồn, tác giả</b>; không tự ý sao chép, sửa, phát hành.</li><li>Dùng <b>đúng giấy phép</b> (Creative Commons…).</li><li>Không chia sẻ tài liệu có bản quyền, <b>bí mật nhà nước</b>, dữ liệu cá nhân.</li><li>Người chia sẻ <b>chịu trách nhiệm</b> nội dung mình đăng.</li></ul></div></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.2" data-t="Kiểm soát phạm vi chia sẻ" hidden>
+<h1>Kiểm soát phạm vi chia sẻ</h1><div class="tw"><table class="t"><thead><tr><th>Quyền</th><th>Được làm gì</th><th>Ví dụ cấp cho</th></tr></thead><tbody><tr><td><b>Xem</b> (View)</td><td>Chỉ đọc</td><td>Nhóm bạn tham khảo</td></tr><tr><td><b>Nhận xét</b> (Comment)</td><td>Đọc, góp ý</td><td>Giáo viên</td></tr><tr><td><b>Chỉnh sửa</b> (Edit)</td><td>Sửa nội dung</td><td>Thành viên nhóm</td></tr><tr><td><b>Chia sẻ tiếp</b> (Share)</td><td>Cấp quyền cho người khác</td><td>Chỉ nhóm trưởng</td></tr></tbody></table></div><ul><li>Phạm vi: <b>riêng người cụ thể</b> → nhóm → ai có liên kết → công khai. Chọn <b>mức tối thiểu đủ dùng</b>.</li><li>Đặt <b>thời hạn</b> truy cập; thu hồi quyền khi không còn cần.</li></ul><div class="warn">Bật “Bất kỳ ai có đường liên kết” cho tài liệu có thông tin cá nhân là <b>lộ dữ liệu</b>.</div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.3" data-t="Dùng công nghệ số thực hiện trách nhiệm công dân" hidden>
+<h1>Dùng công nghệ số thực hiện trách nhiệm công dân</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">🏛️</i><b>Dịch vụ công trực tuyến</b><p>VNeID, nộp hồ sơ, thanh toán, theo dõi kết quả (Chương 1).</p></div><div style="--k:1"><i aria-hidden="true">📝</i><b>Góp ý, phản ánh</b><p>Góp ý dự thảo văn bản, phản ánh bất cập, kiến nghị.</p></div><div style="--k:2"><i aria-hidden="true">📚</i><b>Tuyên truyền pháp luật</b><p>Dùng nguồn chính thống, kiểm tra hiệu lực, không cắt ghép, diễn giải sai.</p></div><div style="--k:3"><i aria-hidden="true">🚩</i><b>Báo cáo vi phạm</b><p>Báo tài khoản, nội dung vi phạm cho cơ quan có thẩm quyền hoặc nền tảng.</p></div></div><div class="note"><b>Liên hệ PCCC</b><p>Hưởng ứng chiến dịch truyền thông phòng cháy, chữa cháy trên mạng bằng nội dung <b>chính xác, có nguồn</b>.</p></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.4" data-t="Hợp tác qua công nghệ số" hidden>
+<h1>Hợp tác qua công nghệ số</h1><div class="side"><div><div class="card "><h2>Công cụ làm việc nhóm</h2><ul><li>Trao đổi: nhắn tin, gọi, họp.</li><li>Cộng tác tài liệu: cùng soạn, nhận xét, <b>lịch sử phiên bản</b>.</li><li>Kho lưu trữ chung: phân quyền, đồng bộ.</li></ul><div class="tip">Thống nhất trước: <b>quy ước tên tệp, phiên bản, phân quyền</b>; dùng tài khoản chính thức, bật xác thực đa yếu tố.</div></div></div><div><div class="tw"><table class="t"><thead><tr><th>Việc</th><th>Người làm</th><th>Hạn</th><th>Sản phẩm</th></tr></thead><tbody><tr><td>Tìm 8 nguồn</td><td>An</td><td>T3</td><td>Bảng CRAAP</td></tr><tr><td>Viết phần 1</td><td>Bình</td><td>T4</td><td>Bản nháp</td></tr><tr><td>Rà soát</td><td>Chi</td><td>T5</td><td>Nhận xét</td></tr><tr><td>Tổng hợp, nộp</td><td>Dũng (NT)</td><td>T6</td><td>Tệp PDF</td></tr></tbody></table></div></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.4" data-t="Tổ chức và tham gia họp trực tuyến" hidden>
+<h1>Tổ chức và tham gia họp trực tuyến</h1><div class="flow" style="--n:4"><div class="st" style="--k:0"><i aria-hidden="true">📋</i><b>Chuẩn bị</b><small>mục tiêu, chương trình, gửi giấy mời, thử micro, camera</small></div><div class="st" style="--k:1"><i aria-hidden="true">🎙️</i><b>Điều hành</b><small>đúng chương trình, kiểm soát thời gian, chia sẻ màn hình</small></div><div class="st" style="--k:2"><i aria-hidden="true">✋</i><b>Tham gia</b><small>đúng giờ, tên rõ ràng, tắt micro khi không nói, giơ tay</small></div><div class="st" style="--k:3"><i aria-hidden="true">🗂️</i><b>Sau họp</b><small>lưu biên bản, cập nhật việc được giao</small></div></div><div class="warn">Không ghi âm, ghi hình, chia sẻ nội dung cuộc họp <b>khi chưa được phép</b>.</div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.5" data-t="Bộ Quy tắc ứng xử văn hóa trên môi trường số" hidden>
+<h1>Bộ Quy tắc ứng xử văn hóa trên môi trường số</h1><p><b>Quyết định 423/QĐ-BVHTTDL</b> ngày 05/3/2026 của Bộ Văn hóa, Thể thao và Du lịch.</p><div class="grid2"><div class="card "><h2>Nguyên tắc chung</h2><ul><li>Tuân thủ Hiến pháp, pháp luật.</li><li>Tôn trọng quyền, lợi ích hợp pháp của người khác.</li><li>Văn minh, lịch sự, có trách nhiệm.</li><li>Chịu trách nhiệm nội dung mình đăng, chia sẻ, bình luận.</li></ul></div><div class="card "><h2>Đối với cá nhân</h2><ul><li>Thông tin cá nhân trung thực.</li><li><b>Kiểm chứng trước khi chia sẻ</b>.</li><li>Không đăng tin giả, xúc phạm, kích động.</li><li>Chủ động báo cáo nội dung vi phạm.</li></ul></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.5" data-t="Quy định pháp luật và của Ngành" hidden>
+<h1>Quy định pháp luật và của Ngành</h1><div class="tw"><table class="t"><thead><tr><th>Văn bản</th><th>Nội dung liên quan</th></tr></thead><tbody><tr><td>Luật An ninh mạng 2025</td><td>Phòng ngừa, xử lý hành vi xâm phạm an ninh quốc gia, trật tự xã hội trên không gian mạng</td></tr><tr><td>Luật Bảo vệ dữ liệu cá nhân 2025; NĐ 356/2025/NĐ-CP</td><td>Quyền, nghĩa vụ khi thu thập, xử lý dữ liệu cá nhân</td></tr><tr><td>NĐ 147/2024/NĐ-CP; NĐ 174/2026/NĐ-CP</td><td>Quản lý Internet, mạng xã hội; xử phạt vi phạm hành chính</td></tr><tr><td>TT 12/2023/TT-BCA (Điều 11)</td><td>Văn hóa ứng xử trong CAND, kể cả trên mạng</td></tr><tr><td>TT 86/2021/TT-BCA (Điều 4); TT 45/2023/TT-BCA</td><td>Hành vi bị nghiêm cấm về an toàn thông tin số; cung cấp thông tin của lực lượng CAND trên mạng</td></tr></tbody></table></div><p>Số hiệu theo giáo trình; GV cập nhật tình trạng hiệu lực <span class="gd">[CẦN GV XÁC NHẬN]</span>.</p>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.6" data-t="Danh tính số và dấu chân số" hidden>
+<h1>Danh tính số và dấu chân số</h1><div class="side"><div><div class="card "><h2>Danh tính số</h2><p>Tập hợp thông tin giúp <b>nhận diện</b> một người trên môi trường số:</p><ul><li>Họ tên, ngày sinh, số định danh cá nhân</li><li>Tài khoản VNeID, email, số điện thoại</li><li>Tài khoản mạng xã hội, chữ ký số</li><li>Sinh trắc học: vân tay, khuôn mặt, giọng nói</li></ul></div></div><div><div class="card "><h2>Dấu chân số</h2><ul><li><b>Chủ động</b>: bài đăng, bình luận, ảnh chia sẻ, email, hồ sơ cá nhân.</li><li><b>Bị động</b>: địa chỉ IP, vị trí, lịch sử tìm kiếm, cookie – hệ thống tự thu thập.</li></ul><div class="warn">Dấu chân số <b>lưu rất lâu</b>; ảnh hưởng tới danh tiếng và an toàn của bản thân, đơn vị.</div></div></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="2.2.6" data-t="Bảo vệ danh tính số, phòng chống mạo danh" hidden>
+<h1>Bảo vệ danh tính số, phòng chống mạo danh</h1><div class="grid2"><div class="card "><h2>Phòng ngừa</h2><ul><li>Hạn chế công khai số định danh, địa chỉ, số tài khoản.</li><li>Mật khẩu mạnh, <b>xác thực đa yếu tố</b>.</li><li>Kiểm soát quyền riêng tư, ứng dụng bên thứ ba.</li><li>Không đưa <b>OTP</b>; kiểm tra tên miền, người gửi; chỉ tải ứng dụng từ kho chính thức.</li></ul></div><div class="card "><h2>Khi tài khoản bị chiếm</h2><ol><li>Đổi mật khẩu, <b>đăng xuất mọi thiết bị</b>.</li><li>Bật lại xác thực đa yếu tố.</li><li>Liên hệ nhà cung cấp để khóa, khôi phục.</li><li>Báo người thân, bạn bè đề phòng tin nhắn lừa đảo.</li><li>Lưu chứng cứ, <b>trình báo Công an</b> nếu bị chiếm đoạt tài sản.</li></ol></div></div>
+</section>
+<section class="sl" data-s="0" data-t="Câu hỏi nhanh" hidden>
+<h1>Câu hỏi nhanh</h1><div class="quizzes"><div class="quiz"><p class="q">Giáo viên chỉ cần góp ý tài liệu nhóm. Cấp quyền?</p><ol class="opts"><li data-ok="0">Xem</li><li data-ok="1">Nhận xét</li><li data-ok="0">Chỉnh sửa</li></ol><p class="qz-exp">Quyền tối thiểu đủ để góp ý.</p></div><div class="quiz"><p class="q">Kênh phù hợp gửi báo cáo chính thức cần lưu vết?</p><ol class="opts"><li data-ok="0">Nhắn tin</li><li data-ok="1">Email</li><li data-ok="0">Mạng xã hội</li></ol><p class="qz-exp">Email chính thức, lưu trữ, tra cứu được.</p></div><div class="quiz"><p class="q">Lịch sử tìm kiếm, địa chỉ IP thuộc loại dấu chân số nào?</p><ol class="opts"><li data-ok="0">Chủ động</li><li data-ok="1">Bị động</li></ol><p class="qz-exp">Do hệ thống tự thu thập.</p></div><div class="quiz"><p class="q">Bộ Quy tắc ứng xử văn hóa trên môi trường số ban hành bằng?</p><ol class="opts"><li data-ok="1">QĐ 423/QĐ-BVHTTDL</li><li data-ok="0">TT 12/2023/TT-BCA</li><li data-ok="0">NĐ 147/2024/NĐ-CP</li></ol><p class="qz-exp">Ngày 05/3/2026.</p></div></div>
+</section>
+<section class="sl" data-s="0" data-t="Ghi nhớ" hidden>
+<span class="badge">Tóm tắt</span><h1>Ghi nhớ</h1><div class="sum big"><div data-s="1" style="--k:0"><b>Tìm – lọc – đánh giá</b><p>Toán tử AND/OR/NOT, "…", site:, filetype: · Lọc thời gian, định dạng · CRAAP.</p></div><div data-s="2" style="--k:1"><b>Lưu trữ</b><p>Tên tệp YYYY-MM-DD_NoiDung_Nguoi_vSo · Thư mục theo việc · Sao lưu 3-2-1.</p></div><div data-s="3" style="--k:2"><b>Giao tiếp – hợp tác</b><p>Chọn kênh theo mục đích, bảo mật, khẩn cấp · Quyền tối thiểu · Phân công rõ.</p></div><div data-s="4" style="--k:3"><b>Ứng xử – danh tính</b><p>QĐ 423/QĐ-BVHTTDL · Kiểm chứng trước khi chia sẻ · Giữ OTP, bật xác thực đa yếu tố.</p></div></div><div class="note"><b>Thực hành tiếp theo</b><p><b>TH 2.1</b> Tìm, đánh giá, sắp xếp dữ liệu · <b>TH 2.2</b> Giao tiếp, cộng tác (+ kiểm tra thường xuyên) · <b>BTL 2</b> Kho tài liệu nhóm.</p></div>
+</section>
+</div>
+<nav><a class="home-link" href="../../index.html" title="Về mục lục bài giảng" aria-label="Về trang mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/></svg><span>Mục lục</span></a><button onclick="g(-1)" aria-label="Slide trước" title="Slide trước">‹ <span class="nav-label">Trước</span></button><span><select id="sel" aria-label="Chuyển nhanh tới slide" onchange="go(+this.value)"></select><b id="n" class="mu" style="font-weight:600"></b></span><span><button onclick="fs()" title="Toàn màn hình (F)">⛶</button> <button class="p" onclick="g(1)" aria-label="Slide tiếp theo" title="Slide tiếp theo"><span class="nav-label">Sau</span> ›</button></span></nav>
+<script>
+const SL=[...document.querySelectorAll('.sl')],st=document.getElementById('st'),sel=document.getElementById('sel');
+let i=0;
+SL.forEach((s,k)=>{const o=document.createElement('option');o.value=k;const sec=s.dataset.sec;o.textContent=(k+1)+'. '+(sec&&/^\d+\.\d/.test(sec)?sec+' · ':'')+s.dataset.t;sel.appendChild(o);
+ if(sec&&!s.querySelector('.badge')){const b=document.createElement('span');b.className='badge';b.textContent=/^\d+\.\d/.test(sec)?'§ '+sec:sec;s.prepend(b)}});
+function r(){SL.forEach((s,k)=>s.hidden=k!==i);const sc=SL[i].dataset.s;document.body.dataset.s=sc;document.documentElement.dataset.s=sc;
+ sel.value=i;document.getElementById('n').textContent=(i+1)+' / '+SL.length;document.querySelector('#bar i').style.width=((i+1)/SL.length*100)+'%';st.scrollTop=0;history.replaceState(null,'','#'+(i+1))}
+function go(k){i=Math.max(0,Math.min(SL.length-1,k));r()}
+function g(d){go(i+d)}
+function fs(){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}}
+addEventListener('keydown',e=>{if(e.target.closest('a,button,select,input,textarea,[contenteditable]'))return;
+ if(['ArrowRight','ArrowDown',' ','PageDown'].includes(e.key)){g(1);e.preventDefault()}
+ if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){g(-1);e.preventDefault()}
+ if(e.key=='Home')go(0);if(e.key=='End')go(SL.length-1);if(e.key=='f'||e.key=='F')fs()});
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>70)g(d<0?1:-1);x0=null});
+const h0=parseInt(location.hash.slice(1));if(h0)i=Math.max(0,Math.min(SL.length-1,h0-1));
+r();
+
+document.documentElement.classList.add('js');
+function countUp(s){s.querySelectorAll('[data-count]').forEach(el=>{const v=el.dataset.count,end=parseFloat(v),dec=(v.split('.')[1]||'').length,t0=performance.now();
+ const fmt=x=>x.toLocaleString('vi-VN',{minimumFractionDigits:dec,maximumFractionDigits:dec});
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(end);return}
+ (function step(t){const p=Math.min(1,(t-t0)/1300);el.textContent=fmt(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)})(t0)})}
+const _r=r;r=function(){_r();countUp(SL[i])};countUp(SL[i]);
+document.querySelectorAll('.quiz .opts li').forEach(li=>li.addEventListener('click',()=>{const q=li.closest('.quiz');
+ q.querySelectorAll('li').forEach(x=>x.classList.remove('right','wrong'));li.classList.add(li.dataset.ok==='1'?'right':'wrong');
+ if(li.dataset.ok!=='1')q.querySelector('li[data-ok="1"]').classList.add('right');q.classList.add('done')}));
+const lb=document.createElement('div');lb.id='lb';lb.hidden=true;lb.innerHTML='<img alt="">';document.body.append(lb);
+document.querySelectorAll('.photo img').forEach(im=>im.addEventListener('click',()=>{lb.firstChild.src=im.src;lb.firstChild.alt=im.alt;lb.hidden=false}));
+lb.addEventListener('click',()=>lb.hidden=true);
+addEventListener('keydown',e=>{if(!lb.hidden){lb.hidden=true;e.stopImmediatePropagation();e.preventDefault()}},true);
+document.querySelectorAll('.calc-box').forEach(c=>{const f=()=>{const v=k=>+c.querySelector('[name='+k+']').value||0,tp=v('tp'),fp=v('fp'),fn=v('fn'),tn=v('tn');
+ const P=tp+fp?tp/(tp+fp):0,R=tp+fn?tp/(tp+fn):0,F=P+R?2*P*R/(P+R):0,A=tp+fp+fn+tn?(tp+tn)/(tp+fp+fn+tn):0,pc=x=>(x*100).toLocaleString('vi-VN',{maximumFractionDigits:1})+' %';
+ c.querySelector('[data-o=p]').textContent=pc(P);c.querySelector('[data-o=r]').textContent=pc(R);c.querySelector('[data-o=f]').textContent=pc(F);c.querySelector('[data-o=a]').textContent=pc(A)};
+ c.addEventListener('input',f);f()});
+</script></body></html>

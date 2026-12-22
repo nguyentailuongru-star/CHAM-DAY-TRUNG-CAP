@@ -1,0 +1,534 @@
+{
+ "title": "Ôn tập Chương 2",
+ "description": "Khai thác dữ liệu, thông tin và giao tiếp, hợp tác trong môi trường số · mỗi lượt rút ngẫu nhiên 20/40 câu; làm nhiều lần, xem đáp án sau khi nộp.",
+ "time_limit_min": 20,
+ "max_score": 10,
+ "attempts": 0,
+ "show_answers": true,
+ "shuffle_questions": true,
+ "shuffle_options": true,
+ "draw": 20,
+ "questions": [
+  {
+   "id": "C2-01",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Muốn tìm đúng cụm từ “thoát nạn khi cháy”, cần dùng kỹ thuật nào?",
+   "options": [
+    "Đặt cụm từ trong dấu ngoặc kép",
+    "Dùng toán tử OR",
+    "Dùng dấu trừ trước cụm từ",
+    "Dùng toán tử filetype:"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-02",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Câu lệnh nào tìm tài liệu PDF về thoát nạn trên các trang có tên miền gov.vn?",
+   "options": [
+    "hướng dẫn thoát nạn site:gov.vn filetype:pdf",
+    "hướng dẫn thoát nạn OR gov.vn OR pdf",
+    "\"site gov.vn\" thoát nạn pdf",
+    "hướng dẫn thoát nạn -gov.vn -pdf"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-03",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Muốn loại bỏ kết quả có chứa từ “game”, dùng cách nào?",
+   "options": [
+    "Thêm -game vào câu lệnh",
+    "Thêm \"game\"",
+    "Thêm OR game",
+    "Thêm site:game"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-04",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Năm tiêu chí của mô hình CRAAP là gì?",
+   "options": [
+    "Cập nhật, Phù hợp, Thẩm quyền, Chính xác, Mục đích",
+    "Chi phí, Rủi ro, An toàn, Tốc độ, Phổ biến",
+    "Cập nhật, Phổ biến, Thẩm quyền, Lượt thích, Mục đích",
+    "Chính xác, Rõ ràng, Đầy đủ, Ngắn gọn, Đẹp"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-05",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Bài đăng không rõ người đăng, không ghi ngày, kêu gọi chia sẻ. Theo CRAAP, tiêu chí nào chắc chắn bị chấm thấp?",
+   "options": [
+    "Cập nhật và Thẩm quyền",
+    "Phù hợp",
+    "Chỉ Mục đích",
+    "Không tiêu chí nào"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-06",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Gặp ảnh “vụ cháy lớn” chưa rõ nơi chụp đang lan truyền, đồng chí nên làm gì?",
+   "options": [
+    "Tìm kiếm ngược hình ảnh, đối chiếu nguồn chính thống trước khi chia sẻ",
+    "Chia sẻ ngay để mọi người cảnh giác",
+    "Bình luận phỏng đoán nguyên nhân",
+    "Sửa ảnh cho rõ rồi đăng lại"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-07",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Quy tắc sao lưu 3-2-1 là gì?",
+   "options": [
+    "3 bản sao, 2 loại phương tiện lưu trữ, 1 bản ở nơi khác",
+    "3 ổ cứng, 2 máy tính, 1 USB",
+    "Sao lưu 3 lần/ngày, 2 lần/tuần, 1 lần/tháng",
+    "3 người giữ, 2 mật khẩu, 1 bản in"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-08",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Hình thức sao lưu chỉ phần thay đổi kể từ lần sao lưu TOÀN BỘ gần nhất là gì?",
+   "options": [
+    "Khác biệt (Differential)",
+    "Gia tăng (Incremental)",
+    "Toàn bộ (Full)",
+    "Đồng bộ (Sync)"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-09",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Dữ liệu ở định dạng XML, JSON thuộc loại nào?",
+   "options": [
+    "Bán cấu trúc",
+    "Có cấu trúc",
+    "Phi cấu trúc",
+    "Dữ liệu tương tự"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-10",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Tên tệp nào đúng quy tắc đặt tên đã học?",
+   "options": [
+    "2026-03-05_BaoCao_To2_v01.docx",
+    "Bao cao moi (1).docx",
+    "báo_cáo_cuối_FINAL.docx",
+    "New Microsoft Word Document.docx"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-11",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Tài liệu công tác, tài liệu mật được lưu trữ thế nào là đúng?",
+   "options": [
+    "Không đưa lên dịch vụ đám mây công cộng",
+    "Lưu trên Google Drive cá nhân",
+    "Gửi qua mạng xã hội cho tiện",
+    "Lưu trên đám mây và chia sẻ công khai"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-12",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Giáo viên chỉ cần góp ý vào tài liệu của nhóm. Nên cấp quyền nào?",
+   "options": [
+    "Người nhận xét (Comment)",
+    "Người chỉnh sửa (Edit)",
+    "Chủ sở hữu",
+    "Bất kỳ ai có liên kết đều chỉnh sửa được"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-13",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Chia sẻ một tệp có thông tin cá nhân cho thành viên nhóm, cách nào đúng?",
+   "options": [
+    "Chia sẻ cho từng người cụ thể với quyền tối thiểu, chế độ chung Bị hạn chế",
+    "Bật “Bất kỳ ai có đường liên kết”",
+    "Đăng đường liên kết lên nhóm mạng xã hội của lớp",
+    "Gửi tệp qua email cho cả khóa học"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-14",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Kênh nào phù hợp nhất để gửi báo cáo chính thức cần lưu vết?",
+   "options": [
+    "Thư điện tử",
+    "Bình luận trên mạng xã hội",
+    "Tin nhắn thoại",
+    "Diễn đàn công khai"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-15",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Bộ Quy tắc ứng xử văn hóa trên môi trường số được ban hành bằng văn bản nào?",
+   "options": [
+    "Quyết định 423/QĐ-BVHTTDL ngày 05/3/2026",
+    "Thông tư 12/2023/TT-BCA",
+    "Nghị định 147/2024/NĐ-CP",
+    "Quyết định 8473/QĐ-BCA"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-16",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Văn bản nào quy định văn hóa ứng xử trong Công an nhân dân (Điều 11)?",
+   "options": [
+    "Thông tư 12/2023/TT-BCA",
+    "Thông tư 86/2021/TT-BCA",
+    "Nghị định 147/2024/NĐ-CP",
+    "Thông tư 02/2025/TT-BGDĐT"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-17",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Thông tin nào là dấu chân số BỊ ĐỘNG?",
+   "options": [
+    "Địa chỉ IP, lịch sử tìm kiếm, cookie",
+    "Bài đăng trên trang cá nhân",
+    "Bình luận dưới bài viết",
+    "Ảnh tự chia sẻ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-18",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Phát hiện tài khoản mạng xã hội bị chiếm, việc cần làm ngay là gì?",
+   "options": [
+    "Đổi mật khẩu, đăng xuất khỏi mọi thiết bị, bật lại xác thực đa yếu tố, báo nền tảng",
+    "Xóa tài khoản và tạo tài khoản mới",
+    "Chờ vài ngày xem có tự hết không",
+    "Nhắn tin đe dọa kẻ chiếm tài khoản"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-19",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Bạn thân nhắn tin mượn gấp 5 triệu đồng, giọng văn lạ. Cách xử lý đúng là gì?",
+   "options": [
+    "Gọi điện trực tiếp số đã lưu để xác minh trước khi làm gì",
+    "Chuyển tiền ngay vì là bạn thân",
+    "Gửi mã OTP để bạn tự chuyển",
+    "Chuyển một nửa số tiền cho chắc"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-20",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Khi tham gia họp trực tuyến, hành vi nào vi phạm quy tắc?",
+   "options": [
+    "Ghi âm, ghi hình, chia sẻ nội dung cuộc họp khi chưa được phép",
+    "Tắt micro khi không phát biểu",
+    "Dùng nút giơ tay",
+    "Đặt tên hiển thị rõ ràng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-21",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Bốn vấn đề cơ bản cần quan tâm khi duyệt dữ liệu, thông tin là gì?",
+   "options": [
+    "Truy cập, phương thức, tiêu chí duyệt, kỹ năng",
+    "Tốc độ mạng, trình duyệt, màn hình và chuột máy",
+    "Tìm kiếm, lọc, đánh giá, lưu trữ dữ liệu",
+    "Văn bản, hình ảnh, âm thanh, video"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-22",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Google Scholar, Scopus thuộc nhóm công cụ tìm kiếm nào?",
+   "options": [
+    "Công cụ tìm kiếm chuyên ngành",
+    "Công cụ tìm kiếm tổng hợp",
+    "Công cụ tìm kiếm thế hệ mới",
+    "Công cụ lọc thư rác tự động"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-23",
+   "chapter": 2,
+   "level": "NB",
+   "q": "ChatGPT, Microsoft Copilot được giáo trình xếp vào nhóm công cụ tìm kiếm nào?",
+   "options": [
+    "Thế hệ mới",
+    "Tổng hợp",
+    "Chuyên ngành",
+    "Thư viện số"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-24",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Toán tử Boolean nào dùng để loại bỏ nội dung không mong muốn khỏi kết quả tìm kiếm?",
+   "options": [
+    "NOT",
+    "AND",
+    "OR",
+    "site:"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-25",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Câu lệnh \"phòng cháy\" AND \"chung cư\" trả về kết quả thế nào?",
+   "options": [
+    "Chứa đồng thời cả hai cụm từ",
+    "Chỉ chứa một trong hai cụm từ",
+    "Không chứa cụm từ nào ở trên",
+    "Chỉ gồm các tài liệu dạng PDF"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-26",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Bộ lọc thư rác (spam filter) thuộc nhóm công cụ hỗ trợ lọc nào?",
+   "options": [
+    "Hệ thống lọc tự động",
+    "Bộ lọc tích hợp",
+    "Công cụ xử lý dữ liệu",
+    "Toán tử tìm kiếm"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-27",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Hàm Filter của Excel, thư viện Pandas của Python thuộc nhóm công cụ hỗ trợ lọc nào?",
+   "options": [
+    "Công cụ xử lý dữ liệu chuyên dụng",
+    "Hệ thống lọc tự động bằng AI",
+    "Bộ lọc tích hợp của công cụ tìm kiếm",
+    "Công cụ tìm kiếm thế hệ mới"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-28",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Tiêu chí “Thẩm quyền” trong mô hình CRAAP xem xét điều gì?",
+   "options": [
+    "Người, tổ chức công bố có đủ uy tín, chuyên môn",
+    "Thời điểm thông tin được công bố hoặc cập nhật",
+    "Mức độ liên quan tới mục đích tìm kiếm",
+    "Thông tin được đăng nhằm mục đích gì"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-29",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Dấu hiệu nào là dấu hiệu về NỘI DUNG của thông tin giả?",
+   "options": [
+    "Tiêu đề gây sốc, ngôn từ kích động, thiếu dẫn chứng",
+    "Tên miền gần giống tên miền website chính thức",
+    "Hình ảnh, video có dấu hiệu bị chỉnh sửa bằng Deepfake",
+    "Tệp đính kèm, đường dẫn không rõ nguồn gốc"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-30",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Mô hình lưu trữ đám mây phù hợp với tổ chức cần bảo mật cao là gì?",
+   "options": [
+    "Đám mây dùng riêng (Private Cloud)",
+    "Đám mây công cộng (Public Cloud)",
+    "Đám mây lai (Hybrid Cloud)",
+    "Đám mây cá nhân miễn phí"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-31",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Sao lưu gia tăng (Incremental Backup) sao lưu phần dữ liệu nào?",
+   "options": [
+    "Mới hoặc thay đổi kể từ lần sao lưu gần nhất",
+    "Toàn bộ dữ liệu ở mọi lần sao lưu",
+    "Thay đổi kể từ lần sao lưu toàn bộ gần nhất",
+    "Chỉ các tệp do người dùng tự đánh dấu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-32",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Tổ có 3 bản dữ liệu trên máy tính, ổ cứng ngoài và NAS, đều đặt trong cùng một phòng. Để đúng quy tắc 3-2-1, cần bổ sung gì?",
+   "options": [
+    "Một bản sao ở vị trí khác hoặc trên đám mây",
+    "Thêm một ổ cứng ngoài đặt trong cùng phòng",
+    "Một bản sao nữa trên chính máy đang dùng",
+    "In toàn bộ dữ liệu ra giấy để lưu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-33",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Ngoài việc sao lưu, giáo trình yêu cầu làm gì để bảo đảm khôi phục được dữ liệu khi có sự cố?",
+   "options": [
+    "Thường xuyên kiểm tra khả năng khôi phục từ bản sao",
+    "Xóa các bản sao lưu cũ ngay sau mỗi lần sao lưu mới",
+    "Chỉ sao lưu khi máy có dấu hiệu bị hỏng",
+    "Để bản sao lưu cùng ổ đĩa với dữ liệu gốc"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-34",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Với nội dung cần phản hồi ngay, giáo trình khuyến nghị dùng kênh giao tiếp nào?",
+   "options": [
+    "Nhắn tin hoặc gọi thoại, gọi video",
+    "Thư điện tử có đính kèm tệp",
+    "Diễn đàn, cộng đồng trực tuyến",
+    "Hệ thống quản lý tài liệu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-35",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Các mức quyền truy cập khi chia sẻ tài liệu được nêu trong giáo trình là gì?",
+   "options": [
+    "Xem, Nhận xét, Chỉnh sửa, Chia sẻ",
+    "Đọc, Ghi, Xóa, Sao chép",
+    "Xem, Tải xuống, In, Xuất tệp",
+    "Chủ sở hữu, Quản trị, Khách, Ẩn danh"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-36",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Đã chia sẻ thư mục dự án cho cộng tác viên bên ngoài; nay dự án kết thúc. Việc cần làm là gì?",
+   "options": [
+    "Thu hồi quyền truy cập không còn cần thiết",
+    "Giữ nguyên quyền để tiện cho lần sau",
+    "Chuyển quyền chủ sở hữu cho cộng tác viên",
+    "Mở cho mọi người có liên kết cùng xem"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-37",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Thông tư nào của Bộ Công an quy định về cung cấp thông tin của lực lượng CAND trên môi trường mạng?",
+   "options": [
+    "Thông tư 45/2023/TT-BCA",
+    "Thông tư 12/2023/TT-BCA",
+    "Thông tư 86/2021/TT-BCA",
+    "Thông tư 39/2026/TT-BCA"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-38",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Thông tư 86/2021/TT-BCA quy định các hành vi bị nghiêm cấm tại điều nào?",
+   "options": [
+    "Điều 4",
+    "Điều 11",
+    "Điều 2",
+    "Điều 8"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-39",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Nghị định nào cụ thể hóa Luật Bảo vệ dữ liệu cá nhân 2025?",
+   "options": [
+    "Nghị định 356/2025/NĐ-CP",
+    "Nghị định 147/2024/NĐ-CP",
+    "Nghị định 174/2026/NĐ-CP",
+    "Nghị định 85/2016/NĐ-CP"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-40",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Việc nào thuộc khâu CHUẨN BỊ cuộc họp trực tuyến?",
+   "options": [
+    "Gửi thư mời và tài liệu cho người dự",
+    "Lưu biên bản, các quyết định đã thống nhất",
+    "Cập nhật nhiệm vụ phát sinh vào hệ thống",
+    "Gửi bản ghi hình cho người vắng mặt"
+   ],
+   "answer": 0
+  }
+ ],
+ "_nguon": "Sinh từ cong-cu/lib_ngan_hang.py (bộ giáo án trung cấp) – sửa câu hỏi ở đó rồi chạy lại gen_cham_office.py"
+}

@@ -1,0 +1,6 @@
+pywin32>=306
+rapidfuzz>=3.0
+pymupdf>=1.24
+mss>=9.0
+numpy>=1.24
+Pillow>=9.1

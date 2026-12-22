@@ -1,0 +1,51 @@
+Web chấm Word: http://localhost:8081
+Sinh viên truy cập: http://10.0.106.10:8081
+[grader] 10:55:36 worker 1 sẵn sàng (Word PID 13516)
+[grader] 10:55:38 worker 2 sẵn sàng (Word PID 9824)
+[grader] 10:55:38 dịch vụ chấm chạy tại http://127.0.0.1:5051 với 2 worker
+[grader] 10:55:41 worker 1 W1 render: ok (1.3s)
+[grader] 10:55:41 worker 2 W2 render: ok (0.9s)
+[grader] 10:55:58 worker 1 E01 excel_info: ok (17.0s)
+[grader] 10:56:02 worker 2 PP1 ppt_info: ok (3.4s)
+[grader] 10:56:03 worker 1 PP1 ppt_self: 10.0 (0.7s)
+^CWeb chấm Word: http://localhost:8081
+Sinh viên truy cập: http://10.0.106.10:8081
+[grader] 11:00:37 worker 1 sẵn sàng (Word PID 13476)
+[grader] 11:00:39 worker 2 sẵn sàng (Word PID 5744)
+[grader] 11:00:39 dịch vụ chấm chạy tại http://127.0.0.1:5051 với 2 worker
+[grader] 11:00:41 worker 1 W1 render: ok (1.0s)
+[grader] 11:00:42 worker 2 W2 render: ok (0.9s)
+[grader] 11:00:58 worker 1 E01 excel_info: ok (16.0s)
+[grader] 11:01:01 worker 2 PP1 ppt_info: ok (2.1s)
+[grader] 11:01:01 worker 1 PP1 ppt_self: 10.0 (0.7s)
+Đang tắt...
+[grader] 11:21:10 đang tắt...
+[grader] 11:21:11 đã đóng Word/Excel/PowerPoint
+[grader] 11:21:11
+[grader]  dịch vụ chấm đã tắt
+[grader] thoát (mã 0)
+Đã tắt.
+Web chấm Word: http://localhost:8081
+Sinh viên truy cập: http://10.0.106.10:8081
+[grader] 11:22:08 worker 1 sẵn sàng (Word PID 236)
+[grader] 11:22:11 worker 2 sẵn sàng (Word PID 14592)
+[grader] 11:22:11 dịch vụ chấm chạy tại http://127.0.0.1:5051 với 2 worker
+[grader] 11:22:14 worker 1 W1 render: ok (1.0s)
+[grader] 11:22:14 worker 2 W2 render: ok (0.8s)
+[grader] 11:22:31 worker 1 E01 excel_info: ok (16.4s)
+[grader] 11:22:33 worker 2 PP1 ppt_info: ok (2.0s)
+[grader] 11:22:34 worker 1 PP1 ppt_self: 10.0 (0.8s)
+Đang tắt...
+[grader] 11:50:55 đang tắt...
+[grader] 11:50:56 đã đóng Word/Excel/PowerPoint
+[grader] 11:50:56 dịch vụ chấm đã tắt
+[grader] thoát (mã 0)
+Đã tắt.
+Web chấm Word: http://localhost:8081
+Sinh viên truy cập: http://10.0.106.10:8081
+[grader] 11:51:01 worker 1 sẵn sàng (Word PID 14620)
+[grader] 11:51:03 worker 2 sẵn sàng (Word PID 2720)
+[grader] 11:51:03 dịch vụ chấm chạy tại http://127.0.0.1:5051 với 2 worker
+[screen] Đang chiếu màn hình 1 tại http://127.0.0.1:8891/stream
+[screen] thoát (mã null)
+^C

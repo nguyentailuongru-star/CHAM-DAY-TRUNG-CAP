@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lộ trình học · Học liệu</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" title="Lộ trình học"><img class="logo" src="/logo.svg" alt=""></div>
+    <nav class="top-nav"><a href="/" id="lnk-work"></a><a href="/hoc-lieu.html" class="active" id="lnk-course"></a></nav>
+    <div class="spacer"></div>
+    <div class="user-chip"><span class="who"><b id="u-name"></b><small id="u-sub"></small></span></div>
+  </header>
+  <main class="page">
+    <div class="course-head"><h1 id="c-title">Lộ trình học</h1><span class="muted" id="c-sub"></span></div>
+    <div id="c-body"><div class="status"><span class="spinner"></span>Đang tải…</div></div>
+  </main>
+  <script src="/icons.js"></script>
+  <script src="/grade.js"></script>
+  <script>
+  (() => {
+    const $ = (s) => document.querySelector(s);
+    const ic = window.ic;
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const KIND = { bai_giang: ['book', 'Bài giảng'], thuc_hanh: ['edit', 'Thực hành'], btl: ['users', 'Bài tập lớn'], bai_tap: ['list', 'Bài tập'],
+      on_tap: ['quiz', 'Ôn tập'], kiem_tra: ['check', 'Kiểm tra'], thi: ['alert', 'Thi'] };
+    const TYPE_IC = { word: 'word', excel: 'excel', ppt: 'ppt', quiz: 'quiz', cad: 'cad', python: 'python' };
+    const fileUrl = (f) => `/bai-giang/${f.split('/').map(encodeURIComponent).join('/')}`;
+    const fname = (f) => f.split('/').pop();
+    $('#lnk-work').innerHTML = `${ic('upload')}<span>Làm bài & nộp</span>`;
+    $('#lnk-course').innerHTML = `${ic('route')}<span>Lộ trình học</span>`;
+
+    function exLink(x) {
+      const g = x.best ? window.gradeOf(x.best.score, x.best.max) : null;
+      const badge = g ? ` <b class="grade-pill ${g.cls}">${g.letter}</b>` : '';
+      const label = `${ic(TYPE_IC[x.type] || 'file')} ${esc(x.id)}${x.title ? ` · ${esc(x.title)}` : ''}${badge}`;
+      return x.available
+        ? `<a class="exl" href="/#${encodeURIComponent(x.id)}" title="Mở bài trên trang làm bài">${label}</a>`
+        : `<span class="exl off" title="${x.kind === 'th' ? 'Giáo viên chưa mở' : 'Chưa được phát đề'}">${label}</span>`;
+    }
+
+    function step(b) {
+      const [icon, kname] = KIND[b.loai] || ['file', ''];
+      const links = [];
+      if (b.file) links.push(`<a class="btn sm" href="${fileUrl(b.file)}" target="_blank" rel="noopener">${ic(b.loai === 'bai_giang' ? 'monitor' : 'file')} ${b.loai === 'bai_giang' ? 'Xem bài giảng' : 'Xem phiếu'}</a>`);
+      (b.tep || []).forEach((t) => links.push(`<a class="btn sm ghost" href="${fileUrl(t)}" download>${ic('download')} ${esc(fname(t))}</a>`));
+      return `<li class="step k-${esc(b.loai)}"><span class="si">${ic(icon)}</span>
+        <div><div class="st">${b.ma ? `${esc(b.ma)} · ` : ''}${esc(b.ten)}<small>${esc(kname)}${b.thoi_luong ? ` · ${esc(b.thoi_luong)}` : ''}</small></div>
+          ${b.mo_ta ? `<div class="sd">${esc(b.mo_ta)}</div>` : ''}
+          ${links.length ? `<div class="links">${links.join('')}</div>` : ''}</div>
+        <div class="acts">${(b.cham || []).map(exLink).join('')}</div></li>`;
+    }
+
+    async function load() {
+      const me = await (await fetch('/api/me')).json();
+      if (!me.user) { location.href = '/'; return; }
+      $('#u-name').textContent = me.user.full_name;
+      $('#u-sub').textContent = [me.user.username, me.user.class_name].filter(Boolean).join(' · ');
+      const r = await fetch('/api/course');
+      const d = await r.json();
+      if (!d.has) { $('#c-body').innerHTML = '<div class="card">Chưa có lộ trình môn học.</div>'; return; }
+      $('#c-title').textContent = d.ten || 'Lộ trình học';
+      $('#c-sub').textContent = [d.ma, d.tong_gio ? `${d.tong_gio} giờ` : '', d.don_vi].filter(Boolean).join(' · ');
+      document.title = `${d.ten} · Lộ trình học`;
+      $('#c-body').innerHTML = d.chuong.map((c) => {
+        const g = c.gio || {};
+        const hours = [['lt', 'LT'], ['bt', 'BT'], ['th', 'TH'], ['btl', 'BTL'], ['kt', 'KT']].filter(([k]) => g[k]).map(([k, n]) => `${n} ${g[k]}`).join(' · ');
+        return `<section class="chap${c.open ? '' : ' closed'}"><header><h2>${c.nhan ? esc(c.nhan) : `Chương ${esc(c.so)}.`} ${esc(c.ten)}</h2>
+          ${hours ? `<span class="hours">${hours} giờ</span>` : ''}${c.open ? '' : `<span class="pill off">${ic('lock')} Chưa mở</span>`}</header>
+          ${c.open ? `<ol class="steps">${c.buoc.map(step).join('')}</ol>` : ''}</section>`;
+      }).join('');
+    }
+    load().catch((e) => { $('#c-body').innerHTML = `<div class="status error">${esc(e.message)}</div>`; });
+  })();
+  </script>
+</body>
+</html>

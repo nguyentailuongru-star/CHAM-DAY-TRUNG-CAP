@@ -1,0 +1,534 @@
+{
+ "title": "Ôn tập Chương 5",
+ "description": "Tin học văn phòng cơ bản · mỗi lượt rút ngẫu nhiên 20/40 câu; làm nhiều lần, xem đáp án sau khi nộp.",
+ "time_limit_min": 20,
+ "max_score": 10,
+ "attempts": 0,
+ "show_answers": true,
+ "shuffle_questions": true,
+ "shuffle_options": true,
+ "draw": 20,
+ "questions": [
+  {
+   "id": "C5-01",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Theo Nghị định 30/2020/NĐ-CP, lề trái của văn bản hành chính là bao nhiêu?",
+   "options": [
+    "3–3,5 cm",
+    "1,5–2 cm",
+    "2–2,5 cm",
+    "4–4,5 cm"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-02",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Phông chữ sử dụng trong văn bản hành chính là gì?",
+   "options": [
+    "Times New Roman",
+    "Arial",
+    "Calibri",
+    "Tahoma"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-03",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Khoảng cách giữa các đoạn văn trong phần nội dung văn bản hành chính tối thiểu là bao nhiêu?",
+   "options": [
+    "6pt",
+    "0pt",
+    "2pt",
+    "24pt"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-04",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Địa danh và thời gian ban hành văn bản được trình bày thế nào?",
+   "options": [
+    "In thường, nghiêng, cỡ 13–14",
+    "In hoa, đậm, cỡ 12",
+    "In thường, đậm, cỡ 11",
+    "In hoa, nghiêng, cỡ 14"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-05",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Quốc hiệu “CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM” được trình bày thế nào?",
+   "options": [
+    "In hoa, đứng, đậm, cỡ 12–13",
+    "In thường, nghiêng, cỡ 14",
+    "In hoa, nghiêng, cỡ 11",
+    "In thường, đậm, cỡ 14"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-06",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Đánh số trang văn bản hành chính ở giữa lề trên và không hiện ở trang đầu cần thao tác gì?",
+   "options": [
+    "Page Number → Top of Page → Top Number 3; tích Different First Page",
+    "Page Number → Bottom of Page; tích Odd & Even Pages",
+    "Insert → Footnote",
+    "References → Table of Contents"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-07",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Mục lục tự động của Word lấy nội dung từ đâu?",
+   "options": [
+    "Các tiêu đề đã gán kiểu Heading",
+    "Các dòng được tô đậm",
+    "Các dòng có cỡ chữ lớn nhất",
+    "Các chú thích Footnote"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-08",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Chức năng Restrict Editing trong Word dùng để làm gì?",
+   "options": [
+    "Hạn chế quyền chỉnh sửa, chỉ cho xem hoặc nhận xét",
+    "Mã hóa để không mở được tệp",
+    "Tạo mục lục",
+    "Chèn trang bìa"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-09",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Muốn dòng tiêu đề của bảng tự lặp lại ở các trang sau, dùng lệnh nào?",
+   "options": [
+    "Repeat Header Rows",
+    "Merge Cells",
+    "AutoFit Contents",
+    "Split Cells"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-10",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Trong Excel, nhấn phím F4 khi đang gõ địa chỉ ô có tác dụng gì?",
+   "options": [
+    "Chuyển đổi giữa các loại địa chỉ tương đối, tuyệt đối, hỗn hợp",
+    "Lưu tệp",
+    "Mở hộp thoại tìm kiếm",
+    "Chèn hàm SUM"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-11",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Ô C3 chứa =$A$3*B3. Sao chép xuống ô C4, công thức trở thành gì?",
+   "options": [
+    "=$A$3*B4",
+    "=$A$4*B4",
+    "=$A$3*B3",
+    "=A4*B4"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-12",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Công thức =SUMIF(A2:A7,\"Hành chính\",D2:D7) cho kết quả gì?",
+   "options": [
+    "Tổng các ô D2:D7 có ô tương ứng ở cột A là “Hành chính”",
+    "Số ô có chữ “Hành chính”",
+    "Giá trị lớn nhất của D2:D7",
+    "Trung bình của D2:D7"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-13",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Công thức =COUNTIF(C2:C7,\">=15\") cho kết quả gì?",
+   "options": [
+    "Số ô trong C2:C7 có giá trị từ 15 trở lên",
+    "Tổng các ô lớn hơn 15",
+    "Giá trị 15",
+    "Số ô trống"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-14",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Kết quả của =ROUND(12345,-3) là gì?",
+   "options": [
+    "12000",
+    "12345",
+    "12300",
+    "13000"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-15",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Kết quả của =MID(\"KD-P02-115\",4,3) là gì?",
+   "options": [
+    "P02",
+    "KD-",
+    "115",
+    "-P0"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-16",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Hàm VLOOKUP trả về lỗi #N/A thường do nguyên nhân nào?",
+   "options": [
+    "Giá trị cần tìm không có trong cột đầu của bảng tham chiếu",
+    "Bảng tham chiếu có quá nhiều cột",
+    "Tệp chưa được lưu",
+    "Phông chữ không đúng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-17",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Hàm IFS có từ phiên bản Excel nào?",
+   "options": [
+    "Excel 2019 / Microsoft 365",
+    "Excel 2003",
+    "Excel 2007",
+    "Mọi phiên bản Excel"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-18",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Khi dùng Filter trong Excel, các dòng không thỏa mãn điều kiện bị xử lý thế nào?",
+   "options": [
+    "Bị ẩn tạm thời, không bị xóa",
+    "Bị xóa vĩnh viễn",
+    "Bị chuyển sang sheet khác",
+    "Bị tô màu đỏ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-19",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Quy tắc 6 × 6 trong thiết kế trình chiếu là gì?",
+   "options": [
+    "Mỗi slide tối đa 6 dòng, mỗi dòng khoảng 6 chữ",
+    "Mỗi bài tối đa 6 slide",
+    "Mỗi slide 6 hình ảnh",
+    "Mỗi slide trình bày 6 phút"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-20",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Nhóm hiệu ứng nào làm đối tượng biến mất khỏi slide khi trình chiếu?",
+   "options": [
+    "Exit",
+    "Entrance",
+    "Emphasis",
+    "Motion Paths"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-21",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Đổi đơn vị đo trong Word từ Inches sang Centimeters thực hiện ở đâu?",
+   "options": [
+    "File → Options → Advanced → Display",
+    "Home → Paragraph → Line Spacing",
+    "Insert → Table → Draw Table",
+    "Review → Protect → Restrict Editing"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-22",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Theo Nghị định 30/2020/NĐ-CP, lề trên và lề dưới của văn bản hành chính là bao nhiêu?",
+   "options": [
+    "2–2,5 cm",
+    "3–3,5 cm",
+    "1,5–2 cm",
+    "1–1,5 cm"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-23",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Khoảng cách giữa các dòng trong phần nội dung văn bản hành chính tối đa là bao nhiêu?",
+   "options": [
+    "1.5 lines",
+    "Single",
+    "Double",
+    "3.0 lines"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-24",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Một chữ trong tên cơ quan bị rơi xuống dòng dưới. Theo giáo trình, xử lý thế nào?",
+   "options": [
+    "Ctrl + D → Advanced → Spacing: Condensed",
+    "Giảm lề trái của trang xuống còn 1 cm",
+    "Đổi phông chữ sang Arial cho gọn hơn",
+    "Nhấn Enter để tách thành dòng mới"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-25",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Gộp nhiều ô của bảng trong Word thành một ô dùng lệnh nào?",
+   "options": [
+    "Merge Cells",
+    "Split Cells",
+    "Repeat Header Rows",
+    "AutoFit Window"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-26",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Muốn bảng tự mở rộng vừa khít với lề trang, chọn tùy chọn AutoFit nào?",
+   "options": [
+    "AutoFit Window",
+    "AutoFit Contents",
+    "Fixed Column Width",
+    "Distribute Rows"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-27",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Tên tệp PDF lưu theo quy định của Bộ Công an được đặt theo cấu trúc nào?",
+   "options": [
+    "[Loại VB]_[Cơ quan]_[Số]_[Ngày]_[Mô tả]",
+    "[Người soạn]_[Ngày]_[Mô tả]_[Bản cuối]",
+    "[Mô tả]_[Cơ quan]_[Số]_[Phiên bản]",
+    "[Ngày]_[Số]_[Loại VB]_[Người ký]"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-28",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Footnote và Endnote khác nhau ở điểm nào?",
+   "options": [
+    "Footnote ở chân trang; Endnote ở cuối văn bản",
+    "Footnote ở cuối văn bản; Endnote ở chân trang",
+    "Footnote là mục lục; Endnote là trích dẫn",
+    "Footnote ở đầu trang; Endnote ở lề phải"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-29",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Sau khi tạo mục lục, đã sửa một số tiêu đề. Để cập nhật cả tiêu đề và số trang, chọn gì?",
+   "options": [
+    "Update entire table",
+    "Update page numbers only",
+    "Insert Caption",
+    "Restrict Editing"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-30",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Đặt mật khẩu mở tệp Word thực hiện ở đâu?",
+   "options": [
+    "File → Info → Protect Document → Encrypt with Password",
+    "Review → Protect → Restrict Editing → Start Enforcing",
+    "Insert → Cover Page → Built-in → Password Cover",
+    "Design → Page Borders → Options → Password"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-31",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Trong Excel, dữ liệu kiểu số mặc định được căn như thế nào trong ô?",
+   "options": [
+    "Căn phải",
+    "Căn trái",
+    "Căn giữa",
+    "Căn đều"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-32",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Muốn Excel hiểu dãy số 0912345678 là chuỗi (giữ số 0 ở đầu), cần làm gì khi nhập?",
+   "options": [
+    "Gõ dấu nháy đơn (') trước dãy số",
+    "Gõ dấu bằng (=) trước dãy số",
+    "Gõ dấu đô la ($) trước dãy số",
+    "Gõ dấu thăng (#) sau dãy số"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-33",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Địa chỉ A$3 thuộc loại địa chỉ nào?",
+   "options": [
+    "Hỗn hợp – cố định hàng, đổi theo cột",
+    "Tuyệt đối – cố định cả hàng và cột",
+    "Tương đối – đổi cả hàng và cột",
+    "Hỗn hợp – cố định cột, đổi theo hàng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-34",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Kết quả của công thức =ROUND(99.87654,1) là gì?",
+   "options": [
+    "99.9",
+    "99.8",
+    "100",
+    "99.88"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-35",
+   "chapter": 5,
+   "level": "VD",
+   "q": "Dãy số 10, 10, 11 được xếp hạng tăng dần bằng hàm RANK. Số 11 có thứ hạng bao nhiêu?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-36",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Hàm AND trả về FALSE khi nào?",
+   "options": [
+    "Có ít nhất một điều kiện không thỏa mãn",
+    "Tất cả các điều kiện đều thỏa mãn",
+    "Có ít nhất một điều kiện thỏa mãn",
+    "Chỉ khi tất cả các điều kiện đều không thỏa mãn"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-37",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Kết quả của công thức =RIGHT(\"KD-P02-115\",3) là gì?",
+   "options": [
+    "115",
+    "KD-",
+    "P02",
+    "-11"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-38",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Tùy chọn Number Filter “Above Average” dùng để làm gì?",
+   "options": [
+    "Hiển thị các giá trị trên mức bình quân",
+    "Hiển thị 10 giá trị đứng đầu danh sách",
+    "Hiển thị các giá trị bằng số đã nhập",
+    "Hiển thị giá trị nằm giữa hai số đã nhập"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-39",
+   "chapter": 5,
+   "level": "NB",
+   "q": "Phím tắt để trình chiếu PowerPoint từ slide đầu tiên là gì?",
+   "options": [
+    "F5",
+    "F4",
+    "F2",
+    "F12"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C5-40",
+   "chapter": 5,
+   "level": "TH",
+   "q": "Muốn bài trình chiếu tự động chuyển slide sau 10 giây, thiết lập ở đâu?",
+   "options": [
+    "Transitions → Timing → After: 00:10",
+    "Animations → Effect Options → One by One",
+    "Slide Show → Present Online → Start",
+    "Design → Variants → Format Background"
+   ],
+   "answer": 0
+  }
+ ],
+ "_nguon": "Sinh từ cong-cu/lib_ngan_hang.py (bộ giáo án trung cấp) – sửa câu hỏi ở đó rồi chạy lại gen_cham_office.py"
+}

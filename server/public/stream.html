@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Màn hình giáo viên</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/stream.css">
+</head>
+<body>
+<main class="stream-page">
+  <header class="stream-header">
+    <div>
+      <a class="back-link" href="/">← Về trang nộp bài</a>
+    </div>
+    <div class="status" id="stream-status"><i></i><span>Đang kết nối</span></div>
+  </header>
+  <section class="player-card">
+    <div class="player-toolbar">
+      <span id="stream-size">--</span>
+      <span>
+        <button id="fit-button" type="button">Xem 100%</button>
+        <button id="fullscreen-button" type="button">Toàn màn hình</button>
+      </span>
+    </div>
+    <div class="player-shell" id="player-shell">
+      <div class="screen-wrap" id="screen-wrap" hidden>
+        <canvas id="screen"></canvas>
+        <svg id="screen-cursor" viewBox="0 0 16 24" hidden><path d="M1 1v19l5-5 3.5 8 3-1.3L9 14h7z" fill="#fff" stroke="#000"/></svg>
+      </div>
+      <div id="player-message" class="player-message">
+        <strong>Đang kết nối</strong>
+        <small></small>
+      </div>
+
+      <!-- Giơ tay / đặt câu hỏi: nằm trong player-shell để vẫn hiện khi toàn màn hình -->
+      <div class="interact" id="interact" hidden>
+        <div class="interact-panel" id="interact-panel" hidden>
+          <form id="ask-form">
+            <textarea id="ask-input" maxlength="500" placeholder="Nhập câu hỏi cho giáo viên (Enter để gửi)"></textarea>
+            <div class="interact-row">
+              <small id="ask-count">0/500</small>
+              <button type="submit" id="ask-send">Gửi</button>
+            </div>
+          </form>
+          <div class="interact-msg" id="interact-msg" hidden></div>
+          <ul class="interact-list" id="ask-list"></ul>
+        </div>
+        <div class="interact-buttons">
+          <button type="button" class="hand-button" id="hand-button">✋ <span>Giơ tay</span></button>
+          <button type="button" id="ask-toggle">💬 Hỏi</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  window.STREAM_CONFIG = { stream_url: '/api/stream/live' };
+  window.STREAM_INTERACT = {
+    state: '/api/stream/me', raise: '/api/stream/hand', lower: '/api/stream/hand/lower', ask: '/api/stream/ask',
+  };
+</script>
+<script src="/stream-player.js"></script>
+<script src="/stream-interact.js"></script>
+</body>
+</html>

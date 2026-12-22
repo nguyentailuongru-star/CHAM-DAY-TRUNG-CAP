@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tin học trung cấp · Bài giảng</title>
+<meta name="description" content="Bài giảng môn Tin học trình độ trung cấp, ngành PCCC và CNCH – 5 chương, 57 giờ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6fa;--card:#fff;--fg:#1a2033;--muted:#5d6782;--line:#e2e6ef;--brand:#ea580c}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1320;--card:#181e30;--fg:#e8ecf6;--muted:#a8b2c8;--line:#2a3349}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,calc(100% - 32px));margin:auto}
+header{background:var(--card);border-bottom:1px solid var(--line)}.top{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.06em}.brand i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#ea580c,#dc2626);color:#fff;font-style:normal;font-size:20px}
+.edit{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:10px;background:var(--brand);color:#fff;font-weight:600}.edit:hover{filter:brightness(1.08)}
+.hero{position:relative;overflow:hidden;border-radius:24px;margin:26px 0;padding:clamp(24px,4vw,48px);color:#fff;background:linear-gradient(120deg,#0b1a33 0%,#13284d 55%,#7c2d12 100%)}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,#f97316aa,transparent 65%);animation:pulse 5s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.15);opacity:.7}}
+@media(prefers-reduced-motion:reduce){.hero::after{animation:none}}
+.hero p.k{margin:0 0 8px;letter-spacing:.14em;font-weight:700;color:#fdba74;font-size:13px}
+.hero h1{position:relative;z-index:1;margin:0;font-size:clamp(28px,4vw,48px);line-height:1.2;letter-spacing:-.03em}
+.hero .sub{position:relative;z-index:1;margin:12px 0 0;max-width:760px;color:#d6deef}
+.pipe{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.pipe span{background:#ffffff1a;border:1px solid #ffffff33;border-radius:99px;padding:5px 14px;font-size:14px;font-weight:600}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px;padding-bottom:44px}
+.course{display:grid;grid-template-columns:180px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s,border-color .2s}
+div.course:hover{transform:translateY(-3px);border-color:var(--accent)}
+.course.soon{opacity:.62}
+.thumb{position:relative;display:grid;place-items:center;min-height:150px;background:linear-gradient(150deg,var(--accent),#0f1a2e 120%);color:#fff}
+.thumb b{font:800 72px/1 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:-.06em;opacity:.95}
+.thumb i{position:absolute;right:12px;bottom:8px;font-style:normal;font-size:30px}
+.thumb span{position:absolute;left:12px;top:12px;background:#ffffff26;border:1px solid #ffffff55;color:#fff;font-weight:800;font-size:13px;padding:3px 10px;border-radius:99px}
+.body{padding:16px 18px}.body h2{margin:0;font-size:19px;line-height:1.35}.meta{color:var(--muted);font-size:14px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips span{font-size:12.5px;padding:2px 9px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.state{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:#fff4e5;color:#9a3412;border:1px solid #fed7aa}
+@media(max-width:620px){.course{grid-template-columns:1fr}.thumb{min-height:110px}}
+footer{color:var(--muted);font-size:13.5px;padding:0 0 30px}
+
+.tlink{display:block}.course h2 a:hover{color:var(--accent)}
+.ph{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}.ph small{color:var(--muted);font-weight:700;margin-right:2px}
+.ph a{font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:8px;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 7%,var(--card))}
+.ph a:hover{background:var(--accent);color:#fff}
+</style></head><body>
+<header><div class="wrap top"><span class="brand"><i>💻</i>TIN HỌC TRUNG CẤP · PCCC &amp; CNCH</span></div></header>
+<main class="wrap">
+<section class="hero"><p class="k">MÔN TIN HỌC · TRUNG CẤP · 2 TÍN CHỈ · 57 GIỜ · 5 CHƯƠNG</p><h1>Tin học<br>cho ngành Phòng cháy, chữa cháy và Cứu nạn, cứu hộ</h1>
+<p class="sub">Năng lực số và chuyển đổi số; khai thác thông tin, giao tiếp, hợp tác; sáng tạo nội dung số; AI và an toàn thông tin; tin học văn phòng. Mọi số liệu, tình huống trong bài là giả định, dùng để luyện tập.</p>
+<div class="pipe"><span>🧭 Năng lực số</span><span>🔎 Nguồn tin cậy</span><span>🎨 Nội dung số</span><span>🛡️ An toàn</span><span>🗂️ Văn phòng</span></div></section>
+<div class="list">
+<div class="course" style="--accent:#ea580c"><a class="tlink" href="chuong-1/bai-giang/Chuong_1_Nhan_thuc_chung_ve_nang_luc_so_va_chuyen_doi_so.html"><div class="thumb"><span>Chương 1</span><b>01</b><i>🧭</i></div></a><div class="body"><h2><a href="chuong-1/bai-giang/Chuong_1_Nhan_thuc_chung_ve_nang_luc_so_va_chuyen_doi_so.html">Nhận thức chung về năng lực số và chuyển đổi số</a></h2><div class="meta">LT 1 · TH 3 · BTL 2 · tổng 6 giờ</div><div class="chips"><span>Năng lực số</span><span>Khung năng lực số</span><span>Chuyển đổi số</span><span>Dịch vụ công trực tuyến</span></div><div class="ph"><small>Phiếu:</small><a href="chuong-1/thuc-hanh/TH_1_1_Tu_danh_gia_nang_luc_so.html">TH 1.1</a><a href="chuong-1/thuc-hanh/TH_1_2_Tra_cuu_van_ban_CDS_ATTT.html">TH 1.2</a><a href="chuong-1/thuc-hanh/TH_1_3_Dich_vu_cong_truc_tuyen.html">TH 1.3</a><a href="chuong-1/thuc-hanh/BTL_1_Cam_nang_dich_vu_cong.html">BTL 1</a></div></div></div>
+<div class="course" style="--accent:#0284c7"><a class="tlink" href="chuong-2/bai-giang/Chuong_2_Khai_thac_du_lieu_thong_tin_va_giao_tiep_hop_tac.html"><div class="thumb"><span>Chương 2</span><b>02</b><i>🔎</i></div></a><div class="body"><h2><a href="chuong-2/bai-giang/Chuong_2_Khai_thac_du_lieu_thong_tin_va_giao_tiep_hop_tac.html">Khai thác dữ liệu, thông tin và giao tiếp, hợp tác trong môi trường số</a></h2><div class="meta">LT 2 · TH 4 · BTL 2 · tổng 8 giờ</div><div class="chips"><span>Tìm kiếm, CRAAP</span><span>Lưu trữ, sao lưu 3-2-1</span><span>Chia sẻ đúng quyền</span><span>Ứng xử trên mạng</span></div><div class="ph"><small>Phiếu:</small><a href="chuong-2/thuc-hanh/TH_2_1_Tim_kiem_danh_gia_va_quan_ly_du_lieu.html">TH 2.1</a><a href="chuong-2/thuc-hanh/TH_2_2_Giao_tiep_va_hop_tac_tren_moi_truong_so.html">TH 2.2</a><a href="chuong-2/thuc-hanh/BTL_2_Kho_tai_lieu_nhom.html">BTL 2</a></div></div></div>
+<div class="course" style="--accent:#7c3aed"><a class="tlink" href="chuong-3/bai-giang/Chuong_3_Sang_tao_noi_dung_so_va_giai_quyet_van_de.html"><div class="thumb"><span>Chương 3</span><b>03</b><i>🎨</i></div></a><div class="body"><h2><a href="chuong-3/bai-giang/Chuong_3_Sang_tao_noi_dung_so_va_giai_quyet_van_de.html">Sáng tạo nội dung số và giải quyết vấn đề trong môi trường số</a></h2><div class="meta">LT 2 · TH 4 · BTL 5 · KT 2 · tổng 13 giờ</div><div class="chips"><span>Nội dung số, 3S</span><span>Bản quyền, giấy phép</span><span>Xử lý sự cố</span><span>Chọn công cụ</span></div><div class="ph"><small>Phiếu:</small><a href="chuong-3/thuc-hanh/TH_3_1_Thiet_ke_noi_dung_so.html">TH 3.1</a><a href="chuong-3/thuc-hanh/TH_3_2_Xu_ly_su_co_va_chon_cong_cu.html">TH 3.2</a><a href="chuong-3/thuc-hanh/BTL_3_San_pham_truyen_thong_PCCC.html">BTL 3</a></div></div></div>
+<div class="course" style="--accent:#dc2626"><a class="tlink" href="chuong-4/bai-giang/Chuong_4_Ung_dung_AI_va_an_toan_thong_tin.html"><div class="thumb"><span>Chương 4</span><b>04</b><i>🛡️</i></div></a><div class="body"><h2><a href="chuong-4/bai-giang/Chuong_4_Ung_dung_AI_va_an_toan_thong_tin.html">Ứng dụng trí tuệ nhân tạo và bảo đảm an toàn thông tin</a></h2><div class="meta">LT 2 · TH 4 · BTL 2 · tổng 8 giờ</div><div class="chips"><span>AI có trách nhiệm</span><span>Deepfake, lừa đảo</span><span>Mật khẩu, MFA</span><span>Dữ liệu cá nhân</span></div><div class="ph"><small>Phiếu:</small><a href="chuong-4/thuc-hanh/TH_4_1_Su_dung_AI_co_trach_nhiem.html">TH 4.1</a><a href="chuong-4/thuc-hanh/TH_4_2_Bao_ve_thiet_bi_va_tai_khoan.html">TH 4.2</a><a href="chuong-4/thuc-hanh/BTL_4_Cam_nang_phong_chong_lua_dao.html">BTL 4</a></div></div></div>
+<div class="course" style="--accent:#0f766e"><a class="tlink" href="chuong-5/bai-giang/Chuong_5_Tin_hoc_van_phong_co_ban.html"><div class="thumb"><span>Chương 5</span><b>05</b><i>🗂️</i></div></a><div class="body"><h2><a href="chuong-5/bai-giang/Chuong_5_Tin_hoc_van_phong_co_ban.html">Tin học văn phòng cơ bản</a></h2><div class="meta">LT 2 · TH 11 · BTL 7 · KT 2 · tổng 22 giờ</div><div class="chips"><span>Word: NĐ 30/2020</span><span>Excel: hàm cơ bản</span><span>PowerPoint</span><span>Bảo mật, PDF</span></div><div class="ph"><small>Phiếu:</small><a href="chuong-5/thuc-hanh/TH_5_1_Word_dinh_dang_va_bang_bieu.html">TH 5.1</a><a href="chuong-5/thuc-hanh/TH_5_2_Word_van_ban_hanh_chinh.html">TH 5.2</a><a href="chuong-5/thuc-hanh/TH_5_3_Word_trich_dan_muc_luc_bia_bao_mat.html">TH 5.3</a><a href="chuong-5/thuc-hanh/TH_5_4_Excel_cong_thuc_va_ham.html">TH 5.4</a><a href="chuong-5/thuc-hanh/TH_5_5_Excel_loc_sap_xep_bao_mat_PDF.html">TH 5.5</a><a href="chuong-5/thuc-hanh/TH_5_6_PowerPoint_thiet_ke_va_hieu_ung.html">TH 5.6</a><a href="chuong-5/thuc-hanh/BTL_5A_Word_Bao_cao_hoan_chinh.html">BTL 5A</a><a href="chuong-5/thuc-hanh/BTL_5B_Excel_Bang_theo_doi_ket_qua.html">BTL 5B</a><a href="chuong-5/thuc-hanh/BTL_5C_PowerPoint_Trinh_bay_ket_qua.html">BTL 5C</a></div></div></div>
+</div>
+<footer>Khoa 2 · Học viện Phòng cháy, chữa cháy và Cứu nạn, cứu hộ · Mã môn TC.K2.01TH · Tổng: LT 9 · TH 26 · BTL 18 · KT 4 = 57 giờ.</footer>
+</main></body></html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chấm bài thực hành</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Đăng nhập -->
+  <div class="login-wrap" id="login-view" hidden>
+    <div class="login-card">
+      <div class="brand"><img class="logo" src="/logo.svg" alt="">Chấm bài thực hành</div>
+      <form id="login-form">
+        <label>Tên đăng nhập<input id="lg-user" autocomplete="username" required></label>
+        <label>Mật khẩu<input id="lg-pass" type="password" autocomplete="current-password" required></label>
+        <button class="btn primary" type="submit">Đăng nhập</button>
+        <span class="msg error" id="lg-msg"></span>
+      </form>
+    </div>
+  </div>
+
+  <!-- Ứng dụng -->
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="brand" title="Chấm bài thực hành"><img class="logo" src="/logo.svg" alt=""></div>
+      <nav class="top-nav" id="set-nav"></nav>
+      <div class="spacer"></div>
+      <a class="top-btn" id="btn-lessons" href="/bai-giang/" target="_blank" rel="noopener" title="Xem bài học (bài giảng Word, Excel, PowerPoint)" hidden></a>
+      <a class="top-btn" id="btn-stream" href="/stream.html" target="_blank" title="Xem màn hình giáo viên đang chiếu"></a>
+      <div class="user-chip">
+        <span class="avatar" id="u-avatar"></span>
+        <span class="who"><b id="u-name"></b><small id="u-sub"></small></span>
+      </div>
+      <button class="top-btn" id="btn-pw" title="Đổi mật khẩu"></button>
+      <button class="top-btn" id="btn-logout" title="Đăng xuất"></button>
+    </header>
+
+    <main class="page">
+      <div class="picker">
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="card" id="no-access" hidden>
+        <h2>Chưa có phần bài nào được mở</h2>
+        <p class="muted" style="margin:0">Giáo viên chưa cho phép làm bài. Vui lòng chờ giáo viên mở phần thực hành / kiểm tra.</p>
+      </div>
+
+      <div class="work">
+        <section class="card" id="q-card">
+          <div class="q-head">
+            <h2 id="q-title"></h2>
+            <span id="q-dl"></span>
+            <span class="badge gray" id="q-badge" hidden>Chưa mở chấm</span>
+            <span class="grow"></span>
+            <span id="q-actions"></span>
+          </div>
+          <div id="q-body"></div>
+        </section>
+
+        <aside class="side-col">
+          <section class="card" id="submit-card">
+            <h2>Nộp bài</h2>
+            <form id="submit-form">
+              <label class="drop" id="drop">
+                <input type="file" id="f-file">
+                <span id="drop-icon"></span>
+                <span id="drop-text"></span>
+              </label>
+              <button class="btn primary block" type="submit" id="btn-submit" style="margin-top:12px" disabled>Chấm điểm</button>
+              <div class="msg error" id="form-msg" style="margin-top:8px"></div>
+            </form>
+          </section>
+
+          <section class="card" id="result-card" hidden>
+            <div class="card-head"><h2>Kết quả</h2><span class="muted" id="r-meta"></span></div>
+            <div id="r-body"></div>
+          </section>
+
+          <section class="card" id="hist-card" hidden>
+            <h2>Lịch sử nộp</h2>
+            <ul class="hist" id="hist"></ul>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="dlg-req">
+    <div class="dlg-head"><b id="req-title">Yêu cầu chi tiết</b><button class="btn ghost icon" type="button" data-close></button></div>
+    <div class="dlg-body" id="req-body"></div>
+  </dialog>
+
+  <dialog id="dlg-pw">
+    <form id="pw-form">
+      <div class="dlg-head"><b>Đổi mật khẩu</b><button class="btn ghost icon" type="button" data-close></button></div>
+      <div class="dlg-body" style="display:flex;flex-direction:column;gap:12px">
+        <label>Mật khẩu hiện tại<input type="password" id="pw-old" autocomplete="current-password" required></label>
+        <label>Mật khẩu mới<input type="password" id="pw-new" autocomplete="new-password" minlength="4" required></label>
+        <span class="msg" id="pw-msg"></span>
+      </div>
+      <div class="dlg-foot"><button class="btn primary" type="submit">Lưu</button></div>
+    </form>
+  </dialog>
+
+  <script src="/types.js"></script>
+  <script src="/icons.js"></script>
+  <script src="/grade.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

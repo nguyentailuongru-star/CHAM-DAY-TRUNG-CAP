@@ -1,0 +1,47 @@
+:root{--ink:#17211f;--muted:#66736f;--panel:#fff;--line:#d7dfd9;--red:#d64332;--green:#15935a}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:linear-gradient(145deg,#eef5ef,#f8f7f1);color:var(--ink);font-family:"Segoe UI",Tahoma,sans-serif}
+.stream-page{display:flex;flex-direction:column;height:100vh;padding:10px 16px 16px}
+.stream-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:10px}
+.stream-header h2{margin:0}
+.back-link{display:inline-block;margin-top:4px;color:var(--red);font-weight:700}
+.status{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;background:var(--panel);padding:10px 14px;font-size:12px;font-weight:800;color:var(--muted)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.status.is-live{color:var(--green);border-color:#a9d9bf}
+.status.is-live i{background:var(--green)}
+.player-card{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #152724;border-radius:8px;background:#0d1716;box-shadow:0 22px 60px #17362d22}
+.player-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 14px;border-bottom:1px solid #ffffff1c;color:#bdd7cf;font-size:12px;font-weight:700}
+.player-toolbar button{border:1px solid #ffffff33;border-radius:6px;background:transparent;color:#fff;padding:6px 12px;font:inherit;cursor:pointer}
+.player-toolbar button:hover{background:#ffffff1c}
+.player-shell{flex:1;min-height:0;position:relative;display:grid;place-items:center;background:#0d1716;overflow:hidden}
+.player-shell.is-actual-size{place-items:start;overflow:auto}
+.player-shell:fullscreen{width:100vw;height:100vh}
+.screen-wrap{position:relative;overflow:hidden;grid-area:1/1}
+.screen-wrap canvas{display:block;width:100%;height:100%}
+#screen-cursor{position:absolute;width:16px;height:24px;pointer-events:none;transition:left 60ms linear,top 60ms linear;filter:drop-shadow(0 1px 1px #0006)}
+.player-message{grid-area:1/1;z-index:1;padding:16px 24px;border-radius:8px;background:#0d1716e6;text-align:center;color:#d7e7e1;align-self:center;justify-self:center}
+.player-message small{display:block;margin-top:8px;color:#91aaa2}
+@media(max-width:700px){.stream-page{padding:8px}.stream-header{gap:8px}}
+/* Giơ tay / đặt câu hỏi: nằm trong player-shell để vẫn hiện khi toàn màn hình */
+.interact{position:absolute;right:16px;bottom:16px;z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:calc(100% - 32px)}
+.interact-buttons{display:flex;gap:8px}
+.interact-buttons button{border:1px solid #ffffff40;border-radius:999px;background:#0d1716d9;color:#fff;padding:9px 16px;font:700 14px "Segoe UI",Tahoma,sans-serif;cursor:pointer;box-shadow:0 4px 14px #0006}
+.interact-buttons button:hover{background:#1f3330}
+.interact-buttons button:disabled{opacity:.6;cursor:wait}
+.hand-button.is-raised{background:#d97706;border-color:#fbbf24;animation:hand-pulse 1.6s ease-in-out infinite}
+.hand-button.is-raised:hover{background:#b45309}
+@keyframes hand-pulse{0%,100%{box-shadow:0 0 0 0 #fbbf2499}50%{box-shadow:0 0 0 8px #fbbf2400}}
+.interact-panel{width:340px;max-width:100%;background:#fff;color:var(--ink);border-radius:10px;padding:12px;box-shadow:0 10px 30px #0008;font-size:14px}
+.interact-panel textarea{width:100%;resize:vertical;min-height:64px;border:1px solid var(--line);border-radius:6px;padding:8px;font:14px "Segoe UI",Tahoma,sans-serif}
+.interact-row{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.interact-row small{color:var(--muted)}
+.interact-row button{border:0;border-radius:6px;background:var(--green);color:#fff;padding:7px 14px;font-weight:700;cursor:pointer}
+.interact-row button:disabled{opacity:.6;cursor:wait}
+.interact-msg{margin-top:8px;padding:6px 8px;border-radius:6px;background:#fee2e2;color:#991b1b;font-size:13px}
+.interact-msg.ok{background:#dcfce7;color:#166534}
+.interact-list{list-style:none;margin:10px 0 0;padding:0;max-height:180px;overflow:auto}
+.interact-list li{padding:6px 0;border-top:1px solid #eef1f5;font-size:13px;word-break:break-word}
+.interact-list li b{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:999px;font-size:11px;background:#fef3c7;color:#92400e}
+.interact-list li b.done{background:#dcfce7;color:#166534}
+@media(max-width:700px){.interact{right:8px;bottom:8px}.interact-buttons button{padding:8px 12px;font-size:13px}}

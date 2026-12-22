@@ -1,0 +1,687 @@
+{
+  "exercise": "KTW01",
+  "title": "",
+  "max_score": 10,
+  "match_threshold": 60,
+  "tolerance": {
+    "size": 0.5,
+    "length_cm": 0.1,
+    "tab_cm": 0.1
+  },
+  "criteria": [
+    {
+      "id": "page_setup",
+      "description": "Định dạng trang (khổ giấy, hướng, lề)",
+      "points": 0.5,
+      "scope": {
+        "document": true
+      },
+      "checks": [
+        {
+          "property": "page.paper",
+          "value": "$key"
+        },
+        {
+          "property": "page.orientation",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_top_cm",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_bottom_cm",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_left_cm",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_right_cm",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "description": "Định dạng dòng 'UBND THÀNH PHỐ X'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "UBND THÀNH PHỐ X"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "description": "Định dạng dòng 'ỦY BAN NHÂN DÂN PHƯỜNG Y'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "ỦY BAN NHÂN DÂN PHƯỜNG Y"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "description": "Định dạng dòng 'CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "description": "Định dạng dòng 'Độc lập - Tự do - Hạnh phúc'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Độc lập - Tự do - Hạnh phúc"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "description": "Định dạng dòng 'Số'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Số: 21/TB-UBND"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "description": "Định dạng dòng 'Phường Y, ngày 20 tháng 4 năm 2026'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Phường Y, ngày 20 tháng 4 năm 2026"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "description": "Định dạng dòng 'THÔNG BÁO'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "THÔNG BÁO"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "description": "Định dạng dòng 'Lịch tuyên truyền phòng cháy, chữa cháy…'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Lịch tuyên truyền phòng cháy, chữa cháy "
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "description": "Định dạng dòng 'Thực hiện Kế hoạch số 15/KH-UBND ngày 0…'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Thực hiện Kế hoạch số 15/KH-UBND ngày 05"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "description": "Định dạng dòng '1. Tổ dân phố số 1, số 2'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "1. Tổ dân phố số 1, số 2: 19 giờ 30 ngày"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "description": "Định dạng dòng '2. Tổ dân phố số 3, số 4'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "2. Tổ dân phố số 3, số 4: 19 giờ 30 ngày"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "description": "Định dạng dòng 'Đề nghị các tổ dân phố thông báo, vận đ…'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Đề nghị các tổ dân phố thông báo, vận độ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "description": "Định dạng dòng 'Nơi nhận'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Nơi nhận:"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "description": "Định dạng dòng '- Như trên (hoặc'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "- Như trên (hoặc: Các tổ dân phố);"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "description": "Định dạng dòng '- Lưu'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "- Lưu: VT."
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "description": "Định dạng dòng 'TM. ỦY BAN NHÂN DÂN'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "TM. ỦY BAN NHÂN DÂN"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "description": "Định dạng dòng 'CHỦ TỊCH'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "CHỦ TỊCH"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "description": "Định dạng dòng '(Chữ ký, dấu)'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "(Chữ ký, dấu)"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "description": "Định dạng dòng 'Trần Văn B'",
+      "points": 0.5,
+      "scope": {
+        "texts": [
+          "Trần Văn B"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    }
+  ]
+}

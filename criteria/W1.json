@@ -1,0 +1,1206 @@
+{
+  "exercise": "W1",
+  "title": "",
+  "max_score": 10,
+  "match_threshold": 60,
+  "tolerance": {
+    "size": 0.5,
+    "length_cm": 0.1,
+    "tab_cm": 0.1
+  },
+  "criteria": [
+    {
+      "id": "page_setup",
+      "description": "Định dạng trang (khổ giấy, hướng, lề)",
+      "points": 0.29,
+      "scope": {
+        "document": true
+      },
+      "checks": [
+        {
+          "property": "page.paper",
+          "value": "$key"
+        },
+        {
+          "property": "page.orientation",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_top_cm",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_bottom_cm",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_left_cm",
+          "value": "$key"
+        },
+        {
+          "property": "page.margin_right_cm",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "description": "Định dạng dòng 'MỘT SỐ BIỆN PHÁP PHÒNG CHÁY TRONG GIA Đ…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "MỘT SỐ BIỆN PHÁP PHÒNG CHÁY TRONG GIA ĐÌ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "description": "Định dạng dòng '(Tài liệu tuyên truyền – nội dung giả đ…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "(Tài liệu tuyên truyền – nội dung giả đị"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "description": "Định dạng dòng 'Cháy nổ trong khu dân cư thường bắt ngu…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Cháy nổ trong khu dân cư thường bắt nguồ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "description": "Định dạng dòng 'Thứ nhất, sử dụng điện an toàn. Không c…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Thứ nhất, sử dụng điện an toàn. Không cắ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "left_indent_cm",
+          "value": "$key"
+        },
+        {
+          "property": "hanging_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "description": "Định dạng dòng 'Thứ hai, sạc xe điện và thiết bị đúng c…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Thứ hai, sạc xe điện và thiết bị đúng cá"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "left_indent_cm",
+          "value": "$key"
+        },
+        {
+          "property": "hanging_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "description": "Định dạng dòng 'Thứ ba, sắp xếp đồ đạc gọn gàng. Không …'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Thứ ba, sắp xếp đồ đạc gọn gàng. Không đ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "left_indent_cm",
+          "value": "$key"
+        },
+        {
+          "property": "hanging_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "description": "Định dạng dòng 'Thứ tư, trang bị phương tiện và kỹ năng…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Thứ tư, trang bị phương tiện và kỹ năng."
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "left_indent_cm",
+          "value": "$key"
+        },
+        {
+          "property": "hanging_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "description": "Định dạng dòng 'Bảng dưới đây (dữ liệu giả định) tổng h…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Bảng dưới đây (dữ liệu giả định) tổng hợ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "description": "Định dạng dòng 'KẾT QUẢ TỰ KIỂM TRA (GIẢ ĐỊNH)'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "KẾT QUẢ TỰ KIỂM TRA (GIẢ ĐỊNH)"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "description": "Định dạng dòng 'STT'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "STT"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "description": "Định dạng dòng 'Hộ gia đình'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Hộ gia đình"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "description": "Định dạng dòng 'Có bình chữa cháy'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Có bình chữa cháy"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "description": "Định dạng dòng 'Ổ cắm an toàn'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Ổ cắm an toàn"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "description": "Định dạng dòng 'Lối thoát thông thoáng'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Lối thoát thông thoáng"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "description": "Định dạng dòng 'Ghi chú'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Ghi chú"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "description": "Định dạng dòng 'Điểm'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Điểm"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "description": "Định dạng dòng '1'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "1"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "description": "Định dạng dòng 'Hộ số 01'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Hộ số 01"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "description": "Định dạng dòng 'Có'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Có"
+        ],
+        "match": "exact",
+        "all": true
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "description": "Định dạng dòng 'Đạt'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Đạt"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "description": "Định dạng dòng '2'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "2"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "description": "Định dạng dòng 'Hộ số 02'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Hộ số 02"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "description": "Định dạng dòng 'Không'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Không"
+        ],
+        "all": true
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "description": "Định dạng dòng 'Cần trang bị bình'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Cần trang bị bình"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "description": "Định dạng dòng '3'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "3"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "description": "Định dạng dòng 'Hộ số 03'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Hộ số 03"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "description": "Định dạng dòng 'Thay ổ cắm cũ'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Thay ổ cắm cũ"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "description": "Định dạng dòng '4'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "4"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "description": "Định dạng dòng 'Hộ số 04'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Hộ số 04"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p48",
+      "description": "Định dạng dòng 'Dọn lối đi cầu thang'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Dọn lối đi cầu thang"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p51",
+      "description": "Định dạng dòng '5'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "5"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p52",
+      "description": "Định dạng dòng 'Hộ số 05'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Hộ số 05"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p56",
+      "description": "Định dạng dòng 'Nhắc nhở, kiểm tra lại'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Nhắc nhở, kiểm tra lại"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        }
+      ]
+    },
+    {
+      "id": "p59",
+      "description": "Định dạng dòng 'Phòng cháy là việc của mỗi người, mỗi n…'",
+      "points": 0.29,
+      "scope": {
+        "texts": [
+          "Phòng cháy là việc của mỗi người, mỗi nh"
+        ]
+      },
+      "checks": [
+        {
+          "property": "font",
+          "value": "$key"
+        },
+        {
+          "property": "size",
+          "value": "$key"
+        },
+        {
+          "property": "bold",
+          "value": "$key"
+        },
+        {
+          "property": "italic",
+          "value": "$key"
+        },
+        {
+          "property": "alignment",
+          "value": "$key"
+        },
+        {
+          "property": "first_line_cm",
+          "value": "$key"
+        },
+        {
+          "property": "space_after_pt",
+          "value": "$key"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "W1": {
+    "title": "TH 5.1 · Định dạng văn bản và bảng biểu"
+  },
+  "W2": {
+    "title": "TH 5.2 · Kế hoạch theo thể thức NĐ 30/2020"
+  },
+  "KTW01": {
+    "title": "KTĐK2 đề 01 · Word (thông báo)"
+  },
+  "KTW02": {
+    "title": "KTĐK2 đề 02 · Word (công văn)"
+  },
+  "KTHPW01": {
+    "title": "Thi mẫu đề 01 · Word (báo cáo)"
+  },
+  "KTHPW02": {
+    "title": "Thi mẫu đề 02 · Word (kế hoạch)"
+  },
+  "E01": {
+    "title": "TH 5.4 · Công thức và hàm (chấm tự động)"
+  },
+  "KTE01": {
+    "title": "KTĐK2 đề 01 · Excel"
+  },
+  "KTE02": {
+    "title": "KTĐK2 đề 02 · Excel"
+  },
+  "KTHP01": {
+    "title": "Thi mẫu đề 01 · Excel"
+  },
+  "KTHP02": {
+    "title": "Thi mẫu đề 02 · Excel"
+  },
+  "PP1": {
+    "title": "TH 5.6 · Bài trình chiếu kết quả kiểm tra"
+  },
+  "KTP01": {
+    "title": "KTĐK2 đề 01 · PowerPoint"
+  },
+  "KTP02": {
+    "title": "KTĐK2 đề 02 · PowerPoint"
+  },
+  "TN1": {
+    "title": "Ôn tập Chương 1"
+  },
+  "TN2": {
+    "title": "Ôn tập Chương 2"
+  },
+  "TN3": {
+    "title": "Ôn tập Chương 3"
+  },
+  "TN4": {
+    "title": "Ôn tập Chương 4"
+  },
+  "TN5": {
+    "title": "Ôn tập Chương 5"
+  },
+  "TN6": {
+    "title": "Ôn tập tổng hợp toàn môn"
+  },
+  "KTTN01": {
+    "title": "Kiểm tra thường xuyên – trắc nghiệm (Chương 1–2)"
+  },
+  "KTTN02": {
+    "title": "Kiểm tra định kỳ 1 – Phần I trắc nghiệm (Chương 1–3, 3 điểm)"
+  },
+  "THITN01": {
+    "title": "Thi kết thúc môn – Phần I trắc nghiệm (đề xuất, 4 điểm)"
+  }
+}

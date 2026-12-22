@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BTL 5B · Excel: bảng theo dõi kết quả kiểm tra 30 cơ sở (giả định)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>
+code,kbd,pre{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+:root{--bg:#f4f6fb;--card:#fff;--fg:#1b2133;--mu:#5b6482;--bd:#dfe4ef;--a:#2f6bff;--a2:#00b8d9;--tip:#fff7e0;--tipb:#f2b705;--warn:#fdecec;--warnb:#e5484d;--ok:#e8f8f0;--okb:#12a36b;--code:#0f1530;--codefg:#e6eaff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1220;--card:#171d31;--fg:#e9ecf6;--mu:#97a0bd;--bd:#252d47;--tip:#2a2615;--warn:#2d1719;--ok:#10281f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;max-width:960px;margin:0 auto;padding:12px 18px}
+.top a,.top button{font:600 14px "Be Vietnam Pro",system-ui,sans-serif;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:7px 14px;text-decoration:none;cursor:pointer}
+.pg{max-width:960px;margin:0 auto 40px;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:26px 34px;box-shadow:0 8px 30px rgba(30,50,110,.08)}
+.hd{border-bottom:3px solid var(--a);padding-bottom:10px;margin-bottom:6px}
+.hd .k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+.hd h1{margin:2px 0 6px;font-size:25px;line-height:1.25}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mu)}.meta b{color:var(--fg)}
+h2{font-size:17px;margin:14px 0 4px;display:flex;align-items:center;gap:8px;color:var(--a)}
+h2 i{font-style:normal;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-size:13px}
+p{margin:4px 0}ul,ol{margin:4px 0;padding-left:22px}li{margin:2px 0}
+ol.bc>li{margin:5px 0}ol.bc>li>b:first-child{color:var(--fg)}
+code{font-family:"JetBrains Mono",Consolas,monospace;background:color-mix(in srgb,var(--a) 10%,transparent);padding:0 .3em;border-radius:5px;font-size:.9em}
+kbd{font:600 .82em Consolas,monospace;border:1px solid var(--bd);border-bottom-width:3px;border-radius:5px;padding:0 .35em;background:var(--card)}
+pre{background:var(--code);color:var(--codefg);border-radius:10px;padding:8px 12px;overflow-x:auto;font:13px/1.5 "JetBrains Mono",Consolas,monospace;margin:5px 0}
+pre,pre *,code{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.ph{display:inline-block;border:1.5px dashed var(--mu);border-radius:8px;padding:1px 8px;color:var(--mu);font-size:.9em;margin:2px 0}
+.ph:before{content:"📷 ẢNH: ";font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:4px 0}
+th{background:color-mix(in srgb,var(--a) 14%,var(--card));text-align:left;padding:5px 8px;border:1px solid var(--bd)}
+td{padding:4px 8px;border:1px solid var(--bd);vertical-align:top}
+td.d,th.d{text-align:center;width:70px}
+.tip,.warn,.ok{border-left:4px solid var(--tipb);background:var(--tip);border-radius:8px;padding:4px 10px;margin:6px 0;font-size:.95em}
+.warn{background:var(--warn);border-color:var(--warnb)}.ok{background:var(--ok);border-color:var(--okb)}
+.tip:before{content:"💡 "}.warn:before{content:"⚠️ "}.ok:before{content:"✅ "}
+ul.chk{list-style:none;padding-left:4px}ul.chk li:before{content:"☐ ";font-size:1.05em}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}
+@media (max-width:700px){.pg{padding:18px}.cols2{grid-template-columns:1fr}}
+@page{size:A4;margin:12mm 13mm}
+@media print{body{background:#fff;font-size:10.3pt;line-height:1.38}.top{display:none}.pg{border:0;box-shadow:none;padding:0;margin:0;max-width:none}
+ h2{font-size:11.5pt;margin:7px 0 2px;break-after:avoid}.hd h1{font-size:15pt}table{font-size:9.5pt}tr{break-inside:avoid}pre{font-size:8.5pt;white-space:pre-wrap}
+ :root{--bg:#fff;--card:#fff;--fg:#111;--mu:#555;--bd:#bbb}}
+:root{--a:#0f766e}</style></head><body><div class="top"><a href="../../index.html">⌂ Mục lục</a><button onclick="print()">🖨 In phiếu</button></div><main class="pg"><div class="hd"><div class="k">Phiếu bài tập lớn · Chương 5</div><h1>BTL 5B. Excel: bảng theo dõi kết quả kiểm tra 30 cơ sở (giả định)</h1><div class="meta"><span>Thời lượng: <b>2 giờ (120 phút)</b></span><span>Hình thức: <b>Cá nhân</b></span><span>Họ tên: ........................................</span><span>Mã HV: ..................</span></div></div><h2><i>1</i>Mục tiêu</h2><ul><li>Tự thiết kế bảng tính hoàn chỉnh từ dữ liệu thô: cột tính toán, thống kê, lọc, bảo vệ, in.</li><li>Vận dụng tổng hợp các nhóm hàm đã học.</li><li>Rút ra 3 nhận xét từ số liệu.</li></ul><h2><i>2</i>Thời gian</h2><p>Thiết kế cột tính 60 phút · Thống kê 30 phút · Lọc, sắp xếp 10 phút · Bảo vệ, in PDF 10 phút · Nhận xét, nộp 10 phút.</p><h2><i>3</i>Tệp đầu vào</h2><ul><li><a href="../tep-mau/BTL5B_Du_lieu_tho_GIA_DINH.xlsx" download><code>⬇ tep-mau/BTL5B_Du_lieu_tho_GIA_DINH.xlsx</code></a> – 30 cơ sở, chỉ có 7 cột gốc và bảng tham chiếu.</li><li>Office 2013 trở lên. Hàm IFS chỉ có từ Excel 2019 / Microsoft 365 – máy cũ hơn dùng IF lồng nhau.</li></ul><h2><i>4</i>Các bước</h2><ol class="bc"><li><b>Cột tính toán (tự đặt tiêu đề, định dạng)</b><ul><li>Tối thiểu: loại hình (LEFT + VLOOKUP), phường (MID), định mức (HLOOKUP), số bình cần (ROUND), kết quả (IF + AND), cần tái kiểm tra (IF + OR), xếp loại (IFS/IF), hạng (RANK).</li><li>Định dạng: tiêu đề in đậm, tô nền, Wrap Text, đường viền; số có định dạng thống nhất.</li></ul></li><li><b>Bảng thống kê</b><ul><li>Sheet mới <b>TongHop</b>: theo phường (COUNTIF số cơ sở, SUMIF số lỗi, tỷ lệ Đạt %) và theo loại hình.</li><li>Dòng tổng cộng; tỷ lệ dùng địa chỉ tuyệt đối.</li></ul></li><li><b>Lọc, sắp xếp</b><ul><li>Sheet <b>CanTaiKiemTra</b>: chép các cơ sở có “Cần kiểm tra lại = Có” (dùng Filter rồi copy), sắp xếp theo số lỗi giảm dần.</li></ul></li><li><b>Bảo vệ, in</b><ul><li>Protect Sheet TongHop; Page Setup ngang, vừa 1 trang, lặp tiêu đề; xuất PDF sheet DuLieu và TongHop.</li></ul></li><li><b>Nhận xét</b><ul><li>Ô ghi chú cuối TongHop: 3 nhận xét có số liệu (ví dụ phường nhiều lỗi nhất, loại hình hay thiếu bình).</li></ul></li></ol><h2><i>5</i>Yêu cầu nâng cao</h2><ul><li>Vẽ biểu đồ cột số cơ sở theo phường (Insert → Chart) và đặt tiêu đề, nhãn dữ liệu.</li></ul><h2><i>6</i>Sản phẩm nộp</h2><ul><li><code>MaHV_C5_BTL5B.xlsx</code> và <code>MaHV_C5_BTL5B.pdf</code>.</li></ul><h2><i>7</i>Tự kiểm tra</h2><ul class="chk"><li>Mọi công thức kéo đến dòng 32 vẫn đúng, không lỗi #?</li><li>Tổng số cơ sở trong TongHop = 30?</li><li>Sheet CanTaiKiemTra đúng danh sách?</li><li>3 nhận xét có số liệu cụ thể?</li></ul><h2><i>8</i>Tiêu chí chấm (10 điểm)</h2><table><thead><tr><th>Tiêu chí</th><th class="d">Điểm</th></tr></thead><tbody><tr><td>Cột tính toán đúng, đủ</td><td class="d">4</td></tr><tr><td>Bảng thống kê đúng</td><td class="d">2</td></tr><tr><td>Lọc, bảo vệ, in PDF đúng</td><td class="d">2</td></tr><tr><td>Định dạng, nhận xét, giải thích</td><td class="d">2</td></tr><tr><th>Tổng</th><th class="d">10</th></tr></tbody></table></main></body></html>

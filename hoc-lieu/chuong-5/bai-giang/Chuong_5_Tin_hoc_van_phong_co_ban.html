@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chương 5: Tin học văn phòng cơ bản</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#1b2133;--mu:#6a7390;--bd:#e3e7f1;--tip:#fff7e0;--tipb:#f2b705;--warn:#fdecec;--warnb:#e5484d;--ok:#e8f8f0;--okb:#12a36b;--fixb:#7c4dff;--fixbg:#f1ecff;
+--code:#0f1530;--codefg:#e6eaff;--c-com:#7f8bb3;--c-str:#9be3a5;--c-kw:#ff9ecb;--c-bi:#7fd4ff;--c-num:#ffd479;
+--a:#2f6bff;--a2:#7c4dff;--sh:0 8px 30px rgba(30,50,110,.08);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1220;--card:#171d31;--fg:#e9ecf6;--mu:#97a0bd;--bd:#252d47;--tip:#2a2615;--tipb:#e0b020;--warn:#2d1719;--warnb:#ff6b70;--ok:#10281f;--okb:#3ddc97;--fixbg:#221a3d;--fixb:#a98bff;--code:#0a0e1f;--sh:0 8px 30px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0e1220;--card:#171d31;--fg:#e9ecf6;--mu:#97a0bd;--bd:#252d47;--tip:#2a2615;--tipb:#e0b020;--warn:#2d1719;--warnb:#ff6b70;--ok:#10281f;--okb:#3ddc97;--fixbg:#221a3d;--fixb:#a98bff;--code:#0a0e1f;--sh:0 8px 30px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:clamp(14px,1.7vw,19px)/1.6 "Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+[data-s="1"]{--a:#2f6bff;--a2:#00b8d9}[data-s="2"]{--a:#00a67e;--a2:#7bd88f}[data-s="3"]{--a:#7c4dff;--a2:#e056fd}[data-s="4"]{--a:#f26b1d;--a2:#ffb300}[data-s="0"]{--a:#2f6bff;--a2:#7c4dff}
+#bar{height:4px;background:var(--bd)}#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--a2));transition:width .35s,background .35s}
+#st{flex:1;overflow:auto;padding:3.5vh 5vw 2vh;width:100%;max-width:1120px;margin:0 auto}
+.sl[hidden]{display:none}
+.sl{animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.sl{animation:none}#bar i{transition:none}}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-weight:700;font-size:.8em;padding:.15em .85em;border-radius:99px;margin-bottom:.5em;letter-spacing:.03em}
+h1{font-size:1.65em;line-height:1.25;margin:.1em 0 .6em;font-weight:800}
+h2{font-size:1.02em;margin:.1em 0 .4em;color:var(--a);font-weight:700}
+.card{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--a);border-radius:14px;padding:.8em 1.1em;margin:.8em 0;box-shadow:var(--sh)}
+.card>:first-child{margin-top:0}.card>:last-child{margin-bottom:0}
+p{margin:.5em 0}b{color:var(--a)}ul{margin:.4em 0;padding-left:1.25em}li{margin:.2em 0}
+.tip,.warn,.ok,.fix{border-left:4px solid var(--tipb);background:var(--tip);border-radius:10px;padding:.45em .9em;margin:.65em 0;font-size:.95em}
+.tip:before{content:"💡 "}
+.warn{background:var(--warn);border-color:var(--warnb)}.warn:before{content:"⚠️ "}
+.ok{background:var(--ok);border-color:var(--okb)}.ok:before{content:"✅ "}
+.fix{background:var(--fixbg);border-color:var(--fixb)}.fix:before{content:"📝 Đính chính: ";font-weight:700;color:var(--fixb)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid2>.card{margin:.4em 0}
+.tw{overflow-x:auto;margin:.6em 0;border-radius:14px;border:1px solid var(--bd);box-shadow:var(--sh);background:var(--card)}
+table.t{border-collapse:collapse;width:100%;font-size:.93em}
+.t th{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;text-align:left;padding:.55em .9em;font-weight:700;white-space:nowrap}
+.t td{padding:.5em .9em;border-top:1px solid var(--bd);vertical-align:top}
+.t tr:nth-child(even) td{background:color-mix(in srgb,var(--a) 4%,transparent)}
+.t td:first-child{font-weight:600}
+code,.m{font-family:"JetBrains Mono",ui-monospace,Consolas,Menlo,monospace,"Segoe UI",system-ui,sans-serif}
+.t code,p code,li code,.card code{background:color-mix(in srgb,var(--a) 12%,transparent);color:var(--fg);padding:.08em .4em;border-radius:6px;font-size:.88em;white-space:nowrap}
+kbd{font:600 .82em "JetBrains Mono",ui-monospace,Consolas,monospace;border:1px solid var(--bd);border-bottom-width:3px;border-radius:6px;padding:.05em .45em;background:var(--card);color:var(--fg);white-space:nowrap}
+/* cửa sổ lệnh AutoCAD */
+.cap{margin:.7em 0 .2em;font-weight:700;color:var(--a);font-size:.92em}
+pre.cmd{margin:.4em 0 .7em;border-radius:12px;overflow-x:auto;font-family:"JetBrains Mono",ui-monospace,Consolas,Menlo,monospace;font-size:.82em;line-height:1.65;background:var(--code);color:var(--codefg);padding:2.1em 1.1em .85em;border:1px solid #232b52;position:relative;white-space:pre}
+pre.cmd:before{content:"Command line";position:absolute;top:0;left:0;right:0;padding:.25em 1.1em;font:700 .78em "Be Vietnam Pro",sans-serif;color:#9aa6d4;background:#1a2147;border-bottom:1px solid #232b52;letter-spacing:.06em}
+pre.cmd .k{color:var(--c-kw);font-weight:700}pre.cmd .o{color:var(--c-bi)}pre.cmd .d{color:var(--c-num)}pre.cmd .u{color:var(--c-str);font-weight:700}pre.cmd .c{color:var(--c-com);font-style:italic}
+/* hình minh hoạ */
+.fig{margin:.6em 0;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.7em .8em .5em;box-shadow:var(--sh);text-align:center}
+.fig svg{max-width:100%;height:auto;max-height:46vh}
+.fig figcaption{font-size:.84em;color:var(--mu);margin-top:.3em}
+.fig .ln{stroke:var(--fg);fill:none;stroke-width:2}.fig .ac{stroke:var(--a);fill:none;stroke-width:2.6}
+.fig .thin{stroke:var(--mu);fill:none;stroke-width:1.2}.fig .dash{stroke-dasharray:7 5}.fig .ctr{stroke-dasharray:16 4 3 4}
+.fig .fa{fill:var(--a);stroke:none}.fig .ff{fill:var(--fg);stroke:none}.fig .sel{fill:color-mix(in srgb,var(--a) 12%,transparent);stroke:var(--a);stroke-width:1.6}
+.fig .sel2{fill:color-mix(in srgb,var(--okb) 14%,transparent);stroke:var(--okb);stroke-width:1.6;stroke-dasharray:7 5}
+.fig .gr{stroke:var(--okb);fill:none;stroke-width:2.6}
+.fig text{fill:var(--fg);font:600 13px "Be Vietnam Pro",system-ui,sans-serif}.fig text.s{font-size:11px;fill:var(--mu);font-weight:500}.fig text.a{fill:var(--a)}
+.fig .bg{fill:color-mix(in srgb,var(--a) 6%,var(--card));stroke:var(--bd)}
+.cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;align-items:start}
+@media (max-width:820px){.cols{grid-template-columns:1fr}}
+.cols>*{min-width:0}
+/* bìa & tổng kết */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:1em 0}.chips span{background:var(--card);border:1px solid var(--bd);padding:.3em .9em;border-radius:99px;box-shadow:var(--sh);font-weight:500}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:1em}
+.sum>div{background:var(--card);border:1px solid var(--bd);border-top:5px solid var(--a);border-radius:14px;padding:.9em 1.1em;box-shadow:var(--sh)}
+.sum p{margin:.3em 0 0}
+.mu{color:var(--mu)}
+.eq{font-size:1.15em;text-align:center;margin:.4em 0}
+.ladder{display:flex;flex-direction:column;gap:6px;margin:.6em 0}
+.ladder div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:.35em .9em;box-shadow:var(--sh)}
+.ladder em{font-style:normal;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2));border-radius:8px;min-width:2em;text-align:center;padding:.05em .4em;font-size:.85em}
+.ladder span{flex:1}
+nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 5vw;font-size:14px;color:var(--mu)}
+nav span{display:flex;gap:6px;align-items:center}
+button,select{font:600 14px "Be Vietnam Pro",system-ui,sans-serif;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:10px;padding:8px 16px;cursor:pointer;box-shadow:var(--sh)}
+select{max-width:34vw;padding:8px 10px}
+button.p{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border:0}
+button:focus-visible,select:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media (max-width:560px){#n{display:none}select{max-width:42vw}}
+@media print{
+ body{display:block;overflow:visible;height:auto;background:#fff}html{height:auto}
+ #st{overflow:visible;max-width:none;padding:0}.sl[hidden]{display:block}.sl{page-break-after:always;animation:none}
+ nav,#bar{display:none}.card,.tw,.sum>div,.fig{box-shadow:none}
+}
+/* COVER DESIGN v3 */
+#st:has(> .sl:not([hidden]) > .cover){max-width:1480px;padding:2.5vh 3vw 2vh}
+.cover{--cover-ink:color-mix(in srgb,var(--cover-accent) 72%,var(--fg));position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100vh - 115px);min-height:calc(100svh - 115px);gap:30px;padding:clamp(28px,4vw,60px);border:1px solid var(--bd);border-radius:28px;background:var(--card);box-shadow:var(--sh);overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 100% 10%,color-mix(in srgb,var(--cover-accent) 13%,transparent),transparent 65%)}
+.cover:after{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--cover-accent),transparent);pointer-events:none}
+.cover-top{display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:1}
+.cover-brand{display:flex;align-items:center;gap:12px;font-size:clamp(15px,1.3vw,19px);font-weight:800;letter-spacing:.15em;color:var(--fg)}
+.cover-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:color-mix(in srgb,var(--cover-accent) 10%,var(--card));color:var(--cover-ink)}
+.cover-chapter{font-size:clamp(14px,1.3vw,18px);font-weight:700;letter-spacing:.08em;color:var(--mu);white-space:nowrap}
+.cover-main{position:relative;z-index:1;padding:clamp(12px,3vh,36px) 0}
+.cover h1{margin:0;font-size:clamp(44px,6.2vw,92px);line-height:1.12;letter-spacing:-.045em;font-weight:800;color:var(--fg);overflow-wrap:break-word}
+.cover h1 span{display:block;color:var(--cover-ink);margin-top:8px}
+.cover-number{position:absolute;right:clamp(20px,3vw,50px);bottom:22%;z-index:0;color:color-mix(in srgb,var(--cover-accent) 7%,transparent);font:800 clamp(160px,24vw,320px)/1 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:-.09em;pointer-events:none;user-select:none}
+.cover .chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin:0;padding-top:22px;border-top:1px solid var(--bd)}
+.cover .chips span{border:0;border-radius:8px;box-shadow:none;background:color-mix(in srgb,var(--cover-accent) 6%,var(--card));color:var(--fg);padding:8px 15px;font-size:clamp(15px,1.4vw,19px);font-weight:500}
+@media(max-width:650px){#st:has(> .sl:not([hidden]) > .cover){padding:14px 14px 10px}.cover{min-height:calc(100svh - 100px);padding:28px 23px;gap:24px;border-radius:20px}.cover h1{font-size:clamp(36px,9vw,58px)}.cover-top{gap:10px}.cover-brand{font-size:13px;gap:8px;letter-spacing:.08em}.cover-mark{width:34px;height:34px}.cover-chapter{font-size:12px;letter-spacing:.02em}.cover .chips{gap:8px;padding-top:18px}.cover .chips span{font-size:14px;padding:7px 10px}.cover-number{font-size:190px;bottom:27%;right:18px}}
+@media(max-width:380px){.cover{padding:24px 18px}.cover h1{font-size:32px}.cover-brand{font-size:12px}.cover-chapter{font-size:11px}.cover .chips span{font-size:13px}}
+@media(max-height:600px) and (min-width:651px){.cover{min-height:calc(100svh - 95px);padding:24px 38px;gap:12px}.cover-main{padding:10px 0}.cover h1{font-size:clamp(40px,5.4vw,70px)}.cover .chips{padding-top:14px}.cover .chips span{font-size:15px;padding:6px 12px}.cover-mark{width:34px;height:34px}}
+@media print{#st:has(> .sl:not([hidden]) > .cover){max-width:none;padding:0}.cover{min-height:75vh;box-shadow:none;background:#fff;break-inside:avoid;padding:40px}.cover h1{font-size:60px;color:#182238}.cover h1 span{color:var(--cover-accent)}.cover-number{display:none}.cover .chips span{color:#182238}}
+/* Liên kết mục lục */
+nav .nav-label{display:inline}
+@media(max-width:560px){nav .nav-label{display:none}}
+nav .home-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0;padding:8px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--fg);font:600 13px "Be Vietnam Pro",system-ui,sans-serif;text-decoration:none;box-shadow:var(--sh)}
+nav .home-link svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav .home-link:hover{color:var(--a);border-color:var(--a)}nav .home-link:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media(max-width:650px){nav{gap:5px;padding-left:3vw;padding-right:3vw}nav .home-link{padding:8px}nav .home-link span{display:none}nav button{padding:8px 10px}nav select{max-width:35vw}}
+
+@media (min-width:1100px){#st{max-width:min(1560px,94vw);padding-left:3vw;padding-right:3vw}body{font-size:clamp(19px,1.15vw,23px)}}
+.cover-mark svg{width:24px;height:24px}
+/* xuất hiện lần lượt */
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.goals>div,.stats>div,.tiles>div,.tl>li,.cmp-row,.sum>div,.flow .st{animation:up .5s ease both;animation-delay:calc(var(--k,0)*.09s)}
+@media (prefers-reduced-motion:reduce){.goals>div,.stats>div,.tiles>div,.tl>li,.cmp-row,.sum>div,.flow .st{animation:none!important}}
+/* mục tiêu */
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;margin:.6em 0}
+.goals>div{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.75em 1em;box-shadow:var(--sh)}
+.goals em{font-style:normal;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2));border-radius:10px;min-width:2.1em;height:2.1em;display:grid;place-items:center}
+/* hình */
+.photo{margin:.5em 0;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:8px;box-shadow:var(--sh)}
+.photo img{display:block;width:100%;height:auto;max-height:58vh;object-fit:contain;border-radius:10px;cursor:zoom-in;background:var(--card)}
+.photo figcaption{font-size:.82em;color:var(--mu);text-align:center;margin:.4em .3em .1em}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:center}
+@media (max-width:900px){.side{grid-template-columns:1fr}}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(5,10,25,.88);display:grid;place-items:center;padding:3vh 3vw;cursor:zoom-out}
+#lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px #000a}
+#lb[hidden]{display:none}
+/* chuỗi xử lý */
+.flow{display:flex;flex-wrap:wrap;gap:14px;margin:.8em 0;--dur:calc(var(--n)*1s)}
+.flow .st{flex:1 1 140px;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border:2px solid var(--bd);border-radius:16px;padding:.7em .6em;box-shadow:var(--sh);
+ animation:up .5s ease both,glow var(--dur) ease-in-out infinite;animation-delay:calc(var(--k)*.09s),calc(var(--k)*1s + .6s)}
+.flow .st i{font-style:normal;font-size:1.8em;line-height:1.2}
+.flow .st b{font-size:.95em}.flow .st small{color:var(--mu);font-size:.78em;line-height:1.35}
+.flow .st:not(:last-child)::after{content:"";position:absolute;right:-13px;top:50%;width:12px;height:12px;border-top:3px solid var(--a);border-right:3px solid var(--a);transform:translateY(-50%) rotate(45deg);opacity:.75}
+@keyframes glow{0%,100%{border-color:var(--bd);transform:none}4%,14%{border-color:var(--a);transform:translateY(-4px);box-shadow:0 10px 28px color-mix(in srgb,var(--a) 35%,transparent)}22%{border-color:var(--bd);transform:none}}
+@media (prefers-reduced-motion:reduce){.flow .st{animation:none}}
+/* số liệu */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:.7em 0}
+.stats>div{background:linear-gradient(160deg,color-mix(in srgb,var(--a) 10%,var(--card)),var(--card));border:1px solid var(--bd);border-radius:16px;padding:.9em 1em;box-shadow:var(--sh);text-align:center}
+.stats b{display:inline;font-size:2.1em;font-weight:800;line-height:1.1;color:var(--a);font-variant-numeric:tabular-nums}
+.stats span{font-weight:700;margin-left:.25em;color:var(--a)}.stats small{display:block;color:var(--mu);margin-top:.2em}
+/* dòng thời gian */
+.tl{list-style:none;margin:.6em 0;padding:0 0 0 1.4em;border-left:3px solid color-mix(in srgb,var(--a) 40%,var(--bd));display:grid;gap:8px}
+.tl li{position:relative;display:grid;grid-template-columns:minmax(150px,auto) 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:.45em .9em;box-shadow:var(--sh)}
+.tl li::before{content:"";position:absolute;left:calc(-1.4em - 9px);top:.9em;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--a)}
+.tl li.pccc::before{background:#ef4444;border-color:#ef4444}.tl li.pccc{border-left:4px solid #ef4444}
+.tl time{font-weight:800;color:var(--a);font-size:.88em}.tl b{display:block;color:var(--fg)}.tl span{color:var(--mu);font-size:.9em}
+@media (max-width:640px){.tl li{grid-template-columns:1fr;gap:2px}}
+/* so sánh */
+.cmp{display:grid;gap:8px;margin:.7em 0}
+.cmp-h,.cmp-row{display:grid;grid-template-columns:1fr minmax(110px,.45fr) 1fr;gap:10px;align-items:stretch}
+.cmp-h>div{font-weight:800;text-align:center;padding:.4em;border-radius:12px;color:#fff}
+.cmp-h .l{background:#64748b}.cmp-h .r{background:linear-gradient(135deg,var(--a),var(--a2))}
+.cmp-row>div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:.5em .8em;box-shadow:var(--sh);font-size:.93em}
+.cmp-row .m{display:grid;place-items:center;text-align:center;font-weight:800;color:var(--a);background:color-mix(in srgb,var(--a) 8%,var(--card))}
+.cmp-row .l{color:var(--mu)}.cmp-row .r{border-color:color-mix(in srgb,var(--a) 45%,var(--bd))}
+@media (max-width:700px){.cmp-h,.cmp-row{grid-template-columns:1fr}.cmp-h .m{display:none}}
+/* thẻ biểu tượng */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:.7em 0}
+.tiles>div{background:var(--card);border:1px solid var(--bd);border-top:4px solid var(--a);border-radius:14px;padding:.8em 1em;box-shadow:var(--sh);transition:transform .2s}
+.tiles>div:hover{transform:translateY(-4px)}
+.tiles i{font-style:normal;font-size:1.7em;display:block;line-height:1.3}.tiles b{display:block;margin:.15em 0 .2em}.tiles p{margin:0;font-size:.92em;color:var(--mu)}
+/* câu hỏi nhanh */
+.quizzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px}
+.quiz{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.8em 1em;box-shadow:var(--sh)}
+.quiz .q{font-weight:700;margin:0 0 .4em}
+.quiz .opts{margin:0;padding:0;list-style:none;display:grid;gap:6px;counter-reset:o}
+.quiz .opts li{counter-increment:o;border:1px solid var(--bd);border-radius:10px;padding:.35em .8em;cursor:pointer;transition:background .15s,border-color .15s}
+.quiz .opts li::before{content:counter(o,upper-alpha) ". ";font-weight:800;color:var(--a)}
+.quiz .opts li:hover{border-color:var(--a)}
+.quiz .opts li.right{background:var(--ok);border-color:var(--okb)}.quiz .opts li.wrong{background:var(--warn);border-color:var(--warnb)}
+.quiz .qz-exp{margin:.5em 0 0;font-size:.9em;color:var(--mu);border-left:3px solid var(--okb);padding-left:.6em}
+.js .quiz:not(.done) .qz-exp{display:none}
+/* mã nguồn */
+pre.code{position:relative;margin:.5em 0;border-radius:12px;overflow-x:auto;background:var(--code);color:var(--codefg);padding:2.1em 1.1em .9em;border:1px solid #232b52;font:.8em/1.6 "JetBrains Mono",ui-monospace,Consolas,monospace;white-space:pre}
+pre.code::before{content:attr(data-label);position:absolute;top:0;left:0;right:0;padding:.25em 1.1em;font:700 .8em "Be Vietnam Pro",sans-serif;color:#9aa6d4;background:#1a2147;border-bottom:1px solid #232b52;letter-spacing:.06em}
+/* ghi chú pháp lý */
+.note{border:1px dashed var(--a);background:color-mix(in srgb,var(--a) 6%,var(--card));border-radius:12px;padding:.55em .9em;margin:.7em 0;font-size:.92em}
+.note>b{display:block;color:var(--a);margin-bottom:.15em}
+/* ma trận nhầm lẫn + máy tính */
+.cm{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;max-width:640px;margin:.6em auto;text-align:center;font-size:.92em}
+.cm>div{border-radius:10px;padding:.55em .5em;background:var(--card);border:1px solid var(--bd)}
+.cm .h{background:transparent;border:0;font-weight:700;color:var(--mu)}
+.cm .tp,.cm .tn{background:var(--ok);border-color:var(--okb)}.cm .fp{background:var(--tip);border-color:var(--tipb)}.cm .fn{background:var(--warn);border-color:var(--warnb)}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:.6em 0}
+.calc label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.88em}
+.calc input{font:inherit;padding:.35em .6em;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--fg)}
+.calc output{display:block;font-size:1.6em;font-weight:800;color:var(--a);font-variant-numeric:tabular-nums}
+.sum>div{border-top-width:5px}
+/* slide lấp đầy màn hình, ảnh co giãn theo phần còn trống */
+.sl:not([hidden]){display:flex;flex-direction:column;min-height:100%}
+.sl>.badge{align-self:flex-start}
+.photo.grow{flex:1 1 0;min-height:200px;display:flex;flex-direction:column}
+.photo.grow img{flex:1 1 0;min-height:0;max-height:none;height:auto;width:100%;object-fit:contain}
+@media print{.sl:not([hidden]){display:block}.photo.grow img{flex:none;max-height:60vh}}
+/* hình minh hoạ vẽ bằng SVG */
+.ill{flex:1 1 0;min-height:200px;display:flex;margin:.7em 0;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px 18px;box-shadow:var(--sh)}
+.ill svg{flex:1 1 0;min-width:0;width:100%;height:auto;max-height:100%}
+.ill text{font-family:"Be Vietnam Pro",system-ui,sans-serif;fill:var(--fg)}
+.ill .h{font-size:30px;font-weight:700}.ill .s{font-size:24px;fill:var(--mu);font-weight:500}.ill .k{font-size:30px;font-weight:800;fill:var(--a)}
+.ill .t{font-size:26px}.ill .e{font-size:54px}.ill .e2{font-size:40px}.ill .e3{font-size:130px}
+.ill .bx{fill:var(--card);stroke:var(--bd);stroke-width:2.5}
+.ill .hi{fill:color-mix(in srgb,var(--a) 13%,var(--card));stroke:var(--a);stroke-width:3.5}
+.ill .ok{fill:var(--ok);stroke:var(--okb);stroke-width:2.5}.ill .wr{fill:var(--warn);stroke:var(--warnb);stroke-width:2.5}.ill .tp{fill:var(--tip);stroke:var(--tipb);stroke-width:2.5}
+.ill .ln{stroke:var(--a);stroke-width:4;fill:none}.ill .hd{fill:var(--a)}
+.ill .lnr{stroke:var(--warnb);stroke-width:4;fill:none;stroke-dasharray:10 7}.ill .hdr{fill:var(--warnb)}
+.ill .cn{stroke:var(--mu);stroke-width:3;fill:none;stroke-dasharray:8 6}
+.ill .br{stroke:var(--a);stroke-width:3;fill:none}.ill .tl{stroke:var(--a);stroke-width:6}.ill .dot{fill:var(--card);stroke:var(--a);stroke-width:5}
+.quizzes{grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr))}
+.sum.big{grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:16px}
+.sum.big>div{padding:1.1em 1.4em}.sum.big b{font-size:1.2em}.sum.big p{font-size:1.05em}
+@media print{.ill{flex:none;height:auto}}
+
+/* bổ sung cho môn Tin học trung cấp */
+code,kbd,pre,.code,.cmd,.kq{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+pre.code,pre.cmd,pre.code *,pre.cmd *{font-variant-ligatures:none!important;font-feature-settings:"liga" 0,"calt" 0!important}
+/* màn chiếu: chữ và vùng nội dung lớn dần theo khung hình (giữ tỉ lệ giữa 1366x768 và 1920x1080) */
+body{font-size:clamp(14px,min(1.5vw,2.6vh),28px)}
+#st{max-width:min(94vw,170vh)}
+@media (min-width:901px){.quizzes{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.quiz{padding:.6em .9em}.quiz .q{margin:0 0 .3em}.quiz .opts{gap:5px}.quiz .opts li{padding:.22em .8em}
+.ph{border:2px dashed var(--mu);border-radius:14px;padding:.8em 1em;margin:.6em 0;color:var(--mu);text-align:center;background:color-mix(in srgb,var(--a) 4%,var(--card))}
+.ph:before{content:"📷 ẢNH: ";font-weight:700}
+.hr{display:inline-block;font-size:.78em;font-weight:700;color:var(--a);border:1px solid var(--a);border-radius:99px;padding:.05em .7em;margin-left:.4em;vertical-align:middle}
+.gd{font-weight:800;color:var(--warnb)}
+.small{font-size:.86em}
+.cmp-row .m{font-family:inherit}
+.card.bad{border-left-color:var(--warnb)}.card.bad h2{color:var(--warnb)}.card.good{border-left-color:var(--okb)}.card.good h2{color:var(--okb)}
+.kq{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;background:var(--code);color:var(--codefg);border-radius:10px;padding:.5em .9em;white-space:pre;overflow-x:auto;font-size:.8em;margin:.4em 0}
+</style></head><body>
+<div id="bar"><i></i></div>
+<div id="st">
+<section class="sl" data-s="0" data-t="Bìa">
+<div class="cover" style="--cover-accent:#0f766e"><div class="cover-top"><div class="cover-brand"><span class="cover-mark"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span>TIN HỌC · TRUNG CẤP PCCC &amp; CNCH</span></div><span class="cover-chapter">CHƯƠNG 5</span></div><span class="cover-number" aria-hidden="true">05</span><div class="cover-main"><h1>Tin học văn phòng cơ bản<span>Word · Excel · PowerPoint</span></h1></div><div class="chips"><span>Thể thức NĐ 30/2020</span><span>Bảng, mục lục, trích dẫn</span><span>Mật khẩu, PDF</span><span>Địa chỉ ô, hàm</span><span>Lọc, sắp xếp</span><span>Thiết kế trình chiếu</span><span>Hiệu ứng, xuất video</span></div></div>
+</section>
+<section class="sl" data-s="0" data-t="Chương này học gì?" hidden>
+<h1>Chương này học gì?</h1><div class="goals"><div style="--k:0"><em>1</em><span><b>Word</b>: định dạng theo NĐ 30/2020/NĐ-CP, bảng biểu, văn bản hành chính, trích dẫn, mục lục, bìa, mật khẩu, PDF.</span></div><div style="--k:1"><em>2</em><span><b>Excel</b>: địa chỉ ô, công thức, hàm thống kê – logic – tìm kiếm – chuỗi; lọc, sắp xếp; bảo vệ; PDF.</span></div><div style="--k:2"><em>3</em><span><b>PowerPoint</b>: cấu trúc, thiết kế, chèn đối tượng, hiệu ứng, trình chiếu, xuất PDF và video.</span></div></div><div class="stats"><div style="--k:0"><b>2</b><span>giờ</span><small>lý thuyết</small></div><div style="--k:1"><b>11</b><span>giờ</span><small>6 bài thực hành</small></div><div style="--k:2"><b>7</b><span>giờ</span><small>3 bài tập lớn</small></div><div style="--k:3"><b>2</b><span>giờ</span><small>kiểm tra định kỳ 2</small></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.1" data-t="Microsoft Word: màn hình làm việc" hidden>
+<h1>Microsoft Word: màn hình làm việc</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">🏷️</i><b>Thanh tiêu đề</b><p>Tên tệp, nút thu nhỏ, phóng to, đóng.</p></div><div style="--k:1"><i aria-hidden="true">⚡</i><b>Thanh truy cập nhanh</b><p>Lưu, Undo, Redo…</p></div><div style="--k:2"><i aria-hidden="true">🎀</i><b>Ribbon</b><p>Các tab File, Home, Insert, Design, Layout, References, Review, View.</p></div><div style="--k:3"><i aria-hidden="true">📏</i><b>Thước kẻ</b><p>Căn lề, đặt tab nhanh (View → Ruler).</p></div><div style="--k:4"><i aria-hidden="true">📝</i><b>Vùng soạn thảo</b><p>Nhập nội dung.</p></div><div style="--k:5"><i aria-hidden="true">📊</i><b>Thanh trạng thái</b><p>Trang hiện tại / tổng số trang, số từ.</p></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.1" data-t="Thiết lập ban đầu theo Nghị định 30/2020/NĐ-CP" hidden>
+<h1>Thiết lập ban đầu theo Nghị định 30/2020/NĐ-CP</h1><div class="tw"><table class="t"><thead><tr><th>Thiết lập</th><th>Quy định</th><th>Thao tác</th></tr></thead><tbody><tr><td>Đơn vị đo</td><td>Centimeters</td><td>File → Options → Advanced → Display → Show measurements in units of</td></tr><tr><td>Khổ giấy</td><td><b>A4</b> (210 × 297 mm)</td><td>Layout → Size (hoặc Page Setup → Paper)</td></tr><tr><td>Lề</td><td>Trên, dưới <b>2–2,5 cm</b> · trái <b>3–3,5 cm</b> · phải <b>1,5–2 cm</b></td><td>Layout → Margins → Custom Margins</td></tr><tr><td>Phông chữ</td><td><b>Times New Roman</b>, màu đen, cỡ 11–14 tùy vị trí (nội dung 13–14)</td><td>Home → Font</td></tr><tr><td>Khoảng cách</td><td>Giữa các đoạn <b>≥ 6pt</b> · giữa các dòng từ <b>dòng đơn đến 1,5 lines</b></td><td>Home → Paragraph → Line Spacing Options</td></tr></tbody></table></div><div class="tip">Đặt xong bấm <b>Set As Default</b> để lần sau mở Word đã đúng chuẩn.</div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.2" data-t="Tạo và định dạng bảng biểu" hidden>
+<h1>Tạo và định dạng bảng biểu</h1><div class="side"><div><div class="card "><h2>Tạo, sửa bảng</h2><ul><li>Insert → Table (kéo chọn hoặc <b>Insert Table</b> gõ số cột, hàng); <b>Draw Table</b> để vẽ.</li><li>Chuột phải → <b>Insert</b> / <b>Delete Rows, Columns</b>.</li><li>Chuột phải → <b>Merge Cells</b> (gộp) / <b>Split Cells</b> (tách).</li></ul></div></div><div><div class="card "><h2>Định dạng</h2><ul><li>Layout → <b>Alignment</b>: căn nội dung trong ô; <b>Text Direction</b>: hướng chữ.</li><li><b>Borders and Shading</b>: đường viền, màu nền.</li><li>Layout → <b>AutoFit</b>: Contents / Window / Fixed Column Width.</li><li>Bảng dài nhiều trang: Layout → <b>Repeat Header Rows</b>.</li></ul></div></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.3" data-t="Thể thức văn bản hành chính" hidden>
+<h1>Thể thức văn bản hành chính</h1><div class="side"><div><figure class="ill" role="img" aria-label="Sơ đồ bố trí thành phần thể thức (rút gọn theo Phụ lục giáo trình)"><svg viewBox="0 0 620 800" role="img" style="max-height:54vh;width:auto;display:block;margin:auto"><g font-size="17" text-anchor="middle">
+<rect x="10" y="10" width="600" height="780" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="75" y="35" width="520" height="725" fill="none" stroke="#cbd5e1" stroke-dasharray="6 5"/>
+<text x="42" y="400" font-size="13" fill="#64748b" transform="rotate(-90 42 400)">lề trái 3–3,5 cm</text>
+<text x="335" y="28" font-size="13" fill="#64748b">lề trên 2–2,5 cm</text>
+<text x="335" y="782" font-size="13" fill="#64748b">lề dưới 2–2,5 cm</text>
+<text x="603" y="400" font-size="13" fill="#64748b" transform="rotate(90 603 400)">lề phải 1,5–2 cm</text>
+<rect x="85" y="50" width="215" height="62" rx="6" fill="#ccfbf1"/><text x="192" y="78" font-weight="700">2 · Tên cơ quan</text><text x="192" y="100" font-size="14">IN HOA, đậm</text>
+<rect x="315" y="50" width="270" height="62" rx="6" fill="#ccfbf1"/><text x="450" y="78" font-weight="700">1 · Quốc hiệu, Tiêu ngữ</text><text x="450" y="100" font-size="14">12–13 in hoa đậm · 13–14 đậm</text>
+<rect x="85" y="120" width="215" height="34" rx="6" fill="#e2e8f0"/><text x="192" y="143">3 · Số, ký hiệu</text>
+<rect x="315" y="120" width="270" height="34" rx="6" fill="#e2e8f0"/><text x="450" y="143"><tspan font-style="italic">4 · Địa danh, ngày tháng</tspan></text>
+<rect x="150" y="170" width="380" height="58" rx="6" fill="#fef3c7"/><text x="340" y="195" font-weight="700">5 · TÊN LOẠI VĂN BẢN</text><text x="340" y="217" font-size="14">trích yếu nội dung (đậm)</text>
+<rect x="85" y="245" width="500" height="330" rx="6" fill="#f1f5f9"/><text x="335" y="400" font-weight="700">6 · Nội dung văn bản</text>
+<text x="335" y="425" font-size="14">Times New Roman 13–14 · cách đoạn ≥ 6pt · dòng đơn – 1,5</text>
+<rect x="85" y="595" width="220" height="110" rx="6" fill="#e0e7ff"/><text x="195" y="640" font-weight="700">9 · Nơi nhận</text><text x="195" y="662" font-size="14">“Nơi nhận:” 12 · danh sách 11</text>
+<rect x="335" y="595" width="250" height="110" rx="6" fill="#e0e7ff"/><text x="460" y="632" font-weight="700">7 · Quyền hạn, chức vụ,</text><text x="460" y="654" font-weight="700">họ tên, chữ ký</text><text x="460" y="680" font-size="14">8 · Dấu, chữ ký số</text>
+<text x="335" y="740" font-size="13" fill="#64748b">Số trang: giữa lề trên, không đánh ở trang đầu</text></g></svg></figure></div><div><div class="tw"><table class="t"><thead><tr><th>Ô</th><th>Thành phần</th></tr></thead><tbody><tr><td>1</td><td>Quốc hiệu và Tiêu ngữ</td></tr><tr><td>2</td><td>Tên cơ quan ban hành</td></tr><tr><td>3</td><td>Số, ký hiệu</td></tr><tr><td>4</td><td>Địa danh, thời gian</td></tr><tr><td>5</td><td>Tên loại, trích yếu</td></tr><tr><td>6</td><td>Nội dung</td></tr><tr><td>7</td><td>Chức vụ, họ tên, chữ ký</td></tr><tr><td>8</td><td>Dấu, chữ ký số</td></tr><tr><td>9</td><td>Nơi nhận</td></tr></tbody></table></div></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.3" data-t="Mẫu chữ của một số thành phần (NĐ 30/2020/NĐ-CP)" hidden>
+<h1>Mẫu chữ của một số thành phần (NĐ 30/2020/NĐ-CP)</h1><div class="tw"><table class="t"><thead><tr><th>Thành phần</th><th>Loại chữ</th><th>Cỡ</th><th>Kiểu</th><th>Ví dụ</th></tr></thead><tbody><tr><td>Quốc hiệu</td><td>In hoa</td><td>12–13</td><td>Đứng, đậm</td><td>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</td></tr><tr><td>Tiêu ngữ</td><td>In thường</td><td>13–14</td><td>Đứng, đậm</td><td>Độc lập - Tự do - Hạnh phúc</td></tr><tr><td>Tên cơ quan ban hành</td><td>In hoa</td><td>12–13</td><td>Đứng, đậm</td><td>(tên cơ quan chủ quản: đứng, không đậm)</td></tr><tr><td>Số, ký hiệu</td><td>In thường</td><td>13</td><td>Đứng</td><td>Số: 15/KH-UBND</td></tr><tr><td>Địa danh, ngày tháng</td><td>In thường</td><td>13–14</td><td><b>Nghiêng</b></td><td>Hà Nội, ngày 05 tháng 3 năm 2026</td></tr><tr><td>Tên loại văn bản</td><td>In hoa</td><td>13–14</td><td>Đứng, đậm</td><td>KẾ HOẠCH</td></tr><tr><td>Nội dung</td><td>In thường</td><td>13–14</td><td>Đứng</td><td>…</td></tr><tr><td>“Nơi nhận:”</td><td>In thường</td><td>12</td><td>Nghiêng, đậm</td><td>Nơi nhận:</td></tr><tr><td>Danh sách nơi nhận</td><td>In thường</td><td>11</td><td>Đứng</td><td>- Lưu: VT.</td></tr></tbody></table></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.3" data-t="Kỹ thuật căn chỉnh văn bản hành chính" hidden>
+<h1>Kỹ thuật căn chỉnh văn bản hành chính</h1><ol><li>Bật thước kẻ; đặt khổ giấy, lề theo quy định.</li><li>Tạo <b>bảng 2 cột, 1 dòng</b> cho tên cơ quan – Quốc hiệu, tiêu ngữ – số, ký hiệu – địa danh, ngày.</li><li>Chữ bị rơi xuống dòng: bôi đen → <b>Ctrl + D</b> → Advanced → Spacing <b>Condensed</b>.</li><li>Kẻ đường dưới tên cơ quan, tiêu ngữ: Insert → <b>Shapes</b> → Line (giữ Shift).</li><li>Bỏ viền bảng: Home → Borders → <b>No Border</b>.</li><li>Soạn nội dung; bảng 2 cột cho <b>nơi nhận – chữ ký</b>.</li><li>Số trang: Insert → Page Number → Top of Page → <b>Top Number 3</b>; tích <b>Different First Page</b>.</li><li>Lưu PDF, đặt tên: <code>[Loại]_[Cơ quan]_[Số]_[Ngày]_[Mô tả]</code>.</li></ol>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.4" data-t="Trích dẫn, ghi chú, danh mục tài liệu tham khảo" hidden>
+<h1>Trích dẫn, ghi chú, danh mục tài liệu tham khảo</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">¹</i><b>Footnote</b><p>References → <b>Insert Footnote</b>: ghi chú ở chân trang.</p></div><div style="--k:1"><i aria-hidden="true">ⁱ</i><b>Endnote</b><p>References → <b>Insert Endnote</b>: ghi chú cuối văn bản.</p></div><div style="--k:2"><i aria-hidden="true">❝</i><b>Citation</b><p>References → <b>Insert Citation → Add New Source</b>: nhập tác giả, tên, năm…</p></div><div style="--k:3"><i aria-hidden="true">📚</i><b>Danh mục tài liệu</b><p>References → <b>Bibliography</b>: tự tạo danh mục từ các nguồn đã nhập.</p></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.5" data-t="Mục lục tự động" hidden>
+<h1>Mục lục tự động</h1><div class="flow" style="--n:4"><div class="st" style="--k:0"><i aria-hidden="true">🔠</i><b>Gán Heading</b><small>Home → Styles → Heading 1, 2, 3 cho từng tiêu đề</small></div><div class="st" style="--k:1"><i aria-hidden="true">📑</i><b>Chèn mục lục</b><small>References → Table of Contents → Automatic Table</small></div><div class="st" style="--k:2"><i aria-hidden="true">⚙️</i><b>Tùy chỉnh</b><small>Custom Table of Contents: dấu dẫn, số cấp hiển thị</small></div><div class="st" style="--k:3"><i aria-hidden="true">🔄</i><b>Cập nhật</b><small>chuột phải → Update Field → page numbers only / entire table</small></div></div><div class="warn">Tiêu đề chỉ <b>bôi đậm, tăng cỡ</b> mà không gán Heading → <b>không</b> vào mục lục.</div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.6" data-t="Trang bìa tài liệu" hidden>
+<h1>Trang bìa tài liệu</h1><div class="grid2"><div class="card "><h2>Dùng mẫu có sẵn</h2><p>Insert → <b>Cover Page</b> → chọn mẫu, sửa nội dung.</p></div><div class="card "><h2>Tự thiết kế</h2><ul><li>Design → <b>Page Borders</b> → chọn kiểu viền, màu, độ dày.</li><li>Apply to: <b>This section – First page only</b>.</li><li>Options → Measure from: <b>Text</b>.</li></ul></div></div>
+</section>
+<section class="sl" data-s="1" data-sec="5.1.7" data-t="Bảo vệ tài liệu và lưu PDF" hidden>
+<h1>Bảo vệ tài liệu và lưu PDF</h1><div class="tw"><table class="t"><thead><tr><th>Mục đích</th><th>Thao tác (Word; Excel, PowerPoint tương tự)</th></tr></thead><tbody><tr><td><b>Không cho mở</b> khi không có mật khẩu</td><td>File → Info → Protect Document → <b>Encrypt with Password</b></td></tr><tr><td><b>Chỉ xem, không sửa</b> (hoặc chỉ nhận xét)</td><td>Review → Protect → <b>Restrict Editing</b> → Yes, Start Enforcing Protection</td></tr><tr><td>Bố cục cố định khi gửi, in</td><td>File → Save As → Save as type: <b>PDF</b></td></tr></tbody></table></div><div class="warn">Quên mật khẩu Encrypt là <b>không mở lại được</b>. Mật khẩu ≥ 12 ký tự (Chương 4); không gửi mật khẩu cùng kênh với tệp.</div>
+</section>
+<section class="sl" data-s="0" data-t="Kiểm tra nhanh giữa giờ" hidden>
+<h1>Kiểm tra nhanh giữa giờ</h1><div class="quizzes"><div class="quiz"><p class="q">Lề trái văn bản hành chính theo NĐ 30/2020?</p><ol class="opts"><li data-ok="0">1,5–2 cm</li><li data-ok="0">2–2,5 cm</li><li data-ok="1">3–3,5 cm</li></ol><p class="qz-exp">Lề trái 3–3,5 cm.</p></div><div class="quiz"><p class="q">Địa danh, ngày tháng năm trình bày kiểu chữ?</p><ol class="opts"><li data-ok="0">Đứng, đậm</li><li data-ok="1">Nghiêng</li><li data-ok="0">In hoa</li></ol><p class="qz-exp">In thường, nghiêng, cỡ 13–14.</p></div><div class="quiz"><p class="q">Tiêu đề không hiện trong mục lục vì?</p><ol class="opts"><li data-ok="1">Chưa gán Heading</li><li data-ok="0">Cỡ chữ nhỏ</li><li data-ok="0">Chưa lưu tệp</li></ol><p class="qz-exp">Mục lục lấy từ Heading.</p></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.1" data-t="Microsoft Excel: khái niệm cơ bản" hidden>
+<h1>Microsoft Excel: khái niệm cơ bản</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">🔲</i><b>Ô, địa chỉ ô</b><p>Cột (chữ) + hàng (số): <b>B5</b>; vùng <b>B5:G24</b>.</p></div><div style="--k:1"><i aria-hidden="true">🔤</i><b>Kiểu dữ liệu</b><p>Số (căn phải) · Chuỗi (căn trái; số dạng chuỗi gõ <b>'</b> đầu) · Ngày.</p></div><div style="--k:2"><i aria-hidden="true">🧮</i><b>Công thức</b><p>Bắt đầu bằng <b>=</b>, tự tính lại khi dữ liệu thay đổi.</p></div><div style="--k:3"><i aria-hidden="true">📑</i><b>Trang tính</b><p>Một tệp (workbook) gồm nhiều sheet.</p></div></div><p>Dữ liệu minh họa từ đây: <b>danh sách cơ sở được kiểm tra an toàn PCCC – giả định</b> (dùng tiếp ở TH 5.4, 5.5).</p>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.1" data-t="Địa chỉ tương đối, tuyệt đối, hỗn hợp" hidden>
+<h1>Địa chỉ tương đối, tuyệt đối, hỗn hợp</h1><div class="tw"><table class="t"><thead><tr><th>Loại</th><th>Dạng</th><th>Khi sao chép công thức</th></tr></thead><tbody><tr><td><b>Tương đối</b></td><td><code>A3</code></td><td>Thay đổi theo vị trí mới</td></tr><tr><td><b>Tuyệt đối</b></td><td><code>$A$3</code></td><td>Giữ nguyên</td></tr><tr><td><b>Hỗn hợp</b></td><td><code>$A3</code> hoặc <code>A$3</code></td><td>Giữ cột hoặc giữ hàng</td></tr></tbody></table></div><p>Ví dụ: tỷ lệ cơ sở Đạt = <code>=B8/$B$4*100</code> – kéo xuống, ô tổng số <code>$B$4</code> phải <b>cố định</b>.</p><div class="tip">Đang gõ địa chỉ, nhấn <b>F4</b> nhiều lần để chuyển qua các loại địa chỉ.</div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.2" data-t="Hàm toán học, thống kê" hidden>
+<h1>Hàm toán học, thống kê</h1><div class="tw"><table class="t"><thead><tr><th>Hàm</th><th>Cú pháp</th><th>Ví dụ trên dữ liệu giả định</th></tr></thead><tbody><tr><td>SUM</td><td><code>=SUM(vùng)</code></td><td><code>=SUM(D3:D22)</code> tổng diện tích</td></tr><tr><td>AVERAGE</td><td><code>=AVERAGE(vùng)</code></td><td>điểm trung bình</td></tr><tr><td>COUNT</td><td><code>=COUNT(vùng)</code></td><td>đếm ô <b>chứa số</b></td></tr><tr><td>MAX / MIN</td><td><code>=MAX(vùng)</code></td><td>điểm cao nhất / thấp nhất</td></tr><tr><td>SUMIF</td><td><code>=SUMIF(vùng_xét, điều_kiện, vùng_tính)</code></td><td><code>=SUMIF(J3:J22,&quot;P01&quot;,F3:F22)</code> tổng lỗi phường P01</td></tr><tr><td>COUNTIF</td><td><code>=COUNTIF(vùng, điều_kiện)</code></td><td><code>=COUNTIF(O3:O22,&quot;Đạt&quot;)</code></td></tr><tr><td>ROUND</td><td><code>=ROUND(số, số_chữ_số)</code></td><td><code>=ROUND(G3,1)</code> · <code>=ROUND(12345,-3)</code> → 12000</td></tr><tr><td>RANK</td><td><code>=RANK(số, $vùng$, 0)</code></td><td>0: lớn → bé · 1: bé → lớn</td></tr></tbody></table></div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.2" data-t="Hàm logic" hidden>
+<h1>Hàm logic</h1><div class="tw"><table class="t"><thead><tr><th>Hàm</th><th>Cú pháp</th><th>Ví dụ</th></tr></thead><tbody><tr><td>IF</td><td><code>=IF(điều_kiện, giá_trị_đúng, giá_trị_sai)</code></td><td><code>=IF(E3&gt;=M3,&quot;Đủ&quot;,&quot;Thiếu&quot;)</code></td></tr><tr><td>AND</td><td><code>=AND(đk1, đk2, …)</code> – TRUE khi <b>tất cả</b> đúng</td><td><code>=IF(AND(F3=0,E3&gt;=M3),&quot;Đạt&quot;,…)</code></td></tr><tr><td>OR</td><td><code>=OR(đk1, đk2, …)</code> – TRUE khi <b>một</b> đúng</td><td><code>=IF(OR(F3&gt;=3,E3&lt;M3),&quot;Có&quot;,&quot;Không&quot;)</code></td></tr><tr><td>IFS</td><td><code>=IFS(đk1, gt1, đk2, gt2, …)</code></td><td><code>=IFS(Q3&gt;=9,&quot;Xuất sắc&quot;,Q3&gt;=8,&quot;Tốt&quot;,…)</code></td></tr></tbody></table></div><div class="warn"><b>IFS</b> chỉ có từ Excel 2019 / Microsoft 365. Máy Office 2013–2016 dùng <b>IF lồng nhau</b>: <code>=IF(Q3&gt;=9,&quot;Xuất sắc&quot;,IF(Q3&gt;=8,&quot;Tốt&quot;,…))</code>.</div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.2" data-t="Hàm tìm kiếm VLOOKUP, HLOOKUP" hidden>
+<h1>Hàm tìm kiếm VLOOKUP, HLOOKUP</h1><div class="side"><div><div class="card "><h2>Cú pháp</h2><p><code>=VLOOKUP(giá_trị_tìm, $bảng$, cột_thứ, 0)</code> – dò theo <b>cột đầu</b>, trả về cột thứ n.</p><p><code>=HLOOKUP(giá_trị_tìm, $bảng$, hàng_thứ, 0)</code> – dò theo <b>hàng đầu</b>, trả về hàng thứ n.</p><p>Ví dụ: <code>=VLOOKUP(H3,BangThamChieu!$A$3:$B$7,2,0)</code> → “Nhà hàng, quán ăn”.</p></div></div><div><div class="card "><h2>Lỗi hay gặp</h2><ul><li><b>#N/A</b>: giá trị tìm không có trong cột/hàng đầu (thừa dấu cách, sai mã).</li><li>Kết quả lệch khi kéo: quên <b>$</b> ở bảng tham chiếu.</li><li>Quên tham số <b>0</b> (dò chính xác).</li><li>Cột thứ đếm <b>từ cột đầu của bảng</b>, không phải từ cột A.</li></ul></div></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.2" data-t="Hàm chuỗi LEFT, RIGHT, MID" hidden>
+<h1>Hàm chuỗi LEFT, RIGHT, MID</h1><p>Mã cơ sở (giả định) có cấu trúc: <code>NH-P03-017</code> = <b>loại hình</b> – <b>phường</b> – <b>số thứ tự</b>.</p><div class="tw"><table class="t"><thead><tr><th>Hàm</th><th>Công thức</th><th>Kết quả</th></tr></thead><tbody><tr><td>LEFT</td><td><code>=LEFT(B3,2)</code></td><td>NH</td></tr><tr><td>MID</td><td><code>=MID(B3,4,3)</code></td><td>P03</td></tr><tr><td>RIGHT</td><td><code>=RIGHT(B3,3)</code></td><td>017</td></tr></tbody></table></div><div class="tip">Kết hợp: <code>=VLOOKUP(LEFT(B3,2),$bảng$,2,0)</code> – tách mã rồi tra cứu ngay.</div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.3" data-t="Sắp xếp và lọc dữ liệu" hidden>
+<h1>Sắp xếp và lọc dữ liệu</h1><div class="side"><div><div class="card "><h2>Data → Sort & Filter → Filter</h2><ul><li><b>Sort A→Z / Z→A</b>, Sort by Color.</li><li><b>Text Filters</b>: Equals, Begins with, Contains…</li><li><b>Number Filters</b>: Greater Than, Between, <b>Top 10</b>, Above Average…</li><li>Custom Filter: kết hợp And / Or.</li></ul></div></div><div><div class="warn">Lọc chỉ <b>ẩn</b> dòng không thỏa mãn, <b>không xóa</b>. Sắp xếp phải chọn <b>toàn bộ bảng</b>, nếu không dữ liệu các cột bị lệch.</div></div></div>
+</section>
+<section class="sl" data-s="2" data-sec="5.2.4" data-t="Bảo vệ bảng tính và xuất PDF" hidden>
+<h1>Bảo vệ bảng tính và xuất PDF</h1><ul><li>Mật khẩu mở tệp: File → Info → Protect Workbook → <b>Encrypt with Password</b>.</li><li>Khóa trang tính: Review → <b>Protect Sheet</b> (hoặc File → Info → Protect Current Sheet).</li><li>Trước khi xuất PDF: Page Layout → <b>Page Setup</b>: hướng giấy, khổ A4, căn giữa (Horizontally), lặp tiêu đề; Save As → <b>PDF</b>.</li></ul>
+</section>
+<section class="sl" data-s="3" data-sec="5.3.1" data-t="PowerPoint: cấu trúc và thiết kế" hidden>
+<h1>PowerPoint: cấu trúc và thiết kế</h1><div class="side"><div><div class="card "><h2>Cấu trúc bài trình chiếu</h2><ol><li><b>Slide tựa đề</b>: chủ đề, người trình bày.</li><li><b>Slide nội dung</b>: tóm tắt các phần.</li><li><b>Slide triển khai</b>: từng nội dung, có văn bản, hình, âm thanh.</li><li><b>Slide kết thúc</b>: thông điệp, cảm ơn, câu hỏi.</li></ol></div></div><div><div class="card "><h2>Thiết kế</h2><ul><li>Design → <b>Themes</b>; đổi màu ở <b>Variants</b>.</li><li>Ảnh nền: Format Background → Picture fill.</li><li>Tạo mới: <b>Ctrl + N</b>; trình chiếu từ đầu: <b>F5</b>.</li></ul></div></div></div>
+</section>
+<section class="sl" data-s="3" data-sec="5.3.3" data-t="Nguyên tắc trình bày và chèn đối tượng" hidden>
+<h1>Nguyên tắc trình bày và chèn đối tượng</h1><div class="side"><div><div class="card "><h2>Nguyên tắc (theo giáo trình)</h2><ul><li>Tối đa <b>3 phông chữ</b>, <b>2 màu</b> đại diện.</li><li>Cỡ chữ tối thiểu khoảng <b>28</b>.</li><li>Quy tắc <b>6 × 6</b>: ≤ 6 dòng, mỗi dòng ≈ 6 chữ.</li><li>Để <b>khoảng trắng</b>, không nhồi chữ.</li></ul></div></div><div><div class="card "><h2>Insert</h2><ul><li>Text Box, WordArt</li><li>Pictures, Shapes, <b>SmartArt</b></li><li>Video, Audio</li><li><b>Hyperlink</b>: tới tệp, trang web, slide khác</li></ul></div></div></div>
+</section>
+<section class="sl" data-s="3" data-sec="5.3.4" data-t="Hiệu ứng, trình chiếu, xuất PDF và video" hidden>
+<h1>Hiệu ứng, trình chiếu, xuất PDF và video</h1><div class="tiles"><div style="--k:0"><i aria-hidden="true">✨</i><b>Animations</b><p><b>Entrance</b> xuất hiện · <b>Emphasis</b> nổi bật · <b>Exit</b> thoát · <b>Motion Paths</b> chuyển động.</p></div><div style="--k:1"><i aria-hidden="true">⏱️</i><b>Timing</b><p>Start, Duration, Delay; SmartArt: Effect Options → One by One.</p></div><div style="--k:2"><i aria-hidden="true">🔀</i><b>Transitions</b><p>Hiệu ứng chuyển slide; <b>After</b> tự chuyển sau mm:ss; <b>Apply To All</b>.</p></div><div style="--k:3"><i aria-hidden="true">💾</i><b>Xuất tệp</b><p>Save As → PDF · Export → <b>Create a Video</b> (MP4).</p></div></div><div class="tip">Hiệu ứng phục vụ nội dung: mỗi slide <b>≤ 1–2</b> hiệu ứng, cùng kiểu.</div>
+</section>
+<section class="sl" data-s="0" data-t="Câu hỏi nhanh" hidden>
+<h1>Câu hỏi nhanh</h1><div class="quizzes"><div class="quiz"><p class="q">Kéo công thức <code>=B8/B4</code> xuống thì sai. Sửa thành?</p><ol class="opts"><li data-ok="1"><code>=B8/$B$4</code></li><li data-ok="0"><code>=$B8/B4</code></li><li data-ok="0"><code>=B$8/B4</code></li></ol><p class="qz-exp">Cố định ô tổng số.</p></div><div class="quiz"><p class="q"><code>=MID(&quot;KD-P02-115&quot;,4,3)</code> trả về?</p><ol class="opts"><li data-ok="0">KD-</li><li data-ok="1">P02</li><li data-ok="0">115</li></ol><p class="qz-exp">Từ ký tự thứ 4, lấy 3 ký tự.</p></div><div class="quiz"><p class="q">VLOOKUP trả về #N/A thường do?</p><ol class="opts"><li data-ok="1">Mã tìm không có trong cột đầu bảng</li><li data-ok="0">Bảng quá dài</li><li data-ok="0">Chưa lưu tệp</li></ol><p class="qz-exp">Kiểm tra dấu cách, sai mã.</p></div></div>
+</section>
+<section class="sl" data-s="0" data-t="Ghi nhớ" hidden>
+<span class="badge">Tóm tắt</span><h1>Ghi nhớ</h1><div class="sum big"><div data-s="1" style="--k:0"><b>Word</b><p>A4 · lề 2–2,5 / 3–3,5 / 1,5–2 cm · Times New Roman 13–14 · đoạn ≥ 6pt · Heading → mục lục · Footnote, Citation · Encrypt, Restrict · PDF.</p></div><div data-s="2" style="--k:1"><b>Excel</b><p>$ và F4 · SUM … RANK · IF, AND, OR, (IFS) · VLOOKUP/HLOOKUP dò chính xác 0 · LEFT/MID/RIGHT · Filter chỉ ẩn dòng.</p></div><div data-s="3" style="--k:2"><b>PowerPoint</b><p>Tựa đề – nội dung – triển khai – kết thúc · 3 phông, 2 màu, 6×6 · Animations 4 nhóm · Transitions, Timing · PDF, MP4.</p></div></div><div class="note"><b>Tiếp theo</b><p>TH 5.1 → 5.6 · BTL 5A (Word), 5B (Excel), 5C (PowerPoint) · <b>Kiểm tra định kỳ 2</b> (thực hành).</p></div>
+</section>
+</div>
+<nav><a class="home-link" href="../../index.html" title="Về mục lục bài giảng" aria-label="Về trang mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/></svg><span>Mục lục</span></a><button onclick="g(-1)" aria-label="Slide trước" title="Slide trước">‹ <span class="nav-label">Trước</span></button><span><select id="sel" aria-label="Chuyển nhanh tới slide" onchange="go(+this.value)"></select><b id="n" class="mu" style="font-weight:600"></b></span><span><button onclick="fs()" title="Toàn màn hình (F)">⛶</button> <button class="p" onclick="g(1)" aria-label="Slide tiếp theo" title="Slide tiếp theo"><span class="nav-label">Sau</span> ›</button></span></nav>
+<script>
+const SL=[...document.querySelectorAll('.sl')],st=document.getElementById('st'),sel=document.getElementById('sel');
+let i=0;
+SL.forEach((s,k)=>{const o=document.createElement('option');o.value=k;const sec=s.dataset.sec;o.textContent=(k+1)+'. '+(sec&&/^\d+\.\d/.test(sec)?sec+' · ':'')+s.dataset.t;sel.appendChild(o);
+ if(sec&&!s.querySelector('.badge')){const b=document.createElement('span');b.className='badge';b.textContent=/^\d+\.\d/.test(sec)?'§ '+sec:sec;s.prepend(b)}});
+function r(){SL.forEach((s,k)=>s.hidden=k!==i);const sc=SL[i].dataset.s;document.body.dataset.s=sc;document.documentElement.dataset.s=sc;
+ sel.value=i;document.getElementById('n').textContent=(i+1)+' / '+SL.length;document.querySelector('#bar i').style.width=((i+1)/SL.length*100)+'%';st.scrollTop=0;history.replaceState(null,'','#'+(i+1))}
+function go(k){i=Math.max(0,Math.min(SL.length-1,k));r()}
+function g(d){go(i+d)}
+function fs(){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}}
+addEventListener('keydown',e=>{if(e.target.closest('a,button,select,input,textarea,[contenteditable]'))return;
+ if(['ArrowRight','ArrowDown',' ','PageDown'].includes(e.key)){g(1);e.preventDefault()}
+ if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){g(-1);e.preventDefault()}
+ if(e.key=='Home')go(0);if(e.key=='End')go(SL.length-1);if(e.key=='f'||e.key=='F')fs()});
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>70)g(d<0?1:-1);x0=null});
+const h0=parseInt(location.hash.slice(1));if(h0)i=Math.max(0,Math.min(SL.length-1,h0-1));
+r();
+
+document.documentElement.classList.add('js');
+function countUp(s){s.querySelectorAll('[data-count]').forEach(el=>{const v=el.dataset.count,end=parseFloat(v),dec=(v.split('.')[1]||'').length,t0=performance.now();
+ const fmt=x=>x.toLocaleString('vi-VN',{minimumFractionDigits:dec,maximumFractionDigits:dec});
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(end);return}
+ (function step(t){const p=Math.min(1,(t-t0)/1300);el.textContent=fmt(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)})(t0)})}
+const _r=r;r=function(){_r();countUp(SL[i])};countUp(SL[i]);
+document.querySelectorAll('.quiz .opts li').forEach(li=>li.addEventListener('click',()=>{const q=li.closest('.quiz');
+ q.querySelectorAll('li').forEach(x=>x.classList.remove('right','wrong'));li.classList.add(li.dataset.ok==='1'?'right':'wrong');
+ if(li.dataset.ok!=='1')q.querySelector('li[data-ok="1"]').classList.add('right');q.classList.add('done')}));
+const lb=document.createElement('div');lb.id='lb';lb.hidden=true;lb.innerHTML='<img alt="">';document.body.append(lb);
+document.querySelectorAll('.photo img').forEach(im=>im.addEventListener('click',()=>{lb.firstChild.src=im.src;lb.firstChild.alt=im.alt;lb.hidden=false}));
+lb.addEventListener('click',()=>lb.hidden=true);
+addEventListener('keydown',e=>{if(!lb.hidden){lb.hidden=true;e.stopImmediatePropagation();e.preventDefault()}},true);
+document.querySelectorAll('.calc-box').forEach(c=>{const f=()=>{const v=k=>+c.querySelector('[name='+k+']').value||0,tp=v('tp'),fp=v('fp'),fn=v('fn'),tn=v('tn');
+ const P=tp+fp?tp/(tp+fp):0,R=tp+fn?tp/(tp+fn):0,F=P+R?2*P*R/(P+R):0,A=tp+fp+fn+tn?(tp+tn)/(tp+fp+fn+tn):0,pc=x=>(x*100).toLocaleString('vi-VN',{maximumFractionDigits:1})+' %';
+ c.querySelector('[data-o=p]').textContent=pc(P);c.querySelector('[data-o=r]').textContent=pc(R);c.querySelector('[data-o=f]').textContent=pc(F);c.querySelector('[data-o=a]').textContent=pc(A)};
+ c.addEventListener('input',f);f()});
+</script></body></html>

@@ -1,0 +1,1057 @@
+{
+ "title": "Kiểm tra thường xuyên – trắc nghiệm (Chương 1–2)",
+ "description": "20 câu, 20 phút, không sử dụng tài liệu. Mỗi học viên một đề rút ngẫu nhiên; chỉ làm 1 lần.",
+ "time_limit_min": 20,
+ "max_score": 10,
+ "attempts": 1,
+ "show_answers": false,
+ "shuffle_questions": true,
+ "shuffle_options": true,
+ "draw": {
+  "1": 10,
+  "2": 10
+ },
+ "questions": [
+  {
+   "id": "C1-01",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Năng lực số là tổng hợp những yếu tố nào?",
+   "options": [
+    "Kiến thức, kỹ năng, thái độ và khả năng vận dụng công nghệ số hiệu quả, an toàn, có trách nhiệm",
+    "Khả năng sử dụng thành thạo máy tính và điện thoại",
+    "Trình độ lập trình phần mềm",
+    "Số chứng chỉ tin học đã đạt được"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-02",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Khung năng lực số cho người học được ban hành kèm theo văn bản nào?",
+   "options": [
+    "Thông tư 02/2025/TT-BGDĐT",
+    "Quyết định 8473/QĐ-BCA",
+    "Nghị quyết 57-NQ/TW",
+    "Nghị định 30/2020/NĐ-CP"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-03",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Khung năng lực số cho người học gồm bao nhiêu miền năng lực?",
+   "options": [
+    "6",
+    "4",
+    "8",
+    "24"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-04",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Khung năng lực số cho người học có bao nhiêu năng lực thành phần?",
+   "options": [
+    "24",
+    "15",
+    "6",
+    "8"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-05",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Theo giáo trình, các bậc của Khung năng lực số cho người học được tổ chức thế nào?",
+   "options": [
+    "8 bậc trong 4 trình độ",
+    "6 bậc trong 3 trình độ",
+    "4 bậc trong 2 trình độ",
+    "8 bậc trong 2 trình độ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-06",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Nội dung nào KHÔNG phải là miền năng lực của Khung năng lực số cho người học?",
+   "options": [
+    "Nghiệp vụ Công an liên quan đến kỹ thuật số",
+    "An toàn",
+    "Giải quyết vấn đề",
+    "Ứng dụng trí tuệ nhân tạo"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-07",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Khung năng lực số trong Công an nhân dân được ban hành bằng văn bản nào?",
+   "options": [
+    "Quyết định 8473/QĐ-BCA ngày 19/11/2024",
+    "Thông tư 02/2025/TT-BGDĐT",
+    "Nghị quyết 26-NQ/ĐUCA",
+    "Thông tư 12/2023/TT-BCA"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-08",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Khung năng lực số trong CAND (phiên bản 1.0) có cấu trúc nào?",
+   "options": [
+    "6 năng lực, 15 tiêu chí, mỗi tiêu chí 4 cấp độ",
+    "6 miền, 24 năng lực, 8 bậc",
+    "5 năng lực, 12 tiêu chí, 3 cấp độ",
+    "4 năng lực, 10 tiêu chí, 4 cấp độ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-09",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Nghị quyết 57-NQ/TW ngày 22/12/2024 của Bộ Chính trị đề cập vấn đề nào?",
+   "options": [
+    "Đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia",
+    "Công tác văn thư",
+    "Bảo vệ dữ liệu cá nhân",
+    "Quy tắc ứng xử trên mạng xã hội"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-10",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Nghị quyết 26-NQ/ĐUCA xác định trọng tâm chuyển đổi số trong CAND là gì?",
+   "options": [
+    "Thể chế – nhân lực – hạ tầng – dữ liệu",
+    "Tài chính – nhân lực – thiết bị",
+    "Thiết bị – phần mềm – mạng",
+    "Đào tạo – tuyển dụng – thi đua"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-11",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Yêu cầu đối với dữ liệu trong chuyển đổi số của Bộ Công an là gì?",
+   "options": [
+    "Đúng – đủ – sạch – sống – thống nhất – dùng chung",
+    "Nhanh – nhiều – rẻ – đẹp",
+    "Đúng – đủ – kịp thời",
+    "Sạch – sống – bảo mật tuyệt đối"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-12",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Dịch vụ công trực tuyến là gì?",
+   "options": [
+    "Hình thức cung cấp dịch vụ hành chính công của cơ quan nhà nước trên môi trường số",
+    "Dịch vụ mua bán hàng hóa của doanh nghiệp trên mạng",
+    "Trang tin tức của cơ quan nhà nước",
+    "Dịch vụ ngân hàng điện tử"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-13",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Địa chỉ Cổng Dịch vụ công quốc gia là gì?",
+   "options": [
+    "dichvucong.gov.vn",
+    "dichvucong.com.vn",
+    "dvc.gov.com",
+    "congdichvu.vn"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-14",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Người dân dùng tài khoản nào để đăng nhập Cổng Dịch vụ công Bộ Công an?",
+   "options": [
+    "Tài khoản định danh điện tử VNeID",
+    "Tài khoản mạng xã hội",
+    "Email bất kỳ",
+    "Tài khoản ngân hàng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-15",
+   "chapter": 1,
+   "level": "VD",
+   "q": "Một người dân gọi điện nhờ đồng chí đọc giúp mã OTP để “hỗ trợ nộp hồ sơ”. Cách xử lý đúng là gì?",
+   "options": [
+    "Từ chối nhận, đọc mã OTP; hướng dẫn người dân tự thao tác và không cung cấp OTP cho ai",
+    "Đọc mã OTP vì là người quen",
+    "Nhắn mã OTP qua mạng xã hội để nhanh hơn",
+    "Yêu cầu gửi cả mật khẩu để làm giúp"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-16",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Thủ tục nào sau khi đăng ký trực tuyến, người dân vẫn phải đến cơ quan Công an để thu nhận sinh trắc học?",
+   "options": [
+    "Cấp, đổi, cấp lại căn cước",
+    "Nộp phạt vi phạm giao thông",
+    "Tra cứu tình trạng hồ sơ",
+    "Khai báo tạm vắng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-17",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Đơn vị nào của Bộ Công an tham mưu về an ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao?",
+   "options": [
+    "Cục A05",
+    "Cục C07",
+    "Cục H01",
+    "Cục C08"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-18",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Ở Công an tỉnh, thành phố, đơn vị nào hướng dẫn bảo mật, kiểm tra an toàn hệ thống thông tin trên địa bàn?",
+   "options": [
+    "Phòng PA05",
+    "Phòng PC07",
+    "Phòng PC08",
+    "Phòng PV01"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-19",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Cơ quan nào thống nhất quản lý nhà nước về an toàn thông tin mạng, an ninh mạng?",
+   "options": [
+    "Chính phủ",
+    "Quốc hội",
+    "Bộ Giáo dục và Đào tạo",
+    "Ủy ban nhân dân cấp xã"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-20",
+   "chapter": 1,
+   "level": "VD",
+   "q": "Khi viết báo cáo năm 2026 cần trích dẫn Luật An ninh mạng, việc nào đúng?",
+   "options": [
+    "Tra cứu tình trạng hiệu lực trên Cơ sở dữ liệu quốc gia về văn bản pháp luật và dùng văn bản đang có hiệu lực",
+    "Dùng Luật An ninh mạng 2018 vì đã quen",
+    "Lấy nội dung từ một bài đăng trên mạng xã hội",
+    "Không cần ghi số hiệu văn bản"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-01",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Muốn tìm đúng cụm từ “thoát nạn khi cháy”, cần dùng kỹ thuật nào?",
+   "options": [
+    "Đặt cụm từ trong dấu ngoặc kép",
+    "Dùng toán tử OR",
+    "Dùng dấu trừ trước cụm từ",
+    "Dùng toán tử filetype:"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-02",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Câu lệnh nào tìm tài liệu PDF về thoát nạn trên các trang có tên miền gov.vn?",
+   "options": [
+    "hướng dẫn thoát nạn site:gov.vn filetype:pdf",
+    "hướng dẫn thoát nạn OR gov.vn OR pdf",
+    "\"site gov.vn\" thoát nạn pdf",
+    "hướng dẫn thoát nạn -gov.vn -pdf"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-03",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Muốn loại bỏ kết quả có chứa từ “game”, dùng cách nào?",
+   "options": [
+    "Thêm -game vào câu lệnh",
+    "Thêm \"game\"",
+    "Thêm OR game",
+    "Thêm site:game"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-04",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Năm tiêu chí của mô hình CRAAP là gì?",
+   "options": [
+    "Cập nhật, Phù hợp, Thẩm quyền, Chính xác, Mục đích",
+    "Chi phí, Rủi ro, An toàn, Tốc độ, Phổ biến",
+    "Cập nhật, Phổ biến, Thẩm quyền, Lượt thích, Mục đích",
+    "Chính xác, Rõ ràng, Đầy đủ, Ngắn gọn, Đẹp"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-05",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Bài đăng không rõ người đăng, không ghi ngày, kêu gọi chia sẻ. Theo CRAAP, tiêu chí nào chắc chắn bị chấm thấp?",
+   "options": [
+    "Cập nhật và Thẩm quyền",
+    "Phù hợp",
+    "Chỉ Mục đích",
+    "Không tiêu chí nào"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-06",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Gặp ảnh “vụ cháy lớn” chưa rõ nơi chụp đang lan truyền, đồng chí nên làm gì?",
+   "options": [
+    "Tìm kiếm ngược hình ảnh, đối chiếu nguồn chính thống trước khi chia sẻ",
+    "Chia sẻ ngay để mọi người cảnh giác",
+    "Bình luận phỏng đoán nguyên nhân",
+    "Sửa ảnh cho rõ rồi đăng lại"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-07",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Quy tắc sao lưu 3-2-1 là gì?",
+   "options": [
+    "3 bản sao, 2 loại phương tiện lưu trữ, 1 bản ở nơi khác",
+    "3 ổ cứng, 2 máy tính, 1 USB",
+    "Sao lưu 3 lần/ngày, 2 lần/tuần, 1 lần/tháng",
+    "3 người giữ, 2 mật khẩu, 1 bản in"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-08",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Hình thức sao lưu chỉ phần thay đổi kể từ lần sao lưu TOÀN BỘ gần nhất là gì?",
+   "options": [
+    "Khác biệt (Differential)",
+    "Gia tăng (Incremental)",
+    "Toàn bộ (Full)",
+    "Đồng bộ (Sync)"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-09",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Dữ liệu ở định dạng XML, JSON thuộc loại nào?",
+   "options": [
+    "Bán cấu trúc",
+    "Có cấu trúc",
+    "Phi cấu trúc",
+    "Dữ liệu tương tự"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-10",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Tên tệp nào đúng quy tắc đặt tên đã học?",
+   "options": [
+    "2026-03-05_BaoCao_To2_v01.docx",
+    "Bao cao moi (1).docx",
+    "báo_cáo_cuối_FINAL.docx",
+    "New Microsoft Word Document.docx"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-11",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Tài liệu công tác, tài liệu mật được lưu trữ thế nào là đúng?",
+   "options": [
+    "Không đưa lên dịch vụ đám mây công cộng",
+    "Lưu trên Google Drive cá nhân",
+    "Gửi qua mạng xã hội cho tiện",
+    "Lưu trên đám mây và chia sẻ công khai"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-12",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Giáo viên chỉ cần góp ý vào tài liệu của nhóm. Nên cấp quyền nào?",
+   "options": [
+    "Người nhận xét (Comment)",
+    "Người chỉnh sửa (Edit)",
+    "Chủ sở hữu",
+    "Bất kỳ ai có liên kết đều chỉnh sửa được"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-13",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Chia sẻ một tệp có thông tin cá nhân cho thành viên nhóm, cách nào đúng?",
+   "options": [
+    "Chia sẻ cho từng người cụ thể với quyền tối thiểu, chế độ chung Bị hạn chế",
+    "Bật “Bất kỳ ai có đường liên kết”",
+    "Đăng đường liên kết lên nhóm mạng xã hội của lớp",
+    "Gửi tệp qua email cho cả khóa học"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-14",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Kênh nào phù hợp nhất để gửi báo cáo chính thức cần lưu vết?",
+   "options": [
+    "Thư điện tử",
+    "Bình luận trên mạng xã hội",
+    "Tin nhắn thoại",
+    "Diễn đàn công khai"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-15",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Bộ Quy tắc ứng xử văn hóa trên môi trường số được ban hành bằng văn bản nào?",
+   "options": [
+    "Quyết định 423/QĐ-BVHTTDL ngày 05/3/2026",
+    "Thông tư 12/2023/TT-BCA",
+    "Nghị định 147/2024/NĐ-CP",
+    "Quyết định 8473/QĐ-BCA"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-16",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Văn bản nào quy định văn hóa ứng xử trong Công an nhân dân (Điều 11)?",
+   "options": [
+    "Thông tư 12/2023/TT-BCA",
+    "Thông tư 86/2021/TT-BCA",
+    "Nghị định 147/2024/NĐ-CP",
+    "Thông tư 02/2025/TT-BGDĐT"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-17",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Thông tin nào là dấu chân số BỊ ĐỘNG?",
+   "options": [
+    "Địa chỉ IP, lịch sử tìm kiếm, cookie",
+    "Bài đăng trên trang cá nhân",
+    "Bình luận dưới bài viết",
+    "Ảnh tự chia sẻ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-18",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Phát hiện tài khoản mạng xã hội bị chiếm, việc cần làm ngay là gì?",
+   "options": [
+    "Đổi mật khẩu, đăng xuất khỏi mọi thiết bị, bật lại xác thực đa yếu tố, báo nền tảng",
+    "Xóa tài khoản và tạo tài khoản mới",
+    "Chờ vài ngày xem có tự hết không",
+    "Nhắn tin đe dọa kẻ chiếm tài khoản"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-19",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Bạn thân nhắn tin mượn gấp 5 triệu đồng, giọng văn lạ. Cách xử lý đúng là gì?",
+   "options": [
+    "Gọi điện trực tiếp số đã lưu để xác minh trước khi làm gì",
+    "Chuyển tiền ngay vì là bạn thân",
+    "Gửi mã OTP để bạn tự chuyển",
+    "Chuyển một nửa số tiền cho chắc"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-20",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Khi tham gia họp trực tuyến, hành vi nào vi phạm quy tắc?",
+   "options": [
+    "Ghi âm, ghi hình, chia sẻ nội dung cuộc họp khi chưa được phép",
+    "Tắt micro khi không phát biểu",
+    "Dùng nút giơ tay",
+    "Đặt tên hiển thị rõ ràng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-21",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Theo giáo trình, năng lực số được cấu thành bởi bao nhiêu thành tố cơ bản?",
+   "options": [
+    "4 thành tố",
+    "3 thành tố",
+    "5 thành tố",
+    "6 thành tố"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-22",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Thành tố nào của năng lực số bảo đảm việc dùng công nghệ đúng pháp luật, tôn trọng quyền riêng tư và sở hữu trí tuệ?",
+   "options": [
+    "Thái độ và đạo đức số",
+    "Kiến thức số",
+    "Kỹ năng số",
+    "Năng lực thích ứng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-23",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Khung năng lực số của người học do Bộ GD&ĐT ban hành được xây dựng trên cơ sở tham khảo khung nào?",
+   "options": [
+    "Khung năng lực số công dân của EU",
+    "Khung kỹ năng số của UNESCO",
+    "Bộ tiêu chuẩn quốc tế ISO 27001",
+    "Khung năng lực số trong CAND"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-24",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Thông tư 02/2025/TT-BGDĐT quy định Khung năng lực số của người học được ban hành ngày nào?",
+   "options": [
+    "24/01/2025",
+    "19/11/2024",
+    "22/12/2024",
+    "30/6/2025"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-25",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Kỹ năng “khắc phục sự cố kỹ thuật, học hỏi công nghệ mới” thuộc miền năng lực nào?",
+   "options": [
+    "Giải quyết vấn đề",
+    "An toàn",
+    "Sáng tạo nội dung số",
+    "Khai thác dữ liệu và thông tin"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-26",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Miền năng lực “Sáng tạo nội dung số” bao gồm kỹ năng nào?",
+   "options": [
+    "Áp dụng bản quyền, giấy phép; lập trình cơ bản",
+    "Khắc phục sự cố phần cứng, phần mềm máy tính",
+    "Bảo vệ sức khỏe khi dùng thiết bị số",
+    "Quản lý danh tính số trên mạng xã hội"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-27",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Mỗi tiêu chí trong Khung năng lực số CAND được chia thành các cấp độ nào?",
+   "options": [
+    "Cơ bản, trung bình, nâng cao, chuyên sâu",
+    "Nhận biết, thông hiểu, vận dụng, sáng tạo",
+    "Sơ cấp, trung cấp, cao cấp, chuyên gia",
+    "Bậc 1, bậc 2, bậc 3, bậc 4 theo trình độ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-28",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Mạng diện rộng ngành Công an được giáo trình gọi tắt là gì?",
+   "options": [
+    "BCAnet",
+    "VNeID",
+    "SOC",
+    "NAS"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-29",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Năng lực nào KHÔNG nằm trong 6 năng lực của Khung năng lực số CAND (phiên bản 1.0)?",
+   "options": [
+    "Ứng dụng trí tuệ nhân tạo",
+    "Vận hành thiết bị và phần mềm",
+    "Tương tác trên môi trường mạng",
+    "Tạo lập nội dung số"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-30",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Chương trình hành động của Chính phủ thực hiện Nghị quyết 57-NQ/TW được ban hành bằng văn bản nào?",
+   "options": [
+    "Nghị quyết 03/NQ-CP",
+    "Nghị quyết 193/2025/QH15",
+    "Nghị quyết 26-NQ/ĐUCA",
+    "Quyết định 5338/QĐ-BCA"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-31",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Nghị quyết 193/2025/QH15 của Quốc hội có nội dung gì?",
+   "options": [
+    "Thí điểm cơ chế đặc biệt phát triển KHCN, ĐMST và CĐS",
+    "Quy định Khung năng lực số của người học",
+    "Ban hành Bộ Quy tắc ứng xử trên môi trường số",
+    "Quy định xử phạt vi phạm hành chính trong lĩnh vực CNTT"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-32",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Theo Nghị quyết 26-NQ/ĐUCA, trong chuyển đổi số có bao nhiêu khâu đột phá?",
+   "options": [
+    "05",
+    "04",
+    "03",
+    "06"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-33",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Nội dung nào là một trong 04 lĩnh vực đột phá về KHCN, ĐMST theo Nghị quyết 26-NQ/ĐUCA?",
+   "options": [
+    "Trung tâm Dữ liệu quốc gia",
+    "Trí tuệ nhân tạo",
+    "Pháp lý",
+    "Hạ tầng công nghệ thông tin"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-34",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Đề án chuyển đổi số toàn diện trong CAND đến năm 2030 được ban hành kèm theo văn bản nào?",
+   "options": [
+    "Quyết định 5338/QĐ-BCA",
+    "Quyết định 8473/QĐ-BCA",
+    "Quyết định 778/QĐ-BCA-A05",
+    "Quyết định 423/QĐ-BVHTTDL"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-35",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Đề án chuyển đổi số toàn diện trong CAND triển khai bảo vệ an ninh mạng theo triết lý nào?",
+   "options": [
+    "Phòng thủ đa lớp và “Zero Trust”",
+    "Tin tưởng mặc định mạng nội bộ",
+    "Chỉ bảo vệ ở vòng ngoài hệ thống",
+    "Dùng một tường lửa duy nhất"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-36",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Địa chỉ Cổng Dịch vụ công Bộ Công an là gì?",
+   "options": [
+    "dichvucong.bocongan.gov.vn",
+    "dichvucong.gov.vn/bocongan",
+    "bocongan.dichvucong.com.vn",
+    "dvc.bocongan.vn"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-37",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Khi đăng ký xe trực tuyến, bước nào người dân vẫn phải thực hiện trực tiếp?",
+   "options": [
+    "Đưa xe đến cơ quan đăng ký để kiểm tra thực tế",
+    "Kê khai thông tin chủ xe trên biểu mẫu điện tử",
+    "Nộp lệ phí bằng phương thức thanh toán điện tử",
+    "Đăng nhập bằng tài khoản định danh VNeID"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-38",
+   "chapter": 1,
+   "level": "TH",
+   "q": "Cổng DVC Bộ Công an kết nối với CSDL quốc gia về dân cư mang lại lợi ích gì cho người dân?",
+   "options": [
+    "Tự động điền thông tin, giảm kê khai lặp lại",
+    "Không cần xác thực danh tính khi nộp hồ sơ",
+    "Được nộp hồ sơ thay người khác không cần ủy quyền",
+    "Được miễn toàn bộ phí, lệ phí thủ tục"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-39",
+   "chapter": 1,
+   "level": "VD",
+   "q": "Làm xong thủ tục trên Cổng DVC bằng máy tính ở điểm Internet công cộng, việc cần làm cuối cùng là gì?",
+   "options": [
+    "Đăng xuất, không lưu mật khẩu trên máy",
+    "Để nguyên trình duyệt cho người sau dùng",
+    "Lưu mật khẩu trên trình duyệt cho nhanh",
+    "Chụp mã OTP gửi nhóm chat để lưu lại"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C1-40",
+   "chapter": 1,
+   "level": "NB",
+   "q": "Đạo luật đầu tiên điều chỉnh toàn diện việc tạo lập, thu thập, quản lý, chia sẻ và bảo vệ dữ liệu là luật nào?",
+   "options": [
+    "Luật Dữ liệu",
+    "Luật Viễn thông",
+    "Luật Giao dịch điện tử",
+    "Luật Bảo vệ bí mật nhà nước"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-21",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Bốn vấn đề cơ bản cần quan tâm khi duyệt dữ liệu, thông tin là gì?",
+   "options": [
+    "Truy cập, phương thức, tiêu chí duyệt, kỹ năng",
+    "Tốc độ mạng, trình duyệt, màn hình và chuột máy",
+    "Tìm kiếm, lọc, đánh giá, lưu trữ dữ liệu",
+    "Văn bản, hình ảnh, âm thanh, video"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-22",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Google Scholar, Scopus thuộc nhóm công cụ tìm kiếm nào?",
+   "options": [
+    "Công cụ tìm kiếm chuyên ngành",
+    "Công cụ tìm kiếm tổng hợp",
+    "Công cụ tìm kiếm thế hệ mới",
+    "Công cụ lọc thư rác tự động"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-23",
+   "chapter": 2,
+   "level": "NB",
+   "q": "ChatGPT, Microsoft Copilot được giáo trình xếp vào nhóm công cụ tìm kiếm nào?",
+   "options": [
+    "Thế hệ mới",
+    "Tổng hợp",
+    "Chuyên ngành",
+    "Thư viện số"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-24",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Toán tử Boolean nào dùng để loại bỏ nội dung không mong muốn khỏi kết quả tìm kiếm?",
+   "options": [
+    "NOT",
+    "AND",
+    "OR",
+    "site:"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-25",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Câu lệnh \"phòng cháy\" AND \"chung cư\" trả về kết quả thế nào?",
+   "options": [
+    "Chứa đồng thời cả hai cụm từ",
+    "Chỉ chứa một trong hai cụm từ",
+    "Không chứa cụm từ nào ở trên",
+    "Chỉ gồm các tài liệu dạng PDF"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-26",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Bộ lọc thư rác (spam filter) thuộc nhóm công cụ hỗ trợ lọc nào?",
+   "options": [
+    "Hệ thống lọc tự động",
+    "Bộ lọc tích hợp",
+    "Công cụ xử lý dữ liệu",
+    "Toán tử tìm kiếm"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-27",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Hàm Filter của Excel, thư viện Pandas của Python thuộc nhóm công cụ hỗ trợ lọc nào?",
+   "options": [
+    "Công cụ xử lý dữ liệu chuyên dụng",
+    "Hệ thống lọc tự động bằng AI",
+    "Bộ lọc tích hợp của công cụ tìm kiếm",
+    "Công cụ tìm kiếm thế hệ mới"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-28",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Tiêu chí “Thẩm quyền” trong mô hình CRAAP xem xét điều gì?",
+   "options": [
+    "Người, tổ chức công bố có đủ uy tín, chuyên môn",
+    "Thời điểm thông tin được công bố hoặc cập nhật",
+    "Mức độ liên quan tới mục đích tìm kiếm",
+    "Thông tin được đăng nhằm mục đích gì"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-29",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Dấu hiệu nào là dấu hiệu về NỘI DUNG của thông tin giả?",
+   "options": [
+    "Tiêu đề gây sốc, ngôn từ kích động, thiếu dẫn chứng",
+    "Tên miền gần giống tên miền website chính thức",
+    "Hình ảnh, video có dấu hiệu bị chỉnh sửa bằng Deepfake",
+    "Tệp đính kèm, đường dẫn không rõ nguồn gốc"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-30",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Mô hình lưu trữ đám mây phù hợp với tổ chức cần bảo mật cao là gì?",
+   "options": [
+    "Đám mây dùng riêng (Private Cloud)",
+    "Đám mây công cộng (Public Cloud)",
+    "Đám mây lai (Hybrid Cloud)",
+    "Đám mây cá nhân miễn phí"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-31",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Sao lưu gia tăng (Incremental Backup) sao lưu phần dữ liệu nào?",
+   "options": [
+    "Mới hoặc thay đổi kể từ lần sao lưu gần nhất",
+    "Toàn bộ dữ liệu ở mọi lần sao lưu",
+    "Thay đổi kể từ lần sao lưu toàn bộ gần nhất",
+    "Chỉ các tệp do người dùng tự đánh dấu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-32",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Tổ có 3 bản dữ liệu trên máy tính, ổ cứng ngoài và NAS, đều đặt trong cùng một phòng. Để đúng quy tắc 3-2-1, cần bổ sung gì?",
+   "options": [
+    "Một bản sao ở vị trí khác hoặc trên đám mây",
+    "Thêm một ổ cứng ngoài đặt trong cùng phòng",
+    "Một bản sao nữa trên chính máy đang dùng",
+    "In toàn bộ dữ liệu ra giấy để lưu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-33",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Ngoài việc sao lưu, giáo trình yêu cầu làm gì để bảo đảm khôi phục được dữ liệu khi có sự cố?",
+   "options": [
+    "Thường xuyên kiểm tra khả năng khôi phục từ bản sao",
+    "Xóa các bản sao lưu cũ ngay sau mỗi lần sao lưu mới",
+    "Chỉ sao lưu khi máy có dấu hiệu bị hỏng",
+    "Để bản sao lưu cùng ổ đĩa với dữ liệu gốc"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-34",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Với nội dung cần phản hồi ngay, giáo trình khuyến nghị dùng kênh giao tiếp nào?",
+   "options": [
+    "Nhắn tin hoặc gọi thoại, gọi video",
+    "Thư điện tử có đính kèm tệp",
+    "Diễn đàn, cộng đồng trực tuyến",
+    "Hệ thống quản lý tài liệu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-35",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Các mức quyền truy cập khi chia sẻ tài liệu được nêu trong giáo trình là gì?",
+   "options": [
+    "Xem, Nhận xét, Chỉnh sửa, Chia sẻ",
+    "Đọc, Ghi, Xóa, Sao chép",
+    "Xem, Tải xuống, In, Xuất tệp",
+    "Chủ sở hữu, Quản trị, Khách, Ẩn danh"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-36",
+   "chapter": 2,
+   "level": "VD",
+   "q": "Đã chia sẻ thư mục dự án cho cộng tác viên bên ngoài; nay dự án kết thúc. Việc cần làm là gì?",
+   "options": [
+    "Thu hồi quyền truy cập không còn cần thiết",
+    "Giữ nguyên quyền để tiện cho lần sau",
+    "Chuyển quyền chủ sở hữu cho cộng tác viên",
+    "Mở cho mọi người có liên kết cùng xem"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-37",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Thông tư nào của Bộ Công an quy định về cung cấp thông tin của lực lượng CAND trên môi trường mạng?",
+   "options": [
+    "Thông tư 45/2023/TT-BCA",
+    "Thông tư 12/2023/TT-BCA",
+    "Thông tư 86/2021/TT-BCA",
+    "Thông tư 39/2026/TT-BCA"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-38",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Thông tư 86/2021/TT-BCA quy định các hành vi bị nghiêm cấm tại điều nào?",
+   "options": [
+    "Điều 4",
+    "Điều 11",
+    "Điều 2",
+    "Điều 8"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-39",
+   "chapter": 2,
+   "level": "NB",
+   "q": "Nghị định nào cụ thể hóa Luật Bảo vệ dữ liệu cá nhân 2025?",
+   "options": [
+    "Nghị định 356/2025/NĐ-CP",
+    "Nghị định 147/2024/NĐ-CP",
+    "Nghị định 174/2026/NĐ-CP",
+    "Nghị định 85/2016/NĐ-CP"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C2-40",
+   "chapter": 2,
+   "level": "TH",
+   "q": "Việc nào thuộc khâu CHUẨN BỊ cuộc họp trực tuyến?",
+   "options": [
+    "Gửi thư mời và tài liệu cho người dự",
+    "Lưu biên bản, các quyết định đã thống nhất",
+    "Cập nhật nhiệm vụ phát sinh vào hệ thống",
+    "Gửi bản ghi hình cho người vắng mặt"
+   ],
+   "answer": 0
+  }
+ ],
+ "_nguon": "Sinh từ cong-cu/lib_ngan_hang.py (bộ giáo án trung cấp) – sửa câu hỏi ở đó rồi chạy lại gen_cham_office.py"
+}

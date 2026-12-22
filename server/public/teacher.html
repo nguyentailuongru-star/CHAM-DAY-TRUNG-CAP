@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giáo viên · Chấm bài thực hành</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Đăng nhập -->
+  <div class="login-wrap" id="login-view" hidden>
+    <div class="login-card">
+      <div class="brand"><img class="logo" src="/logo.svg" alt="">Giáo viên</div>
+      <form id="login-form">
+        <label>Mật khẩu<input type="password" id="login-pw" autocomplete="current-password" required></label>
+        <button class="btn primary" type="submit">Đăng nhập</button>
+        <span class="msg error" id="login-msg"></span>
+      </form>
+    </div>
+  </div>
+
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="brand" title="Chấm bài thực hành – Giáo viên"><img class="logo" src="/logo.svg" alt=""><span class="badge" style="background:#1e40af;color:#bfdbfe">Giáo viên</span></div>
+      <nav class="top-nav" id="top-nav"></nav>
+      <div class="spacer"></div>
+      <button class="top-btn" id="qa-btn" data-goto="screen" title="Giơ tay / câu hỏi của sinh viên"></button>
+      <span class="top-btn" id="grader-state" title="Dịch vụ chấm"><span class="dot"></span><span></span></span>
+      <a class="top-btn" href="/" target="_blank" id="lnk-student"></a>
+      <button class="top-btn" id="btn-logout" title="Đăng xuất"></button>
+    </header>
+
+    <div class="shell">
+      <nav class="sidebar" id="nav"></nav>
+
+      <main class="content">
+        <div id="must-change" class="status error" style="margin-bottom:14px" hidden></div>
+
+        <!-- ===== Tổng quan ===== -->
+        <section id="pg-overview" hidden>
+          <div class="page-head"><h1>Tổng quan</h1></div>
+          <div class="stats" id="ov-stats"></div>
+          <div class="card">
+            <div class="card-head"><h2>Bài nộp gần đây</h2><button class="link" data-goto="scores">Xem tất cả</button></div>
+            <div class="table-wrap"><table class="data"><tbody id="ov-recent"></tbody></table></div>
+          </div>
+        </section>
+
+        <!-- ===== Lộ trình môn học (học liệu theo chương) ===== -->
+        <section id="pg-course" hidden>
+          <div class="page-head">
+            <h1 id="cs-title">Lộ trình môn học</h1><span class="muted" id="cs-sub"></span><span class="grow"></span>
+            <button class="btn sm" data-cs-all="on">Mở tất cả chương</button>
+            <button class="btn sm" data-cs-all="off">Đóng tất cả</button>
+            <a class="btn sm" href="/bai-giang/index.html" target="_blank" rel="noopener">Thư mục học liệu</a>
+          </div>
+          <div id="cs-body"></div>
+        </section>
+
+        <!-- ===== Bảng điểm ma trận (Word / Excel / PPTX) ===== -->
+        <section id="pg-matrix" hidden>
+          <div class="page-head">
+            <h1 id="mx-title"></h1><span id="mx-access"></span><span class="grow"></span>
+            <select id="mx-class"></select>
+            <button class="btn primary" id="mx-export"></button>
+          </div>
+          <div class="stats" id="mx-stats"></div>
+          <div class="card">
+            <div class="toolbar">
+              <div class="seg" id="mx-filter">
+                <button type="button" data-f="all" class="active">Tất cả</button>
+                <button type="button" data-f="done">Đã làm bài</button>
+                <button type="button" data-f="none">Chưa làm bài nào</button>
+                <button type="button" data-f="error">Có bài lỗi</button>
+                <button type="button" data-f="grading">Đang chấm</button>
+              </div>
+              <div class="search"><span id="s-ic3"></span><input id="mx-q" placeholder="Tên / mã SV"></div>
+              <span class="grow"></span>
+              <span class="muted" style="font-size:12px" id="mx-hint">Bấm ô điểm để xem các lần chấm · bấm tên bài để chấm lại</span>
+            </div>
+            <div class="mx-wrap"><table class="mx" id="mx-table"></table></div>
+            <div class="mx-legend" id="mx-legend">Ô điểm = điểm <b>cao nhất</b> các lần nộp · <b>Tổng</b> = cộng điểm các bài ·
+              <span class="mx-badge err">!</span> chỉ có bài lỗi · <span class="mx-badge run">…</span> đang chấm ·
+              <span class="mx-n">2</span> số lần nộp</div>
+          </div>
+        </section>
+
+        <!-- ===== Lịch sử nộp (từng lần nộp) ===== -->
+        <section id="pg-scores" hidden>
+          <div class="page-head">
+            <h1>Lịch sử nộp</h1><span class="grow"></span>
+            <button class="btn primary" id="btn-export"></button>
+          </div>
+          <div class="card">
+            <form class="toolbar" id="filter-form">
+              <div class="search"><span id="s-ic"></span><input id="f-q" placeholder="Tên / mã SV"></div>
+              <select id="f-ex"><option value="">Mọi bài</option></select>
+              <select id="f-class"><option value="">Mọi lớp</option></select>
+              <select id="f-mode">
+                <option value="all">Mọi lần nộp</option>
+                <option value="best">Điểm cao nhất</option>
+                <option value="latest">Lần nộp cuối</option>
+              </select>
+              <select id="f-status">
+                <option value="">Mọi trạng thái</option><option value="done">Đã chấm</option>
+                <option value="queued">Đang chờ</option><option value="grading">Đang chấm</option><option value="error">Lỗi</option>
+              </select>
+              <input type="date" id="f-from" title="Từ ngày"><input type="date" id="f-to" title="Đến ngày">
+            </form>
+            <div class="toolbar muted" id="sc-stats" style="margin:0 0 6px"></div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th>Thời gian</th><th>Mã SV</th><th>Họ tên</th><th>Lớp</th><th>Bài</th><th>Điểm</th><th>Trạng thái</th><th></th></tr></thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+            <div class="pager"><span id="page-info"></span>
+              <button class="btn sm" id="prev">‹</button><button class="btn sm" id="next">›</button></div>
+          </div>
+        </section>
+
+        <!-- ===== Bài tập ===== -->
+        <section id="pg-exercises" hidden>
+          <div class="page-head">
+            <h1 id="ex-title">Quản lý tiêu chí</h1>
+            <div class="seg" id="ex-kind">
+              <button type="button" data-kind="th" class="active">Thực hành</button>
+              <button type="button" data-kind="kt">Kiểm tra</button>
+              <button type="button" data-kind="thi">Thi KTHP</button>
+            </div>
+            <span id="ex-access"></span>
+            <span class="grow"></span>
+            <button class="btn primary" id="btn-add-ex"></button>
+          </div>
+          <div class="card">
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th style="width:70px">Mã</th><th>Tên bài</th><th>Trạng thái</th><th class="num">Bài nộp</th><th style="text-align:right">Thao tác</th></tr></thead>
+                <tbody id="ex-rows"></tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===== Sinh viên ===== -->
+        <section id="pg-students" hidden>
+          <div class="page-head">
+            <h1>Sinh viên</h1><span class="grow"></span>
+            <button class="btn" id="btn-import"></button>
+            <button class="btn primary" id="btn-add-st"></button>
+          </div>
+          <div class="card">
+            <div class="toolbar">
+              <div class="search"><span id="s-ic2"></span><input id="st-q" placeholder="Tên / tài khoản"></div>
+              <select id="st-class"><option value="">Mọi lớp</option></select>
+              <span class="grow"></span>
+              <span class="muted" id="st-sel"></span>
+              <button class="btn sm" data-bulk="lock" disabled></button>
+              <button class="btn sm" data-bulk="unlock" disabled></button>
+              <button class="btn sm" data-bulk="reset" disabled></button>
+              <button class="btn sm danger" data-bulk="delete" disabled></button>
+            </div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th style="width:30px"><input type="checkbox" id="st-all"></th><th>Tài khoản</th><th>Họ tên</th><th>Lớp</th>
+                  <th class="num">Bài nộp</th><th class="num">ĐTB</th><th>Đăng nhập</th><th>Trạng thái</th><th></th></tr></thead>
+                <tbody id="st-rows"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== Chiếu màn hình ===== -->
+        <section id="pg-screen" hidden>
+          <div class="page-head">
+            <h1>Chiếu màn hình</h1>
+            <span class="pill off" id="sc-live">Đang kiểm tra…</span>
+            <span class="grow"></span>
+            <a class="btn" href="/stream.html" target="_blank" id="sc-preview"></a>
+          </div>
+          <div class="sc-grid">
+            <div class="card">
+              <h2>Điều khiển</h2>
+              <div class="form-grid">
+                <label class="full">Màn hình chiếu<select id="sc-monitor"></select></label>
+                <label>Khung hình / giây<select id="sc-fps">
+                  <option value="5">5</option><option value="10">10</option><option value="15">15</option>
+                  <option value="20">20</option><option value="30">30</option></select></label>
+                <label>Độ nét khi chuyển động<select id="sc-quality">
+                  <option value="60">Thấp (nhẹ mạng)</option><option value="75">Vừa</option><option value="85">Cao</option></select></label>
+                <label class="full">Độ rộng tối đa<select id="sc-width">
+                  <option value="1280">1280 px</option><option value="1600">1600 px</option>
+                  <option value="1920">1920 px (Full HD)</option><option value="2560">2560 px</option></select></label>
+              </div>
+              <div class="toolbar" style="margin:14px 0 0">
+                <button class="btn green" type="button" id="sc-start"></button>
+                <button class="btn danger" type="button" id="sc-stop"></button>
+                <button class="btn" type="button" id="sc-apply" title="Khởi động lại với cấu hình mới"></button>
+              </div>
+              <div class="panel-msg" id="sc-msg"></div>
+              <div class="sc-stats muted" id="sc-stats"></div>
+              <div class="sc-links" id="sc-links"></div>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <h2>Hỏi đáp <span class="badge" id="qa-count">0</span></h2>
+                <button class="btn sm" type="button" id="qa-done-all">Xong tất cả</button>
+              </div>
+              <ul class="qa-list" id="qa-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== Hệ thống ===== -->
+        <section id="pg-system" hidden>
+          <div class="page-head"><h1>Cài đặt</h1></div>
+
+          <nav class="set-tabs" id="set-tabs">
+            <button type="button" data-tab="access" style="--sc:#16a34a"><i class="set-ic" data-ic="eye"></i><span><b>Quyền làm bài</b><small data-st="access">…</small></span></button>
+            <button type="button" data-tab="assign" style="--sc:#7c3aed"><i class="set-ic" data-ic="send"></i><span><b>Phát đề</b><small data-st="assign">…</small></span></button>
+            <button type="button" data-tab="lessons" style="--sc:#ea580c"><i class="set-ic" data-ic="book"></i><span><b>Bài giảng</b><small data-st="lessons">…</small></span></button>
+            <button type="button" data-tab="word" style="--sc:#2563eb"><i class="set-ic" data-ic="word"></i><span><b>Chấm Word</b><small data-st="word">…</small></span></button>
+            <button type="button" data-tab="system" style="--sc:#475569"><i class="set-ic" data-ic="settings"></i><span><b>Hệ thống</b><small data-st="system">…</small></span></button>
+          </nav>
+
+          <!-- Quyền làm bài -->
+          <div class="set-panel" data-panel="access" style="--sc:#16a34a">
+            <div class="set-head"><i class="set-ic" data-ic="eye"></i><div><h2>Phần bài sinh viên được làm</h2>
+              <p>Phần đang bật mới hiện trên thanh trên của sinh viên.</p></div><span class="msg" id="acc-msg"></span></div>
+            <div class="set-body">
+              <div class="acc-grid" id="acc-grid"></div>
+              <div class="set-row-tools">
+                <label class="acc-row acc-opt"><span class="lbl">Cho tải file đề Excel<small>Nút "Tải đề" cạnh tên bài Excel</small></span>
+                  <span class="switch"><input type="checkbox" id="opt-excel-dl"><span></span></span></label>
+                <div class="toolbar" style="margin:0">
+                  <button class="btn sm" type="button" data-acc-all="th">Chỉ mở thực hành</button>
+                  <button class="btn sm" type="button" data-acc-all="none">Đóng tất cả</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phát đề -->
+          <div class="set-panel" data-panel="assign" id="asg-card" style="--sc:#7c3aed" hidden>
+            <div class="set-head"><i class="set-ic" data-ic="send"></i><div><h2>Phát đề kiểm tra &amp; thi KTHP</h2>
+              <p>Mỗi sinh viên 1 đề / phần · phát hết đề rồi mới lặp lại.</p></div><span class="msg" id="asg-msg"></span></div>
+            <div class="set-body">
+              <div class="toolbar" style="margin-top:0">
+                <div class="seg" id="asg-mode">
+                  <button type="button" data-mode="random">Ngẫu nhiên</button>
+                  <button type="button" data-mode="sequential">Tuần tự</button>
+                </div>
+                <span class="grow"></span>
+                <label class="chk">Phát cho <select id="asg-class"></select></label>
+              </div>
+              <div class="table-wrap"><table class="data">
+                <thead><tr><th>Phần</th><th class="num">Số đề</th><th class="num">Đã phát</th><th class="num" title="Số sinh viên nhiều nhất cùng 1 đề">SV/đề</th>
+                  <th>Sinh viên</th><th style="text-align:right">Thao tác</th></tr></thead>
+                <tbody id="asg-rows"></tbody>
+              </table></div>
+            </div>
+          </div>
+
+          <!-- Bài giảng -->
+          <div class="set-panel" data-panel="lessons" id="ls-card" style="--sc:#ea580c" hidden>
+            <div class="set-head"><i class="set-ic" data-ic="book"></i><div><h2>Bài giảng</h2>
+              <p>Menu "Xem bài học" trên trang sinh viên.</p></div><span class="msg" id="ls-msg"></span></div>
+            <div class="set-body">
+              <div class="set-row-tools">
+                <label class="acc-row acc-opt"><span class="lbl">Cho sinh viên xem bài học<small>Tắt: sinh viên không mở được bài giảng</small></span>
+                  <span class="switch"><input type="checkbox" id="opt-lessons"><span></span></span></label>
+                <div class="toolbar" style="margin:0">
+                  <a class="btn primary" href="/bai-giang/" target="_blank" rel="noopener" id="ls-open"></a>
+                  <a class="btn" href="/bai-giang/editor.html" target="_blank" rel="noopener" id="ls-edit"
+                    title="Sửa trực quan hoặc sửa mã HTML · mỗi lần lưu tự sao lưu bản cũ"></a>
+                </div>
+              </div>
+              <div class="table-wrap"><table class="data"><thead><tr><th>Bài giảng</th><th style="text-align:right">Xem</th></tr></thead>
+                <tbody id="ls-rows"></tbody></table></div>
+            </div>
+          </div>
+
+          <!-- Chấm Word -->
+          <div class="set-panel" data-panel="word" style="--sc:#2563eb" hidden>
+            <div class="set-head"><i class="set-ic" data-ic="word"></i><div><h2>Thông số chấm Word</h2>
+              <p>Dùng chung cho mọi bài Word (thực hành, kiểm tra, thi).</p></div><span class="msg" id="wg-msg"></span></div>
+            <div class="set-body">
+              <form class="ce-settings wg-form" id="wg-form">
+                <label>Thang điểm<input type="number" name="max_score" step="0.5" min="1" max="100"></label>
+                <label title="Độ giống nội dung tối thiểu để ghép 1 dòng bài làm với dòng đáp án">Ngưỡng ghép dòng (%)
+                  <input type="number" name="match_threshold" min="30" max="100"></label>
+                <label>Dung sai cỡ chữ (pt)<input type="number" name="size" step="0.1" min="0" max="5"></label>
+                <label>Dung sai lề (cm)<input type="number" name="length_cm" step="0.05" min="0" max="2"></label>
+                <label>Dung sai tab (cm)<input type="number" name="tab_cm" step="0.05" min="0" max="2"></label>
+              </form>
+              <div class="toolbar" style="margin:12px 0 0">
+                <button class="btn primary" type="button" id="wg-save">Lưu</button>
+                <button class="btn" type="button" id="wg-reset" title="10 · 60% · 0,5 pt · 0,1 cm · 0,1 cm">Mặc định</button>
+                <span class="muted" style="font-size:12px">Áp dụng cho bài nộp mới · bài cũ: "Chấm lại" ở Quản lý tiêu chí</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hệ thống -->
+          <div class="set-panel" data-panel="system" style="--sc:#475569" hidden>
+            <div class="set-head"><i class="set-ic" data-ic="settings"></i><div><h2>Hệ thống</h2>
+              <p>Dịch vụ chấm và mật khẩu giáo viên.</p></div></div>
+            <div class="set-body">
+              <h3 class="set-sub">Dịch vụ chấm</h3>
+              <div id="sys-status" class="muted">…</div>
+              <h3 class="set-sub">Đổi mật khẩu giáo viên</h3>
+              <form id="pw-form" class="toolbar" style="margin:0">
+                <input type="password" id="pw-old" placeholder="Mật khẩu cũ" autocomplete="current-password" required>
+                <input type="password" id="pw-new" placeholder="Mật khẩu mới (≥ 6 ký tự)" autocomplete="new-password" minlength="6" required>
+                <button class="btn primary" type="submit">Lưu</button>
+                <span class="msg" id="pw-msg"></span>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Sửa tiêu chí Word (cửa sổ) -->
+  <dialog id="dlg-crit" class="dlg-wide">
+    <div class="dlg-head">
+      <b id="editor-title">Tiêu chí</b>
+      <div style="display:flex;gap:8px;align-items:center">
+        <div class="seg" id="mode-seg">
+          <button type="button" data-mode="form" class="active">Biểu mẫu</button>
+          <button type="button" data-mode="json">JSON</button>
+        </div>
+        <button class="btn ghost icon" type="button" id="btn-help" title="Hướng dẫn"></button>
+        <button class="btn ghost icon" type="button" id="btn-close-editor" title="Đóng"></button>
+      </div>
+    </div>
+    <div class="dlg-body">
+      <div id="ce-root"></div>
+      <textarea class="code" id="editor" spellcheck="false" hidden></textarea>
+    </div>
+    <div class="dlg-foot crit-foot">
+      <div class="panel-msg" id="editor-msg"></div>
+      <div class="toolbar" style="margin:0">
+        <button class="btn primary" type="button" id="btn-save">Lưu</button>
+        <button class="btn" type="button" id="btn-validate">Kiểm tra</button>
+        <button class="btn" type="button" id="btn-draft"></button>
+        <span class="grow"></span>
+        <button class="btn ghost" type="button" id="btn-regrade-all"></button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="dlg">
+    <div class="dlg-head"><b id="dlg-title"></b><button class="btn ghost icon" type="button" id="dlg-close"></button></div>
+    <div class="dlg-body" id="dlg-body"></div>
+    <div class="dlg-foot" id="dlg-foot" hidden></div>
+  </dialog>
+
+  <input type="file" id="hidden-file" hidden>
+  <script src="/types.js"></script>
+  <script src="/icons.js"></script>
+  <script src="/grade.js"></script>
+  <script src="/criteria-editor.js"></script>
+  <script src="/teacher-app.js"></script>
+</body>
+</html>

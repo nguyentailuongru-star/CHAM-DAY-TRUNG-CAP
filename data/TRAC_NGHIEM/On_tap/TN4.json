@@ -1,0 +1,534 @@
+{
+ "title": "Ôn tập Chương 4",
+ "description": "Ứng dụng trí tuệ nhân tạo và bảo đảm an toàn thông tin · mỗi lượt rút ngẫu nhiên 20/40 câu; làm nhiều lần, xem đáp án sau khi nộp.",
+ "time_limit_min": 20,
+ "max_score": 10,
+ "attempts": 0,
+ "show_answers": true,
+ "shuffle_questions": true,
+ "shuffle_options": true,
+ "draw": 20,
+ "questions": [
+  {
+   "id": "C4-01",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Bốn đặc trưng cơ bản của trí tuệ nhân tạo là gì?",
+   "options": [
+    "Học tập, thích ứng, tự động hóa, dự đoán",
+    "Nhanh, rẻ, đẹp, bền",
+    "Lưu trữ, in ấn, sao chép, gửi thư",
+    "Cảm xúc, ý chí, đạo đức, trực giác"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-02",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Nguyên tắc “Con người quyết định cuối cùng” khi dùng AI có nghĩa là gì?",
+   "options": [
+    "AI chỉ hỗ trợ, phân tích, gợi ý; quyền quyết định thuộc về con người",
+    "AI quyết định để bảo đảm khách quan",
+    "Người dùng không cần kiểm tra kết quả AI",
+    "Chỉ lãnh đạo được dùng AI"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-03",
+   "chapter": 4,
+   "level": "NB",
+   "q": "“Ảo giác AI” là hiện tượng gì?",
+   "options": [
+    "AI đưa ra thông tin bịa đặt với văn phong rất tự tin",
+    "AI tạo ảnh 3D",
+    "AI chạy chậm",
+    "Màn hình hiển thị sai màu"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-04",
+   "chapter": 4,
+   "level": "VD",
+   "q": "Học viên dán biên bản kiểm tra PCCC có tên, địa chỉ cơ sở vào chatbot AI công cộng để “viết lại cho hay”. Nhận định nào đúng?",
+   "options": [
+    "Vi phạm quy định bảo mật: không đưa tài liệu công tác lên AI công cộng",
+    "Được phép vì chỉ nhờ sửa câu chữ",
+    "Được phép nếu xóa lịch sử trò chuyện",
+    "Được phép nếu dùng bản AI trả phí"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-05",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Phát biểu nào đúng về tài khoản khi sử dụng dịch vụ AI thương mại?",
+   "options": [
+    "Không dùng hòm thư công vụ @bca.gov.vn để đăng ký",
+    "Nên dùng hòm thư công vụ cho bảo mật",
+    "Dùng chung một tài khoản cho cả đơn vị",
+    "Dùng mật khẩu giống tài khoản công vụ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-06",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Quy trình 04 bước xử lý sự cố an toàn thông tin liên quan AI theo giáo trình là gì?",
+   "options": [
+    "Cách ly – Niêm phong hiện trạng – Báo cáo chỉ huy – Phối hợp khắc phục",
+    "Tắt máy – Cài lại – Báo cáo – Sử dụng tiếp",
+    "Xóa dấu vết – Đổi mật khẩu – Báo cáo – Phối hợp",
+    "Báo cáo – Tắt máy – Mang đi sửa – Cài lại"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-07",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Bước “Cách ly thiết bị” được thực hiện thế nào?",
+   "options": [
+    "Rút dây mạng, tắt Wi-Fi, Bluetooth; không tắt máy, không khởi động lại",
+    "Tắt nguồn máy ngay",
+    "Xóa lịch sử truy cập",
+    "Cài lại hệ điều hành"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-08",
+   "chapter": 4,
+   "level": "VD",
+   "q": "Nhận cuộc gọi video từ người mặc trang phục Công an yêu cầu chuyển tiền “phục vụ điều tra”. Xử lý đúng là gì?",
+   "options": [
+    "Không chuyển tiền; dừng cuộc gọi, xác minh qua số điện thoại chính thức, trình báo Công an",
+    "Chuyển tiền vì người gọi mặc trang phục Công an",
+    "Cung cấp số tài khoản, OTP để hợp tác",
+    "Chuyển một phần tiền để thử"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-09",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Công cụ AI nào trả lời kèm đường dẫn nguồn nhờ tìm kiếm theo thời gian thực (Bing)?",
+   "options": [
+    "Microsoft Copilot",
+    "Quizlet",
+    "Grammarly",
+    "DeepL"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-10",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Công cụ chuyên tìm bài báo khoa học, luận văn là gì?",
+   "options": [
+    "Google Scholar",
+    "Quizlet",
+    "CapCut",
+    "Canva"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-11",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Theo giáo trình, mật khẩu an toàn có độ dài tối thiểu bao nhiêu ký tự?",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-12",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Xác thực bằng vân tay thuộc nhóm yếu tố nào?",
+   "options": [
+    "Cái bạn là",
+    "Cái bạn biết",
+    "Cái bạn có",
+    "Cái bạn nhớ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-13",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Mật khẩu tài khoản công vụ phải đổi định kỳ tối đa sau bao nhiêu ngày?",
+   "options": [
+    "90 ngày",
+    "30 ngày",
+    "180 ngày",
+    "365 ngày"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-14",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Tính năng mã hóa toàn bộ ổ đĩa trên Windows là gì?",
+   "options": [
+    "BitLocker",
+    "Task Manager",
+    "Device Manager",
+    "Disk Cleanup"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-15",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Tổ hợp phím khóa màn hình nhanh khi rời vị trí làm việc là gì?",
+   "options": [
+    "Windows + L",
+    "Windows + D",
+    "Ctrl + Z",
+    "Alt + Tab"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-16",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Điểm khác nhau giữa IDS và IPS là gì?",
+   "options": [
+    "IDS phát hiện và cảnh báo; IPS tự động ngăn chặn",
+    "IDS ngăn chặn; IPS chỉ cảnh báo",
+    "Cả hai là phần mềm soạn thảo",
+    "IDS dùng cho điện thoại, IPS cho máy tính"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-17",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Giao thức mã hóa dữ liệu khi truyền tải (ví dụ trang https) là gì?",
+   "options": [
+    "TLS",
+    "AES-256",
+    "JSON",
+    "PDF"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-18",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Nguyên tắc “đặc quyền tối thiểu” là gì?",
+   "options": [
+    "Chỉ cấp quyền truy cập vừa đủ để hoàn thành nhiệm vụ",
+    "Cấp toàn quyền cho mọi cán bộ",
+    "Mỗi người dùng chung một tài khoản",
+    "Chỉ quản trị viên được đăng nhập"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-19",
+   "chapter": 4,
+   "level": "VD",
+   "q": "Bạn nhờ đồng chí đang thực tập “tra giúp” địa chỉ một người quen trong hệ thống. Xử lý đúng là gì?",
+   "options": [
+    "Từ chối vì tra cứu vì lý do cá nhân là hành vi nghiêm cấm",
+    "Tra giúp nhưng không nói cho ai",
+    "Chụp màn hình gửi bạn",
+    "Tra giúp nếu bạn hứa giữ bí mật"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-20",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Ẩn danh hóa dữ liệu cá nhân là gì?",
+   "options": [
+    "Loại bỏ hoặc mã hóa các trường định danh khi dùng dữ liệu để thống kê, nghiên cứu",
+    "Đổi tên tệp dữ liệu",
+    "Xóa toàn bộ dữ liệu",
+    "Đặt mật khẩu cho máy tính"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-21",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Theo giáo trình, AI là liên ngành dựa trên nền tảng của những lĩnh vực nào?",
+   "options": [
+    "Khoa học máy tính, Toán học, Khoa học thần kinh, Triết học",
+    "Văn học, Lịch sử, Địa lý, Âm nhạc và Mỹ thuật",
+    "Hóa học, Sinh học, Địa chất học, Thiên văn học và Vật lý",
+    "Kế toán, Marketing, Luật học và Quản trị học"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-22",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Hạt nhân của khả năng học tập trong các hệ thống AI hiện đại là gì?",
+   "options": [
+    "Học máy và Học sâu",
+    "Bảng tính và cơ sở dữ liệu",
+    "Soạn thảo và trình chiếu",
+    "Mạng LAN và Wi-Fi"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-23",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Đặc trưng nào giúp AI tính toán xác suất xảy ra của các sự kiện trong tương lai?",
+   "options": [
+    "Khả năng dự đoán",
+    "Khả năng thích ứng",
+    "Khả năng tự động hóa",
+    "Khả năng lưu trữ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-24",
+   "chapter": 4,
+   "level": "NB",
+   "q": "AI được tích hợp vào hệ thống giám sát an ninh mạng (SOC) để làm gì?",
+   "options": [
+    "Tự động phát hiện tấn công, nhận diện mã độc mới",
+    "Soạn thảo văn bản hành chính cho đơn vị",
+    "Thay cán bộ ra quyết định xử phạt hành chính",
+    "Thiết kế ảnh tuyên truyền trên mạng xã hội"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-25",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Yêu cầu giải thích được cơ sở kết quả của AI, không coi AI là “hộp đen”, thuộc nguyên tắc nào?",
+   "options": [
+    "Minh bạch và khả năng giải trình",
+    "Công bằng, không phân biệt đối xử",
+    "An toàn, tin cậy, bảo mật dữ liệu",
+    "Con người quyết định cuối cùng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-26",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Kiểm toán thuật toán thường xuyên để loại bỏ định kiến về giới tính, vùng miền thuộc nguyên tắc nào?",
+   "options": [
+    "Công bằng, không phân biệt đối xử",
+    "Minh bạch và khả năng giải trình",
+    "Thượng tôn pháp luật",
+    "An toàn và tin cậy"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-27",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Deepfake là công nghệ gì?",
+   "options": [
+    "Dùng học sâu ghép mặt, tái tạo giọng nói",
+    "Mã hóa ổ đĩa để chống mất dữ liệu",
+    "Tìm kiếm ngược hình ảnh trên mạng",
+    "Nén video để giảm dung lượng tệp khi gửi"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-28",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Dấu hiệu thường gặp của cuộc gọi video Deepfake giả danh người thân là gì?",
+   "options": [
+    "Cuộc gọi ngắn, hình mờ, viện cớ sóng yếu, xin tiền gấp",
+    "Gọi đúng hẹn, hình rõ nét, trò chuyện lâu và tự nhiên",
+    "Gọi từ số đã lưu, không hề nhắc tới chuyện tiền bạc",
+    "Gọi để hẹn ngày giờ gặp mặt trực tiếp tại nhà"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-29",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Trước khi nhờ AI công cộng biên tập một bài tuyên truyền công khai, cần làm gì?",
+   "options": [
+    "Làm sạch dữ liệu: bỏ tên riêng, địa chỉ, số định danh",
+    "Đăng nhập AI bằng hòm thư công vụ cho an toàn",
+    "Gửi kèm toàn bộ tài liệu gốc của vụ việc để AI hiểu rõ",
+    "Bật đồng bộ lịch sử trò chuyện lên đám mây"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-30",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Ứng dụng AI chuyên dụng dùng trong Ngành phải được những đơn vị nào kiểm định, cấp phép?",
+   "options": [
+    "Cục H04 và Cục A05",
+    "Cục C07 và Cục C08",
+    "Phòng PC07 và PC08",
+    "Bộ Giáo dục và Đào tạo"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-31",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Trong quy trình 04 bước xử lý sự cố, bước “Niêm phong hiện trạng” yêu cầu gì?",
+   "options": [
+    "Không thao tác tiếp, không xóa lịch sử, dấu vết",
+    "Dán tem niêm phong lên vỏ máy tính bị sự cố",
+    "Tắt máy rồi cất thiết bị vào tủ có khóa",
+    "Cài lại hệ điều hành để cô lập lỗi phát sinh"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-32",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Quizlet dựa trên kỹ thuật học tập nào?",
+   "options": [
+    "Ghi nhớ ngắt quãng và truy xuất nhận thức",
+    "Dịch máy thần kinh (Neural Machine Translation)",
+    "Tìm kiếm theo thời gian thực (Bing)",
+    "Nhận diện khuôn mặt và giọng nói"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-33",
+   "chapter": 4,
+   "level": "NB",
+   "q": "DeepL, Google Translate sử dụng công nghệ nào để dịch?",
+   "options": [
+    "Dịch máy thần kinh (NMT)",
+    "Ghi nhớ ngắt quãng",
+    "Mã hóa AES-256",
+    "Tìm kiếm ngược hình ảnh"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-34",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Theo giáo trình, lưu ý khi sử dụng Grammarly là gì?",
+   "options": [
+    "Tắt đồng bộ đám mây, không dán văn bản công vụ",
+    "Chỉ dùng để soát lỗi văn bản bí mật nhà nước",
+    "Đăng ký tài khoản bằng hòm thư @bca.gov.vn",
+    "Dùng để soạn thảo hồ sơ vụ án cho nhanh"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-35",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Theo giáo trình, không được dùng lại mật khẩu cũ trong bao nhiêu lần thay đổi gần nhất?",
+   "options": [
+    "05 lần",
+    "02 lần",
+    "03 lần",
+    "10 lần"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-36",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Mã OTP sinh ra từ ứng dụng tạo mã hoặc thẻ thông minh thuộc nhóm yếu tố xác thực nào?",
+   "options": [
+    "Cái bạn có",
+    "Cái bạn biết",
+    "Cái bạn là",
+    "Cái bạn nhớ"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-37",
+   "chapter": 4,
+   "level": "NB",
+   "q": "Thuật toán mã hóa đối xứng mạnh được giáo trình nêu để mã hóa dữ liệu lưu trữ là gì?",
+   "options": [
+    "AES-256",
+    "TLS 1.3",
+    "SHA-256",
+    "IPsec"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-38",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Mật khẩu, dữ liệu sinh trắc học đặc biệt nhạy cảm phải được lưu như thế nào?",
+   "options": [
+    "Băm một chiều kết hợp muối (Salt)",
+    "Lưu dạng rõ để dễ khôi phục lại",
+    "Nén ZIP rồi gửi email cho quản trị",
+    "Ghi ra sổ tay cất trong tủ riêng"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-39",
+   "chapter": 4,
+   "level": "VD",
+   "q": "Phải gửi máy tính công vụ ra cơ sở bên ngoài sửa chữa. Việc làm đúng là gì?",
+   "options": [
+    "Rút ổ cứng hoặc xóa an toàn dữ liệu có giám sát",
+    "Gửi nguyên máy kèm mật khẩu để thợ kiểm tra",
+    "Gửi nguyên máy, dặn thợ không mở tài liệu",
+    "Tự tháo máy mang về nhà sửa cho nhanh"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "C4-40",
+   "chapter": 4,
+   "level": "TH",
+   "q": "Quy định “Bàn làm việc sạch” yêu cầu làm gì vào cuối giờ làm việc?",
+   "options": [
+    "Cất tài liệu, USB vào tủ khóa; tắt hẳn máy tính",
+    "Để máy ở chế độ ngủ để sáng mai làm tiếp",
+    "Để USB trên bàn cho đồng nghiệp dùng chung",
+    "Dán giấy ghi mật khẩu lên màn hình máy tính"
+   ],
+   "answer": 0
+  }
+ ],
+ "_nguon": "Sinh từ cong-cu/lib_ngan_hang.py (bộ giáo án trung cấp) – sửa câu hỏi ở đó rồi chạy lại gen_cham_office.py"
+}

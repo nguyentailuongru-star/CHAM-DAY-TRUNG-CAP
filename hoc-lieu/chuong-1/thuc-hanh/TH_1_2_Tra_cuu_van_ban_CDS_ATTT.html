@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TH 1.2 · Tra cứu văn bản về chuyển đổi số và an toàn thông tin mạng</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>
+code,kbd,pre{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+:root{--bg:#f4f6fb;--card:#fff;--fg:#1b2133;--mu:#5b6482;--bd:#dfe4ef;--a:#2f6bff;--a2:#00b8d9;--tip:#fff7e0;--tipb:#f2b705;--warn:#fdecec;--warnb:#e5484d;--ok:#e8f8f0;--okb:#12a36b;--code:#0f1530;--codefg:#e6eaff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1220;--card:#171d31;--fg:#e9ecf6;--mu:#97a0bd;--bd:#252d47;--tip:#2a2615;--warn:#2d1719;--ok:#10281f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;max-width:960px;margin:0 auto;padding:12px 18px}
+.top a,.top button{font:600 14px "Be Vietnam Pro",system-ui,sans-serif;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:7px 14px;text-decoration:none;cursor:pointer}
+.pg{max-width:960px;margin:0 auto 40px;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:26px 34px;box-shadow:0 8px 30px rgba(30,50,110,.08)}
+.hd{border-bottom:3px solid var(--a);padding-bottom:10px;margin-bottom:6px}
+.hd .k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--a);text-transform:uppercase}
+.hd h1{margin:2px 0 6px;font-size:25px;line-height:1.25}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mu)}.meta b{color:var(--fg)}
+h2{font-size:17px;margin:14px 0 4px;display:flex;align-items:center;gap:8px;color:var(--a)}
+h2 i{font-style:normal;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-size:13px}
+p{margin:4px 0}ul,ol{margin:4px 0;padding-left:22px}li{margin:2px 0}
+ol.bc>li{margin:5px 0}ol.bc>li>b:first-child{color:var(--fg)}
+code{font-family:"JetBrains Mono",Consolas,monospace;background:color-mix(in srgb,var(--a) 10%,transparent);padding:0 .3em;border-radius:5px;font-size:.9em}
+kbd{font:600 .82em Consolas,monospace;border:1px solid var(--bd);border-bottom-width:3px;border-radius:5px;padding:0 .35em;background:var(--card)}
+pre{background:var(--code);color:var(--codefg);border-radius:10px;padding:8px 12px;overflow-x:auto;font:13px/1.5 "JetBrains Mono",Consolas,monospace;margin:5px 0}
+pre,pre *,code{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.ph{display:inline-block;border:1.5px dashed var(--mu);border-radius:8px;padding:1px 8px;color:var(--mu);font-size:.9em;margin:2px 0}
+.ph:before{content:"📷 ẢNH: ";font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:4px 0}
+th{background:color-mix(in srgb,var(--a) 14%,var(--card));text-align:left;padding:5px 8px;border:1px solid var(--bd)}
+td{padding:4px 8px;border:1px solid var(--bd);vertical-align:top}
+td.d,th.d{text-align:center;width:70px}
+.tip,.warn,.ok{border-left:4px solid var(--tipb);background:var(--tip);border-radius:8px;padding:4px 10px;margin:6px 0;font-size:.95em}
+.warn{background:var(--warn);border-color:var(--warnb)}.ok{background:var(--ok);border-color:var(--okb)}
+.tip:before{content:"💡 "}.warn:before{content:"⚠️ "}.ok:before{content:"✅ "}
+ul.chk{list-style:none;padding-left:4px}ul.chk li:before{content:"☐ ";font-size:1.05em}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}
+@media (max-width:700px){.pg{padding:18px}.cols2{grid-template-columns:1fr}}
+@page{size:A4;margin:12mm 13mm}
+@media print{body{background:#fff;font-size:10.3pt;line-height:1.38}.top{display:none}.pg{border:0;box-shadow:none;padding:0;margin:0;max-width:none}
+ h2{font-size:11.5pt;margin:7px 0 2px;break-after:avoid}.hd h1{font-size:15pt}table{font-size:9.5pt}tr{break-inside:avoid}pre{font-size:8.5pt;white-space:pre-wrap}
+ :root{--bg:#fff;--card:#fff;--fg:#111;--mu:#555;--bd:#bbb}}
+:root{--a:#ea580c}</style></head><body><div class="top"><a href="../../index.html">⌂ Mục lục</a><button onclick="print()">🖨 In phiếu</button></div><main class="pg"><div class="hd"><div class="k">Phiếu thực hành · Chương 1</div><h1>TH 1.2. Tra cứu văn bản về chuyển đổi số và an toàn thông tin mạng</h1><div class="meta"><span>Thời lượng: <b>1 giờ (60 phút)</b></span><span>Hình thức: <b>Cặp đôi</b></span><span>Họ tên: ........................................</span><span>Mã HV: ..................</span></div></div><h2><i>1</i>Mục tiêu</h2><ul><li>Tra cứu được số hiệu, ngày ban hành, cơ quan ban hành, tình trạng hiệu lực của văn bản trên nguồn chính thống.</li><li>Tóm tắt nội dung chính của văn bản trong 1–2 câu.</li><li>Phân biệt luật, nghị quyết, nghị định, thông tư, quyết định.</li></ul><h2><i>2</i>Thời gian</h2><p>Hướng dẫn nguồn tra cứu 5 phút · Tra cứu 10 văn bản 40 phút · Kiểm tra chéo, nộp 15 phút.</p><h2><i>3</i>Tệp đầu vào</h2><ul><li><a href="../tep-mau/TH1.2_Bang_tong_hop_van_ban.xlsx" download><code>⬇ tep-mau/TH1.2_Bang_tong_hop_van_ban.xlsx</code></a> – 10 văn bản đã cho tên, điền cột C–H.</li></ul><h2><i>4</i>Các bước</h2><ol class="bc"><li><b>Chọn nguồn chính thống</b><ul><li>Cơ sở dữ liệu quốc gia về văn bản pháp luật, Công báo, cổng thông tin của Chính phủ, Quốc hội, Bộ Công an, Bộ GD&ĐT.</li><li>Không dùng trang chia sẻ tài liệu không rõ chủ sở hữu làm nguồn chính.</li></ul></li><li><b>Tra cứu từng văn bản</b><ul><li>Gõ từ khóa chính trong tên văn bản, lọc theo cơ quan ban hành.</li><li>Điền số hiệu, ngày, cơ quan ban hành, tình trạng hiệu lực.</li><li><span class="ph">trang kết quả tra cứu có hiển thị tình trạng hiệu lực</span></li></ul></li><li><b>Tóm tắt</b><ul><li>Cột F: 1–2 câu, viết bằng lời của mình. Không chép nguyên đoạn.</li></ul></li><li><b>Ghi nguồn</b><ul><li>Cột H: đường dẫn trang chính thức đã mở.</li></ul></li><li><b>Kiểm tra chéo</b><ul><li>Đổi bảng với cặp bên cạnh, đối chiếu 3 văn bản bất kỳ; sửa nếu khác nhau.</li></ul></li></ol><h2><i>5</i>Yêu cầu nâng cao</h2><ul><li>Tìm thêm 1 văn bản của Bộ Công an về an toàn thông tin hoặc văn hóa ứng xử trên mạng (gợi ý: Chương 2 giáo trình) và bổ sung vào dòng 11.</li></ul><h2><i>6</i>Sản phẩm nộp</h2><ul><li>Tệp <code>MaHV_C1_TH1.2.xlsx</code>.</li></ul><h2><i>7</i>Tự kiểm tra</h2><ul class="chk"><li>Đủ 10 văn bản, không ô trống ở cột C–H?</li><li>Số hiệu viết đúng dạng (ví dụ <code>57-NQ/TW</code>, <code>03/NQ-CP</code>)?</li><li>Tình trạng hiệu lực có căn cứ (đã ghi nơi tra)?</li><li>Tóm tắt bằng lời của mình?</li></ul><h2><i>8</i>Tiêu chí chấm (10 điểm)</h2><table><thead><tr><th>Tiêu chí</th><th class="d">Điểm</th></tr></thead><tbody><tr><td>Đủ 10 văn bản, đủ thông tin</td><td class="d">4</td></tr><tr><td>Số hiệu, ngày, cơ quan, hiệu lực chính xác</td><td class="d">3</td></tr><tr><td>Tóm tắt ngắn gọn, đúng ý</td><td class="d">1</td></tr><tr><td>Giải thích được cách tra 1 văn bản</td><td class="d">2</td></tr><tr><th>Tổng</th><th class="d">10</th></tr></tbody></table></main></body></html>
