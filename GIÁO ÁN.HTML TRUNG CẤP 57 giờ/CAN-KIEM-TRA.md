@@ -59,7 +59,7 @@ Mỗi mục ghi: nội dung cần xác nhận, nơi xuất hiện, và phần s�
 22. **Lộ đề Word:** máy chấm so bài nộp với tệp đáp án mẫu. Trang đề cho học viên chỉ được ghi yêu cầu, không được kèm ảnh hay bản xem trước của tệp đáp án.
 23. **Vận hành máy chấm:**
     - Đổi mật khẩu GV mặc định `giaovien` ngay lần đầu.
-    - Thêm `E:\GITHUB-PROGRAM\CHAM-OFFICE-TRUNG-CAP\data\work` vào Trusted Locations của Word, Excel và PowerPoint.
+    - Thêm `E:\GITHUB-PROGRAM\CHAM-DAY-TRUNG-CAP\data\work` vào Trusted Locations của Word, Excel và PowerPoint.
     - Mở Word bằng tay một lần trên máy chấm để tắt hộp thoại kích hoạt.
     - Tiêu chí chấm Word chỉ được sinh khi chạy `--cham-office --kiem-tra`. Sau khi sửa TH 5.1, TH 5.2, KTĐK2 hay đề thi phải chạy lại với `--kiem-tra`.
 24. Nhánh `trung-cap-trac-nghiem` của CHAM-OFFICE chưa commit. Trước khi gộp vào nhánh chính, người quản lý mã nguồn nền tảng cần xem lại.

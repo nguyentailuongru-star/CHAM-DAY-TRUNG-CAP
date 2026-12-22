@@ -1,0 +1,17 @@
+# Dữ liệu sinh ra khi máy chấm chạy (máy chủ tự tạo lại) – không đưa lên git
+data/app.db
+data/app.db-*
+data/settings.json
+data/access.json
+data/stream.json
+data/word_pids.json
+data/logs/
+data/cache/
+data/submissions/
+data/work/
+data/uploads/
+
+# Python / Office
+__pycache__/
+*.pyc
+~$*

@@ -40,6 +40,7 @@
      "ma": "TH 1.1",
      "ten": "Tự đánh giá năng lực số cá nhân",
      "file": "chuong-1/thuc-hanh/TH_1_1_Tu_danh_gia_nang_luc_so.html",
+     "thoi_luong": "1 giờ (60 phút)",
      "tep": [
       "chuong-1/tep-mau/TH1.1_Phieu_tu_danh_gia_nang_luc_so.xlsx"
      ],
@@ -54,6 +55,7 @@
      "ma": "TH 1.2",
      "ten": "Tra cứu văn bản về chuyển đổi số và an toàn thông tin mạng",
      "file": "chuong-1/thuc-hanh/TH_1_2_Tra_cuu_van_ban_CDS_ATTT.html",
+     "thoi_luong": "1 giờ (60 phút)",
      "tep": [
       "chuong-1/tep-mau/TH1.2_Bang_tong_hop_van_ban.xlsx"
      ],
@@ -68,6 +70,7 @@
      "ma": "TH 1.3",
      "ten": "Sử dụng Cổng Dịch vụ công quốc gia và Cổng Dịch vụ công Bộ Công an",
      "file": "chuong-1/thuc-hanh/TH_1_3_Dich_vu_cong_truc_tuyen.html",
+     "thoi_luong": "1 giờ (60 phút)",
      "tep": [
       "chuong-1/tep-mau/TH1.3_Phieu_tra_cuu_thu_tuc.xlsx"
      ],
@@ -82,6 +85,7 @@
      "ma": "BTL 1",
      "ten": "Cẩm nang hướng dẫn người dân thực hiện một thủ tục trực tuyến",
      "file": "chuong-1/thuc-hanh/BTL_1_Cam_nang_dich_vu_cong.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-1/tep-mau/BTL1_Khung_cam_nang.docx"
      ],
@@ -129,6 +133,7 @@
      "ma": "TH 2.1",
      "ten": "Tìm kiếm, đánh giá và quản lý dữ liệu, thông tin",
      "file": "chuong-2/thuc-hanh/TH_2_1_Tim_kiem_danh_gia_va_quan_ly_du_lieu.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-2/tep-mau/TH2.1_Bang_danh_gia_nguon_CRAAP.xlsx",
       "chuong-2/tep-mau/TH2.1_Bo_nguon_luu_san_GIA_DINH.docx",
@@ -145,6 +150,7 @@
      "ma": "TH 2.2",
      "ten": "Giao tiếp và hợp tác trên môi trường số",
      "file": "chuong-2/thuc-hanh/TH_2_2_Giao_tiep_va_hop_tac_tren_moi_truong_so.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-2/tep-mau/TH2.2_Mau_bien_ban_hop.docx",
       "chuong-2/tep-mau/TH2.2_Phieu_ra_soat_danh_tinh_so.xlsx"
@@ -160,6 +166,7 @@
      "ma": "BTL 2",
      "ten": "Kho tài liệu tham khảo của nhóm về một chủ đề PCCC",
      "file": "chuong-2/thuc-hanh/BTL_2_Kho_tai_lieu_nhom.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-2/tep-mau/BTL2_Khung_ban_tong_hop.docx"
      ],
@@ -227,6 +234,7 @@
      "ma": "TH 3.1",
      "ten": "Thiết kế một infographic tuyên truyền an toàn PCCC",
      "file": "chuong-3/thuc-hanh/TH_3_1_Thiet_ke_noi_dung_so.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-3/tep-mau/TH3.1_Bang_tai_nguyen_giay_phep.xlsx",
       "chuong-3/tep-mau/TH3.1_Ke_hoach_noi_dung.docx"
@@ -242,6 +250,7 @@
      "ma": "TH 3.2",
      "ten": "Xử lý sự cố và lựa chọn giải pháp công nghệ số",
      "file": "chuong-3/thuc-hanh/TH_3_2_Xu_ly_su_co_va_chon_cong_cu.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-3/tep-mau/TH3.2_Ma_tran_chon_cong_cu_va_SMART.xlsx",
       "chuong-3/tep-mau/TH3.2_The_tinh_huong_su_co.docx"
@@ -257,6 +266,7 @@
      "ma": "BTL 3",
      "ten": "Sản phẩm truyền thông số về an toàn PCCC cho khu dân cư (giả định)",
      "file": "chuong-3/thuc-hanh/BTL_3_San_pham_truyen_thong_PCCC.html",
+     "thoi_luong": "5 giờ (300 phút)",
      "tep": [
       "chuong-3/tep-mau/BTL3_Phieu_danh_gia_cheo.xlsx",
       "chuong-3/tep-mau/TH3.1_Bang_tai_nguyen_giay_phep.xlsx",
@@ -326,6 +336,7 @@
      "ma": "TH 4.1",
      "ten": "Sử dụng công cụ AI có trách nhiệm",
      "file": "chuong-4/thuc-hanh/TH_4_1_Su_dung_AI_co_trach_nhiem.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-4/tep-mau/TH4.1_Dau_ra_AI_mau_GIA_DINH.docx",
       "chuong-4/tep-mau/TH4.1_Nhat_ky_su_dung_AI.xlsx",
@@ -342,6 +353,7 @@
      "ma": "TH 4.2",
      "ten": "Bảo vệ thiết bị, tài khoản và dữ liệu cá nhân",
      "file": "chuong-4/thuc-hanh/TH_4_2_Bao_ve_thiet_bi_va_tai_khoan.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-4/tep-mau/TH4.2_Phieu_kiem_tra_thiet_bi_va_mat_khau.xlsx",
       "chuong-4/tep-mau/TH4.2_Tinh_huong_an_toan_thong_tin.docx"
@@ -357,6 +369,7 @@
      "ma": "BTL 4",
      "ten": "Cẩm nang nhận diện, phòng chống lừa đảo trực tuyến cho người dân",
      "file": "chuong-4/thuc-hanh/BTL_4_Cam_nang_phong_chong_lua_dao.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-4/tep-mau/BTL4_Khung_cam_nang.docx",
       "chuong-4/tep-mau/TH4.1_Nhat_ky_su_dung_AI.xlsx"
@@ -405,6 +418,7 @@
      "ma": "TH 5.1",
      "ten": "Word: thiết lập chuẩn, định dạng văn bản và bảng biểu",
      "file": "chuong-5/thuc-hanh/TH_5_1_Word_dinh_dang_va_bang_bieu.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-5/tep-mau/TH5.1_Van_ban_tho.docx"
      ],
@@ -421,6 +435,7 @@
      "ma": "TH 5.2",
      "ten": "Word: trình bày văn bản hành chính theo thể thức",
      "file": "chuong-5/thuc-hanh/TH_5_2_Word_van_ban_hanh_chinh.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-5/tep-mau/TH5.2_Noi_dung_ke_hoach_tho_GIA_DINH.docx"
      ],
@@ -439,6 +454,7 @@
      "ma": "TH 5.3",
      "ten": "Word: trích dẫn, mục lục, trang bìa, bảo mật, PDF",
      "file": "chuong-5/thuc-hanh/TH_5_3_Word_trich_dan_muc_luc_bia_bao_mat.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-5/tep-mau/TH5.3_Bao_cao_tho.docx"
      ],
@@ -453,6 +469,7 @@
      "ma": "TH 5.4",
      "ten": "Excel: địa chỉ ô, công thức và các nhóm hàm cơ bản",
      "file": "chuong-5/thuc-hanh/TH_5_4_Excel_cong_thuc_va_ham.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-5/tep-mau/TH5.4_Danh_sach_co_so_GIA_DINH.xlsx"
      ],
@@ -471,6 +488,7 @@
      "ma": "TH 5.5",
      "ten": "Excel: sắp xếp, lọc dữ liệu, bảo vệ và xuất PDF",
      "file": "chuong-5/thuc-hanh/TH_5_5_Excel_loc_sap_xep_bao_mat_PDF.html",
+     "thoi_luong": "1 giờ (60 phút)",
      "tep": [],
      "cham": [],
      "mo_ta": "Nộp sản phẩm theo phiếu; giáo viên chấm theo tiêu chí trên phiếu.",
@@ -483,6 +501,7 @@
      "ma": "TH 5.6",
      "ten": "PowerPoint: thiết kế bài trình chiếu, hiệu ứng, xuất PDF và video",
      "file": "chuong-5/thuc-hanh/TH_5_6_PowerPoint_thiet_ke_va_hieu_ung.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-5/tep-mau/TH5.6_Noi_dung_trinh_chieu_GIA_DINH.docx"
      ],
@@ -499,6 +518,7 @@
      "ma": "BTL 5A",
      "ten": "Word: hồ sơ báo cáo kết quả đợt tuyên truyền PCCC (giả định)",
      "file": "chuong-5/thuc-hanh/BTL_5A_Word_Bao_cao_hoan_chinh.html",
+     "thoi_luong": "3 giờ (180 phút)",
      "tep": [],
      "cham": [],
      "mo_ta": "Nộp sản phẩm theo phiếu; giáo viên chấm theo tiêu chí trên phiếu.",
@@ -511,6 +531,7 @@
      "ma": "BTL 5B",
      "ten": "Excel: bảng theo dõi kết quả kiểm tra 30 cơ sở (giả định)",
      "file": "chuong-5/thuc-hanh/BTL_5B_Excel_Bang_theo_doi_ket_qua.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [
       "chuong-5/tep-mau/BTL5B_Du_lieu_tho_GIA_DINH.xlsx"
      ],
@@ -525,6 +546,7 @@
      "ma": "BTL 5C",
      "ten": "PowerPoint: trình bày kết quả và thông điệp tuyên truyền",
      "file": "chuong-5/thuc-hanh/BTL_5C_PowerPoint_Trinh_bay_ket_qua.html",
+     "thoi_luong": "2 giờ (120 phút)",
      "tep": [],
      "cham": [],
      "mo_ta": "Nộp sản phẩm theo phiếu; giáo viên chấm theo tiêu chí trên phiếu.",

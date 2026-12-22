@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Xuất GÓI DỮ LIỆU cho nền tảng chấm tự động CHAM-OFFICE (E:\\GITHUB-PROGRAM\\CHAM-OFFICE, nhánh trung-cap-trac-nghiem).
 
-Gói (mặc định E:\\GITHUB-PROGRAM\\CHAM-OFFICE-TRUNG-CAP, KHÔNG để trên Google Drive vì chứa CSDL đang chạy):
+Gói (mặc định E:\\GITHUB-PROGRAM\\CHAM-DAY-TRUNG-CAP, KHÔNG để trên Google Drive vì chứa CSDL đang chạy):
   data/       CHAM_DATA_DIR – đáp án Word/Excel/PowerPoint, đề trắc nghiệm JSON, tệp kèm đề; app.db do máy chủ tự tạo
   criteria/   CHAM_CRITERIA_DIR – tiêu chí Word sinh tự động (make_criteria.py), README_TIEU_CHI.md
   hoc-lieu/   LESSON_DIR – bài giảng, phiếu, tệp mẫu (học viên) + giáo án, đáp án, đề (chỉ giáo viên) + khoa-hoc.json (lộ trình)
@@ -40,7 +40,7 @@ from lib_vanban import KH_TH52, VB, VB_THO_51, kh_tu_vb, van_ban_mau
 from lib_xlsx import new, sheet
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--dich", default=r"E:\GITHUB-PROGRAM\CHAM-OFFICE-TRUNG-CAP")
+ap.add_argument("--dich", default=r"E:\GITHUB-PROGRAM\CHAM-DAY-TRUNG-CAP")
 ap.add_argument("--cham-office", default=r"E:\GITHUB-PROGRAM\CHAM-OFFICE")
 ap.add_argument("--kiem-tra", action="store_true", help="sinh tiêu chí Word + tự chấm đáp án (cần Office 2013)")
 ap.add_argument("--khong-pptx", action="store_true", help="bỏ qua bước dựng .pptx bằng PowerPoint")
@@ -544,8 +544,10 @@ def khoa_hoc():
             cham = CHAM_PHIEU.get(ma, [])
             mo_ta = ("Nộp tệp lên hệ thống: bài " + ", ".join(cham) + " (chấm tự động, nộp nhiều lần, tính điểm cao nhất).") if cham else \
                 "Nộp sản phẩm theo phiếu; giáo viên chấm theo tiêu chí trên phiếu."
+            tl = re.search(r"(\d+(?:[.,]\d+)?)\s*giờ\s*\((\d+)\s*phút\)", re.sub(r"<[^>]+>", " ", src))   # thời lượng ghi trên phiếu
             buoc.append({"loai": "btl" if ma.startswith("BTL") else "thuc_hanh", "ma": ma, "ten": ten or t,
-                         "file": f"chuong-{c}/thuc-hanh/{f.name}", "tep": tep, "cham": cham, "mo_ta": mo_ta, "gv": {"dap_an": da}})
+                         "file": f"chuong-{c}/thuc-hanh/{f.name}", "thoi_luong": tl.group(0) if tl else "",
+                         "tep": tep, "cham": cham, "mo_ta": mo_ta, "gv": {"dap_an": da}})
         buoc.append({"loai": "on_tap", "ten": f"Ôn tập trắc nghiệm Chương {c}", "cham": [f"TN{c}"],
                      "mo_ta": "Mỗi lượt 20 câu rút ngẫu nhiên từ 40 câu của chương; làm nhiều lần, xem đáp án sau khi nộp."})
         de = lambda *n: [f"07_kiem-tra-thi/{x}" for x in n]                      # noqa: E731

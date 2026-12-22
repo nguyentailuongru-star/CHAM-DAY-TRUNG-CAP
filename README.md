@@ -9,7 +9,7 @@ Sinh tự động bởi `cong-cu/gen_cham_office.py` của bộ giáo án (đừ
   (nhánh `trung-cap-trac-nghiem`) mỗi lần sinh gói. Sửa nền tảng thì sửa ở `E:\GITHUB-PROGRAM\CHAM-OFFICE` rồi sinh lại gói.
 - Máy chạy cần: Node.js, Python 3 + `pip install -r grader\requirements.txt`, Office 2013 trở lên.
 - Tài khoản: giáo viên chỉ có **mật khẩu** (không có tên đăng nhập), học viên do giáo viên tạo ở menu **Sinh viên**.
-- Thêm thư mục `E:\GITHUB-PROGRAM\CHAM-OFFICE-TRUNG-CAP\data\work` vào **Trusted Locations** của Word, Excel, PowerPoint (File → Options → Trust Center)
+- Thêm thư mục `E:\GITHUB-PROGRAM\CHAM-DAY-TRUNG-CAP\data\work` vào **Trusted Locations** của Word, Excel, PowerPoint (File → Options → Trust Center)
   để Office không mở bài nộp ở Protected View.
 - Quy trình trên lớp: Giáo viên → **Lộ trình môn học** (mở chương, trình chiếu, phiếu, đáp án) → học viên vào **Lộ trình học**
   (phiếu, tệp mẫu) → làm bài chấm tự động → ôn tập trắc nghiệm → kiểm tra (Cài đặt → Phát đề, mở bộ Kiểm tra).

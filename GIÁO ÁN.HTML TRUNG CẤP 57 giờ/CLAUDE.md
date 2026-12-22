@@ -10,7 +10,7 @@ Khuôn mẫu gốc là bộ đại học: `E:\ADMIN-GDRIVE\CÔNG VIỆC 2026-202
   - `gen_ch1.py` … `gen_ch5.py`: từng chương;
   - `gen_kiem_tra.py`: đề KTTX, KTĐK1, KTĐK2, đề thi, ngân hàng câu hỏi;
   - `gen_index.py`: trang mục lục;
-  - `gen_cham_office.py`: sinh gói cho nền tảng CHAM-OFFICE vào `E:\GITHUB-PROGRAM\CHAM-OFFICE-TRUNG-CAP` (không ghi vào ADMIN-GDRIVE). Gói gồm bài chấm W/E/PP, bài kiểm tra KTW/KTE/KTP/KTHP, trắc nghiệm TN/KTTN/THITN, bản chép học liệu và `khoa-hoc.json` (lộ trình). Chạy qua `chay_tat_ca.py --cham-office`; thêm `--kiem-tra` để sinh tiêu chí Word và chấm thử mỗi bài mẫu, bài nào cũng phải đạt điểm tối đa.
+  - `gen_cham_office.py`: sinh gói cho nền tảng CHAM-OFFICE vào `E:\GITHUB-PROGRAM\CHAM-DAY-TRUNG-CAP` (không ghi vào ADMIN-GDRIVE). Gói gồm bài chấm W/E/PP, bài kiểm tra KTW/KTE/KTP/KTHP, trắc nghiệm TN/KTTN/THITN, bản chép học liệu và `khoa-hoc.json` (lộ trình). Chạy qua `chay_tat_ca.py --cham-office`; thêm `--kiem-tra` để sinh tiêu chí Word và chấm thử mỗi bài mẫu, bài nào cũng phải đạt điểm tối đa.
 - Ngân hàng 200 câu nằm ở `lib_ngan_hang.py`. Văn bản hành chính dùng ở TH 5.2, KTĐK2 và đề thi nằm ở `lib_vanban.py`. Bộ số liệu giả định của từng đề nằm ở `DE_DU_LIEU` trong `lib_du_lieu.py`.
 - Mã nguồn nền tảng (`E:\GITHUB-PROGRAM\CHAM-OFFICE`, nhánh `trung-cap-trac-nghiem`) đã có thêm loại bài trắc nghiệm (`server/quiz.js`) và trang lộ trình (`server/course.js`, `public/hoc-lieu.html`).
 - Cấu hình chung nằm trong `cau_hinh.py`: PHAN_BO giờ từng chương, TEN_CHUONG, PHUT_LT=45, PHUT_TH=60, XN.

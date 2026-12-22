@@ -53,7 +53,7 @@ cd cong-cu
 set PYTHONIOENCODING=utf-8
 python chay_tat_ca.py --kiem-tra --cham-office
 ```
-- Gói được ghi ra `E:\GITHUB-PROGRAM\CHAM-OFFICE-TRUNG-CAP`.
+- Gói được ghi ra `E:\GITHUB-PROGRAM\CHAM-DAY-TRUNG-CAP`.
 - Có `--kiem-tra` thì công cụ sinh thêm tiêu chí chấm Word. Bước này cũng cho chấm thử từng bài mẫu và mỗi bài phải đạt điểm tối đa. Lần sinh đầu tiên bắt buộc phải có `--kiem-tra`.
 
 **Chạy:**

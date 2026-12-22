@@ -31,12 +31,23 @@ app.get('/types.js', (req, res) => {
 });
 app.use(express.static(path.join(__dirname, 'public')));
 app.use('/question', express.static(cfg.QUESTION_DIR, { maxAge: '1h' }));
-app.use('/render', express.static(render.RENDER_DIR, { maxAge: '7d' })); // tên file chứa mã băm
-// Ảnh slide PowerPoint: chỉ phục vụ file PNG (thư mục cache còn chứa dữ liệu đáp án)
+// Ảnh dựng từ FILE ĐÁP ÁN (trang Word, slide PowerPoint): chỉ giáo viên, hoặc sinh viên đang được xem bài đó
+// (bộ đang mở + đúng đề được phát). Không phục vụ manifest.json / dữ liệu khác trong thư mục cache.
+const canSeeKeyImage = (req, ex) => !!auth.session(req, 'teacher')
+  || (() => { const s = currentStudent(req); return !!s && visibleToStudents(ex, null, s.id); })();
+app.get('/render/:ex/:file', (req, res) => {
+  const ex = String(req.params.ex).toUpperCase();
+  const { file } = req.params;
+  if (!cfg.isWord(ex) || !/^[0-9a-f]{12}-\d+\.(png|webp)$/.test(file) || !canSeeKeyImage(req, ex)) return res.status(404).end();
+  res.set('Cache-Control', 'private, max-age=604800');      // tên file chứa mã băm
+  res.sendFile(path.join(render.RENDER_DIR, ex, file), (err) => { if (err && !res.headersSent) res.status(404).end(); });
+});
 app.get('/pptimg/:ex/:file', (req, res) => {
-  const { ex, file } = req.params;
-  if (!cfg.isPpt(ex) || !/^[0-9a-f]{12}-\d+\.(png|webp)$/.test(file)) return res.status(404).end();
-  res.sendFile(path.join(ppt.OUT_DIR, ex, file), { maxAge: '7d' });
+  const ex = String(req.params.ex).toUpperCase();
+  const { file } = req.params;
+  if (!cfg.isPpt(ex) || !/^[0-9a-f]{12}-\d+\.(png|webp)$/.test(file) || !canSeeKeyImage(req, ex)) return res.status(404).end();
+  res.set('Cache-Control', 'private, max-age=604800');
+  res.sendFile(path.join(ppt.OUT_DIR, ex, file), (err) => { if (err && !res.headersSent) res.status(404).end(); });
 });
 
 class UserError extends Error {}
